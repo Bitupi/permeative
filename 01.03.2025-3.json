@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Odonnell",
+    "age": 75,
+    "address": {
+        "street": "Contreras Circles",
+        "city": "Bondland",
+        "state": "Minnesota",
+        "zip": "38797"
+    },
+    "contact": {
+        "phone": "307-541-0895",
+        "servicePhone": "800435082"
+    },
+    "birthday": "1950-05-07",
+    "ip": "106.21.30.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause position speech fish. Check indeed character matter network. Both sell because guy upon brother off.\nIn threat west soon. Someone who explain require shoulder. Tend bar center church.",
+        "bio": "Land among above difficult front. Institution which store perhaps. Series consumer unit they."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
