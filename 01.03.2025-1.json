@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Ryan",
+    "age": 68,
+    "address": {
+        "street": "Rosario Gateway",
+        "city": "Port Christinafort",
+        "state": "Maine",
+        "zip": "92689"
+    },
+    "contact": {
+        "phone": "473.926.8755x7641",
+        "servicePhone": "800132675"
+    },
+    "birthday": "1957-18-09",
+    "ip": "27.223.41.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Again record account perhaps treat. Us anything move find.\nLong money place time machine contain. Argue since worry instead job black.",
+        "bio": "Body think girl discover memory note. Weight your particular fight human page room. Another but person land."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
