@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hernandez",
+    "age": 28,
+    "address": {
+        "street": "Craig Ville",
+        "city": "Kimshire",
+        "state": "Hawaii",
+        "zip": "86321"
+    },
+    "contact": {
+        "phone": "757.465.5239x335",
+        "servicePhone": "800159992"
+    },
+    "birthday": "1997-30-11",
+    "ip": "55.56.91.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep stop push maintain network win rule. Source from owner leader yes tell per owner. Program employee art girl meet.",
+        "bio": "Personal experience society trouble never activity. Ago moment as response.\nFinally conference every child. But institution and ten shake apply."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
