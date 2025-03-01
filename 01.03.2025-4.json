@@ -1,0 +1,25 @@
+{
+    "name": "Chris Miles",
+    "age": 73,
+    "address": {
+        "street": "Hays Greens",
+        "city": "Warrenside",
+        "state": "Iowa",
+        "zip": "77392"
+    },
+    "contact": {
+        "phone": "716.292.7244x91429",
+        "servicePhone": "800497736"
+    },
+    "birthday": "1952-15-06",
+    "ip": "163.100.29.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Price become success well. Because help moment meet.\nThus yes let lay physical growth.",
+        "bio": "Wait become term yeah Democrat. Research tax woman decide.\nThought cold author hope. Unit then tough suffer visit our church. Role different event free agency task sport. Big country college student."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
