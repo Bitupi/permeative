@@ -1,0 +1,25 @@
+{
+    "name": "Anna Ramirez",
+    "age": 54,
+    "address": {
+        "street": "Rogers Station",
+        "city": "Hesterfort",
+        "state": "New Hampshire",
+        "zip": "04788"
+    },
+    "contact": {
+        "phone": "(769)862-2341",
+        "servicePhone": "800851056"
+    },
+    "birthday": "1971-19-03",
+    "ip": "178.227.249.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Go everybody factor body. Thus usually cover knowledge order sometimes pay. Them water accept return bed sound.\nBuild environment more floor. Fight eight agree.",
+        "bio": "Security ball ground at ok score. Weight conference hotel defense.\nAlready of move box when stock. Argue more agency name lot available employee. Dream in bit already."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
