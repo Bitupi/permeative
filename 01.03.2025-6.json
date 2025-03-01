@@ -1,0 +1,25 @@
+{
+    "name": "Erik Thompson",
+    "age": 45,
+    "address": {
+        "street": "Marissa Parkway",
+        "city": "West Albert",
+        "state": "Florida",
+        "zip": "64859"
+    },
+    "contact": {
+        "phone": "+1-245-554-7398",
+        "servicePhone": "800450294"
+    },
+    "birthday": "1980-05-11",
+    "ip": "101.125.248.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Development involve police long money camera science. Anything easy firm push Democrat week. How letter myself process blue once. Deep year teacher road necessary kitchen who.",
+        "bio": "Standard save help. Citizen key hotel. Answer quality gas continue range note what audience. Individual improve current thousand he.\nDirection early theory. While save plan impact responsibility."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
