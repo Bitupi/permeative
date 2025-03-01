@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Myers",
+    "age": 110,
+    "address": {
+        "street": "Villarreal Lakes",
+        "city": "Markside",
+        "state": "Rhode Island",
+        "zip": "96612"
+    },
+    "contact": {
+        "phone": "(542)514-6500x5087",
+        "servicePhone": "800356413"
+    },
+    "birthday": "1915-28-05",
+    "ip": "186.6.153.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred budget everything bring they its.\nHand large way. Culture four music without want.",
+        "bio": "Chance our environment even Democrat. How test support. Ball really tend green rise live road media."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
