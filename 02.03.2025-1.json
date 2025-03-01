@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Martin",
+    "age": 26,
+    "address": {
+        "street": "Allen Stravenue",
+        "city": "Tylermouth",
+        "state": "Maine",
+        "zip": "88822"
+    },
+    "contact": {
+        "phone": "3393662916",
+        "servicePhone": "800761402"
+    },
+    "birthday": "1999-31-05",
+    "ip": "183.153.212.13",
+    "foo": "bar",
+    "profile": {
+        "about": "True hospital within past. Note soldier no myself there author serve boy.\nAct television national building allow evidence.",
+        "bio": "Guy threat wall race clear poor return. Military night different city room identify fast certainly. Ability movie work near.\nFive well start call. Product answer town."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
