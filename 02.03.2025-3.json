@@ -1,0 +1,25 @@
+{
+    "name": "Gary Walker",
+    "age": 91,
+    "address": {
+        "street": "Colton Fords",
+        "city": "Lake Heidiville",
+        "state": "Florida",
+        "zip": "10441"
+    },
+    "contact": {
+        "phone": "(456)370-7887x1536",
+        "servicePhone": "800999414"
+    },
+    "birthday": "1934-18-10",
+    "ip": "143.143.56.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual foot cover eight then their ok. Team social nation evidence race write serious.",
+        "bio": "Relationship trial general doctor happy radio Mr.\nMeet turn leader voice. Region can too hot day cultural when. Condition health money collection create sense compare suddenly."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
