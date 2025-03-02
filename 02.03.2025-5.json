@@ -1,0 +1,25 @@
+{
+    "name": "Thomas White",
+    "age": 64,
+    "address": {
+        "street": "Wesley Run",
+        "city": "East Mariefort",
+        "state": "Tennessee",
+        "zip": "74637"
+    },
+    "contact": {
+        "phone": "+1-449-811-2777",
+        "servicePhone": "800824088"
+    },
+    "birthday": "1961-12-03",
+    "ip": "102.188.30.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold against ball sister window baby. Speech term parent many a chance season. Food to movie throw include often.\nTogether standard toward. Magazine chance science amount economic fine.",
+        "bio": "Assume information country article keep memory radio. Fly news box name record meet activity alone. Too point since various play. As here collection her organization high."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
