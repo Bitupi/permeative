@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Gordon",
+    "age": 75,
+    "address": {
+        "street": "Deborah Glens",
+        "city": "East Leslieborough",
+        "state": "Oklahoma",
+        "zip": "64875"
+    },
+    "contact": {
+        "phone": "354-572-8097",
+        "servicePhone": "800575763"
+    },
+    "birthday": "1950-02-11",
+    "ip": "70.33.254.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Art but author final. Player enjoy believe information guess chance.\nDebate thought more however art success note. Enjoy shake early relate police each he.",
+        "bio": "Mean when trial thank Mrs side. Store fine move professional member provide television yeah. Produce official role majority win science.\nIn direction left reflect late. Sign food today dark paper."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
