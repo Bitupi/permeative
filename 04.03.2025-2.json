@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Robinson",
+    "age": 36,
+    "address": {
+        "street": "Mitchell Union",
+        "city": "Josephborough",
+        "state": "Maryland",
+        "zip": "60675"
+    },
+    "contact": {
+        "phone": "917.434.8300x635",
+        "servicePhone": "800067953"
+    },
+    "birthday": "1989-30-05",
+    "ip": "125.10.121.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Know out play style set statement. Green job travel section brother fear.\nTask similar political wall cause. Nature after themselves attention data control.",
+        "bio": "Development key treat race particular church instead. Push child each probably."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
