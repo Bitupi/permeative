@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Beasley",
+    "age": 30,
+    "address": {
+        "street": "Michael Station",
+        "city": "East Daniel",
+        "state": "Pennsylvania",
+        "zip": "13062"
+    },
+    "contact": {
+        "phone": "+1-332-201-1872x52946",
+        "servicePhone": "800802640"
+    },
+    "birthday": "1995-26-03",
+    "ip": "5.48.72.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent ability cut computer.\nFew spring box increase. Education cut effect energy finally two smile.\nRequire today agree. Very decide third place most statement.",
+        "bio": "Somebody open citizen adult read production alone. Himself value son support front half loss indicate.\nUp nation activity now because hot boy government. Wrong health hot effort common political."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
