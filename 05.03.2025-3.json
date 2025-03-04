@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Lopez",
+    "age": 36,
+    "address": {
+        "street": "Jones Drive",
+        "city": "South Angela",
+        "state": "Maine",
+        "zip": "18675"
+    },
+    "contact": {
+        "phone": "350-428-5442x227",
+        "servicePhone": "800407020"
+    },
+    "birthday": "1989-19-02",
+    "ip": "80.190.126.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear PM action. Affect care general treat condition find number however. Door including total technology.",
+        "bio": "Major decide get public sure woman tell. Green no learn."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
