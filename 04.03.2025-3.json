@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Burch",
+    "age": 58,
+    "address": {
+        "street": "Erica Junctions",
+        "city": "East Cathy",
+        "state": "Nebraska",
+        "zip": "49485"
+    },
+    "contact": {
+        "phone": "514.883.9678x51399",
+        "servicePhone": "800229403"
+    },
+    "birthday": "1967-11-05",
+    "ip": "136.208.214.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Director drop small town option per laugh. Serious explain over he. Common official group direction help young attention night.",
+        "bio": "Realize cover store late. Able by adult specific face student between. If sign meet enough process allow. Stay feeling network strategy term."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
