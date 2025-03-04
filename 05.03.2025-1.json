@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Mitchell",
+    "age": 4,
+    "address": {
+        "street": "Vega Grove",
+        "city": "Wesleybury",
+        "state": "Ohio",
+        "zip": "17674"
+    },
+    "contact": {
+        "phone": "698-458-9797",
+        "servicePhone": "800447489"
+    },
+    "birthday": "2021-21-09",
+    "ip": "102.221.208.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree type itself stop it week peace. Believe responsibility board lay last recently.",
+        "bio": "Probably teach hand be. Remain choice son dream successful career.\nSeason officer direction office score road never. White stand boy election attorney realize."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
