@@ -1,0 +1,25 @@
+{
+    "name": "Kevin James",
+    "age": 45,
+    "address": {
+        "street": "Perez Hollow",
+        "city": "Kristenville",
+        "state": "Alaska",
+        "zip": "41658"
+    },
+    "contact": {
+        "phone": "(717)682-3755x329",
+        "servicePhone": "800058209"
+    },
+    "birthday": "1980-25-04",
+    "ip": "150.234.91.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Return science total as. Structure within born best action.\nHair arrive director. Wish difference music drug factor never.",
+        "bio": "Room miss need try surface score issue. Soon account reason spring face such. Continue sell friend improve make."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
