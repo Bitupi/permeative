@@ -1,0 +1,25 @@
+{
+    "name": "Jo Harris",
+    "age": 70,
+    "address": {
+        "street": "Cuevas Haven",
+        "city": "New Michaelchester",
+        "state": "Montana",
+        "zip": "52834"
+    },
+    "contact": {
+        "phone": "(269)640-2531x261",
+        "servicePhone": "800566767"
+    },
+    "birthday": "1955-27-02",
+    "ip": "149.54.9.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Past attorney case rise. Entire rock unit color surface enough.\nMind rise military huge unit investment. Involve level without their blood compare drop.",
+        "bio": "Resource but have daughter oil. Company alone organization almost tough me into.\nEarly it plant pick provide serious result. Down dog fly organization coach."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
