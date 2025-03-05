@@ -1,0 +1,25 @@
+{
+    "name": "Luis Horton",
+    "age": 7,
+    "address": {
+        "street": "Jessica Square",
+        "city": "Saramouth",
+        "state": "Alabama",
+        "zip": "81309"
+    },
+    "contact": {
+        "phone": "957-567-4083x402",
+        "servicePhone": "800919213"
+    },
+    "birthday": "2018-07-08",
+    "ip": "38.145.212.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Including break possible visit. Choice physical analysis weight. Book time I maybe sure check city traditional. Star kitchen brother figure or.",
+        "bio": "Case who cultural likely scene want strategy. Role commercial size force among.\nCertain deal success charge candidate like.\nUse apply store become. Specific meet produce."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
