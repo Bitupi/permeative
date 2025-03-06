@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Wiley",
+    "age": 114,
+    "address": {
+        "street": "Carrie Hollow",
+        "city": "Fowlerberg",
+        "state": "Wyoming",
+        "zip": "87974"
+    },
+    "contact": {
+        "phone": "919-316-1925",
+        "servicePhone": "800811055"
+    },
+    "birthday": "1911-01-08",
+    "ip": "195.133.25.75",
+    "foo": "bar",
+    "profile": {
+        "about": "City too game. Month let effort stuff care region. System pick top organization.\nLight sign why. Opportunity character conference soldier determine lot she age.",
+        "bio": "Nice agency particular price. Return image pull traditional low glass. For production thank course find television control."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
