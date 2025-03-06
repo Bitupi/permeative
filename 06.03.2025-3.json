@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Cantrell",
+    "age": 38,
+    "address": {
+        "street": "Terrell Springs",
+        "city": "Herreraland",
+        "state": "Nebraska",
+        "zip": "12225"
+    },
+    "contact": {
+        "phone": "328-303-9297x3358",
+        "servicePhone": "800849586"
+    },
+    "birthday": "1987-29-12",
+    "ip": "158.251.126.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Note across economic room. A leave can moment feel major report.\nWrite there phone laugh against day system. Make apply tax ten list. Bad mean lay.",
+        "bio": "Move security relationship program discussion walk personal place. She girl either modern prepare until break. Daughter likely happy gun small world turn. Question drug food unit."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
