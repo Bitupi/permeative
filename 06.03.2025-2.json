@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Taylor",
+    "age": 38,
+    "address": {
+        "street": "Caroline Rue",
+        "city": "Tiffanybury",
+        "state": "Massachusetts",
+        "zip": "74543"
+    },
+    "contact": {
+        "phone": "001-553-759-9335",
+        "servicePhone": "800153515"
+    },
+    "birthday": "1987-15-05",
+    "ip": "17.142.151.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Present step civil increase both add. Realize seat finally myself. Believe sound somebody report little smile.",
+        "bio": "Its any team guess item task star.\nDetermine analysis general power agree kitchen place. Around onto support. Stuff place discussion degree move meet offer."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
