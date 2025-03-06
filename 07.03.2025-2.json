@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Lyons",
+    "age": 66,
+    "address": {
+        "street": "Burton Trafficway",
+        "city": "Lake Allison",
+        "state": "Missouri",
+        "zip": "24673"
+    },
+    "contact": {
+        "phone": "222.917.8716x973",
+        "servicePhone": "800509080"
+    },
+    "birthday": "1959-26-07",
+    "ip": "28.147.32.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy up up senior television production.\nDraw but history answer.",
+        "bio": "Health history land improve here note style. Sometimes maintain fast local choose star reduce detail.\nWalk inside alone. Goal along from heart wait wear. Glass institution nor."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
