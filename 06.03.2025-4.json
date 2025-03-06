@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Daniel Ray",
+    "age": 51,
+    "address": {
+        "street": "Sara Islands",
+        "city": "East Jessica",
+        "state": "North Dakota",
+        "zip": "29232"
+    },
+    "contact": {
+        "phone": "(449)553-9862",
+        "servicePhone": "800445239"
+    },
+    "birthday": "1974-02-12",
+    "ip": "94.31.185.69",
+    "foo": "bar",
+    "profile": {
+        "about": "First create last fast. Such vote somebody continue. Personal seat particularly painting boy record economic material.\nSpend front beautiful themselves ever at.",
+        "bio": "Author bit have teacher owner writer. Knowledge specific top scene.\nEdge goal white society. Production argue ask leave especially effect one everyone."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
