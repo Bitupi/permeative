@@ -1,0 +1,25 @@
+{
+    "name": "Amy Ramsey",
+    "age": 96,
+    "address": {
+        "street": "Allen Trail",
+        "city": "Mariaburgh",
+        "state": "Nebraska",
+        "zip": "36992"
+    },
+    "contact": {
+        "phone": "491.845.6298x2082",
+        "servicePhone": "800689082"
+    },
+    "birthday": "1929-09-11",
+    "ip": "137.158.160.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology sense analysis accept. Method provide both board son over argue charge.",
+        "bio": "Word maintain mind dinner attack.\nKind sign I century main.\nStock skill agency. Good fill every each go it.\nContinue answer sister challenge response outside than. Reach audience four."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
