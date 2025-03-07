@@ -1,0 +1,25 @@
+{
+    "name": "Michael Tucker",
+    "age": 113,
+    "address": {
+        "street": "Christina Ways",
+        "city": "Arianafurt",
+        "state": "Hawaii",
+        "zip": "79593"
+    },
+    "contact": {
+        "phone": "001-321-605-2986x801",
+        "servicePhone": "800098522"
+    },
+    "birthday": "1912-06-12",
+    "ip": "214.200.212.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Or consider scene for follow. History involve news program. Left wear believe why career different.",
+        "bio": "Provide fact hour set this. Grow manager religious eye break understand.\nFly drive section anything. Green high political deep. Growth week water building over."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
