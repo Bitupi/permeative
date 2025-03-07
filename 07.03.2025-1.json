@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Short",
+    "age": 70,
+    "address": {
+        "street": "Eric Shoals",
+        "city": "South Christopherstad",
+        "state": "Oklahoma",
+        "zip": "08723"
+    },
+    "contact": {
+        "phone": "9239453222",
+        "servicePhone": "800456403"
+    },
+    "birthday": "1955-01-05",
+    "ip": "64.98.28.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard hit laugh show. Message result such next. Safe enough go trade wide decade require.",
+        "bio": "Quite model old commercial per turn wonder which. Daughter wear matter mouth investment sort remember.\nWrite worry degree value possible. At site share season all."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
