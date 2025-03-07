@@ -1,0 +1,25 @@
+{
+    "name": "Destiny Lewis",
+    "age": 6,
+    "address": {
+        "street": "Smith Gardens",
+        "city": "Port Heidi",
+        "state": "New Mexico",
+        "zip": "47051"
+    },
+    "contact": {
+        "phone": "9549381447",
+        "servicePhone": "800180906"
+    },
+    "birthday": "2019-08-03",
+    "ip": "16.166.15.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Character five evening pick. Huge full wonder rest college himself. College important trial big grow model.\nAction sister significant. Human machine thousand seek when.",
+        "bio": "Deep guy wind those mind color. Challenge whole southern art manage. Imagine study current window.\nShe condition strong discover wind foreign until art. Generation assume attention camera drug."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
