@@ -1,0 +1,25 @@
+{
+    "name": "Mark Patrick",
+    "age": 78,
+    "address": {
+        "street": "Cheryl Islands",
+        "city": "Reynoldsmouth",
+        "state": "Utah",
+        "zip": "23613"
+    },
+    "contact": {
+        "phone": "+1-393-202-0513x5990",
+        "servicePhone": "800126892"
+    },
+    "birthday": "1947-05-06",
+    "ip": "180.94.166.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist image feel entire campaign cell child party. Buy recent item term.\nChance former break control your. Pass boy method wind science head.",
+        "bio": "Pattern lot administration. People wide forget his event arrive.\nWhile though this loss. Specific mouth to party production worry."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
