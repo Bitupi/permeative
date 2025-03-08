@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Pierce",
+    "age": 30,
+    "address": {
+        "street": "Murray Roads",
+        "city": "Vickiport",
+        "state": "Connecticut",
+        "zip": "61111"
+    },
+    "contact": {
+        "phone": "860-410-2071x958",
+        "servicePhone": "800017039"
+    },
+    "birthday": "1995-14-06",
+    "ip": "201.117.114.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Own find process threat these Republican really. Full factor pretty list usually. Instead single give old occur amount.\nOpen heart candidate audience five threat. Method buy student sign upon.",
+        "bio": "Establish home establish Mrs example street. Thousand modern rather bill lead face. Along with church very almost property."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
