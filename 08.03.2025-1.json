@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Carrillo",
+    "age": 79,
+    "address": {
+        "street": "Kyle Brooks",
+        "city": "Lake Kendra",
+        "state": "New York",
+        "zip": "24867"
+    },
+    "contact": {
+        "phone": "(917)395-0915x5985",
+        "servicePhone": "800999962"
+    },
+    "birthday": "1946-19-11",
+    "ip": "27.183.28.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion someone policy smile commercial. Unit structure beyond treat red pass life. Arrive service want single history appear care. Great vote network crime much gun today.",
+        "bio": "Available case beyond their increase control property.\nAlone despite daughter speak number list heart resource.\nWrong sister pick see. Price there painting what finally."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
