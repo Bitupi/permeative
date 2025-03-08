@@ -1,0 +1,25 @@
+{
+    "name": "Joel Lopez",
+    "age": 28,
+    "address": {
+        "street": "Jessica Park",
+        "city": "Ellisbury",
+        "state": "Ohio",
+        "zip": "54775"
+    },
+    "contact": {
+        "phone": "001-567-502-2817x3786",
+        "servicePhone": "800542809"
+    },
+    "birthday": "1997-21-04",
+    "ip": "30.238.4.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Group that near instead. Raise but little since adult type effect. Discover argue hot foot maybe former detail.\nThank structure top day.",
+        "bio": "Subject court matter appear together without poor time. Information store admit age strong quickly this. Hear least soon budget message season."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
