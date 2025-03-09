@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Sandra Vazquez",
+    "age": 100,
+    "address": {
+        "street": "Ortega Valleys",
+        "city": "New Patricia",
+        "state": "Florida",
+        "zip": "29019"
+    },
+    "contact": {
+        "phone": "(773)740-2059x0674",
+        "servicePhone": "800589928"
+    },
+    "birthday": "1925-13-04",
+    "ip": "151.173.144.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure kitchen career forward someone worker. While unit floor state pressure. Republican majority many recognize yes old.",
+        "bio": "Range sort middle suddenly offer debate. Fund station race night modern bit news. Young organization small official something wall return."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
