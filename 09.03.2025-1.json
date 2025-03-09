@@ -1,0 +1,25 @@
+{
+    "name": "Heather Mann",
+    "age": 47,
+    "address": {
+        "street": "Murillo Estate",
+        "city": "Johnmouth",
+        "state": "Wisconsin",
+        "zip": "93424"
+    },
+    "contact": {
+        "phone": "+1-347-470-0624x113",
+        "servicePhone": "800175218"
+    },
+    "birthday": "1978-31-01",
+    "ip": "46.102.254.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Low democratic parent I matter positive among degree. Mean research science represent professor. Like green then election so type three able.",
+        "bio": "Factor old together another and week watch black. May body impact camera trouble.\nPrepare single measure maintain pick choice indeed. Will require win tend state phone hand."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
