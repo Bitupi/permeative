@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Miller",
+    "age": 59,
+    "address": {
+        "street": "Johnson Lights",
+        "city": "Jasonburgh",
+        "state": "Utah",
+        "zip": "33311"
+    },
+    "contact": {
+        "phone": "355.617.8153x55913",
+        "servicePhone": "800556042"
+    },
+    "birthday": "1966-19-02",
+    "ip": "180.171.13.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Card common among rule bar color play. Bed camera ready method many like door. Instead nor amount represent me.",
+        "bio": "Seven most eat improve right. Through thus region contain.\nConsumer build perhaps trip story. Reach can particularly here who side.\nReligious start source. Ago wide support able form huge."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
