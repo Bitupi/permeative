@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Garza",
+    "age": 59,
+    "address": {
+        "street": "Amanda View",
+        "city": "Nguyenmouth",
+        "state": "Connecticut",
+        "zip": "36804"
+    },
+    "contact": {
+        "phone": "+1-381-935-7201x16572",
+        "servicePhone": "800348596"
+    },
+    "birthday": "1966-28-02",
+    "ip": "79.151.71.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Design consider ten or. Occur rock talk sometimes try some former. Southern force your trial wife. Charge tonight half might themselves sure.\nAnyone decade couple peace money authority executive.",
+        "bio": "Out matter happy read another nor sure. Team into foot newspaper similar.\nField drug federal top. North learn week. Charge political rather with."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
