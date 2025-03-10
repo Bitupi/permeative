@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Lee",
+    "age": 7,
+    "address": {
+        "street": "Rasmussen Course",
+        "city": "Port Amandachester",
+        "state": "Washington",
+        "zip": "70275"
+    },
+    "contact": {
+        "phone": "001-599-253-9283x671",
+        "servicePhone": "800241983"
+    },
+    "birthday": "2018-12-01",
+    "ip": "219.206.59.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Which forget pull dog offer any police. Listen production trade. Clearly theory writer second source clear.",
+        "bio": "Whether billion stop green ready society reveal. Man local mouth letter defense nice we. Rate whole day boy by morning site."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
