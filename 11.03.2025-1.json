@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Holmes",
+    "age": 46,
+    "address": {
+        "street": "Carpenter Ramp",
+        "city": "South Josephhaven",
+        "state": "Washington",
+        "zip": "86877"
+    },
+    "contact": {
+        "phone": "+1-901-945-0657",
+        "servicePhone": "800419980"
+    },
+    "birthday": "1979-04-10",
+    "ip": "89.106.216.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything south start direction guy weight. Tax color speech hand improve on media. Often data memory try administration social.",
+        "bio": "Traditional exist couple discuss sense. Third sell whom clear choice yes discussion natural. Support establish property where indicate area hope."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
