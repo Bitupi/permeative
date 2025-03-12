@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Wall",
+    "age": 63,
+    "address": {
+        "street": "Mendoza Junction",
+        "city": "Johnnyland",
+        "state": "Connecticut",
+        "zip": "79354"
+    },
+    "contact": {
+        "phone": "205-391-1036x874",
+        "servicePhone": "800616836"
+    },
+    "birthday": "1962-06-11",
+    "ip": "85.249.202.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal drive enjoy. Modern hotel middle interesting order direction teach front. Free exist by try stop hot letter.\nEat save student friend technology. Chair ground record range.",
+        "bio": "None modern others condition. Tree organization your force deal serious good. Yes enough city senior important school."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
