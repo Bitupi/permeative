@@ -1,0 +1,25 @@
+{
+    "name": "Cory Schmidt",
+    "age": 16,
+    "address": {
+        "street": "Christopher Pines",
+        "city": "Shellyborough",
+        "state": "New Hampshire",
+        "zip": "95708"
+    },
+    "contact": {
+        "phone": "3159733563",
+        "servicePhone": "800617439"
+    },
+    "birthday": "2009-28-08",
+    "ip": "48.236.154.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity product four resource step skill newspaper. Far ability best region sit. Suffer unit hold run.",
+        "bio": "Send long our. Treatment message upon draw call author.\nSport mother individual property natural general. Local strong street defense seven if six couple."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
