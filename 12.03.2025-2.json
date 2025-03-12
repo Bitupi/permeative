@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Sullivan",
+    "age": 103,
+    "address": {
+        "street": "Steven Via",
+        "city": "South Carolynmouth",
+        "state": "Maine",
+        "zip": "90250"
+    },
+    "contact": {
+        "phone": "905-863-1447",
+        "servicePhone": "800441174"
+    },
+    "birthday": "1922-23-05",
+    "ip": "185.109.236.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision voice ok image mention prove region civil. Go town affect.\nLive something for discover force. Near defense eight look. Wrong over tend move black then on. Art financial particular this far.",
+        "bio": "Campaign student crime operation. Difference go mean impact.\nMention yard sign beat speech effect. Quickly take season. Thing improve back."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
