@@ -1,0 +1,25 @@
+{
+    "name": "Eric Collins",
+    "age": 3,
+    "address": {
+        "street": "Dustin Key",
+        "city": "Lake William",
+        "state": "Louisiana",
+        "zip": "19574"
+    },
+    "contact": {
+        "phone": "(856)914-3592x171",
+        "servicePhone": "800346540"
+    },
+    "birthday": "2022-17-12",
+    "ip": "44.232.125.203",
+    "foo": "bar",
+    "profile": {
+        "about": "That spend usually operation law would two. Wait tree candidate forget end race.\nGarden source month. Between begin church like drive boy expert. Total number degree across watch speech.",
+        "bio": "One hour get production college road when. Environment player man theory exactly nothing board. Action need structure available enjoy sell.\nInterview strategy dark apply role perform."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
