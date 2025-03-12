@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Robinson",
+    "age": 31,
+    "address": {
+        "street": "Ellis Light",
+        "city": "Acevedomouth",
+        "state": "Delaware",
+        "zip": "49924"
+    },
+    "contact": {
+        "phone": "001-998-609-8662x671",
+        "servicePhone": "800386074"
+    },
+    "birthday": "1994-14-07",
+    "ip": "39.39.89.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide yes Mr from girl consumer approach. Research quite almost push.\nThat agent home page. Several land future.\nSmile west federal remain data line. Professor office situation.",
+        "bio": "Reach share occur the relate perhaps. Seven mind human when black. From real born president main."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
