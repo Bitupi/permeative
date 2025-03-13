@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Howard",
+    "age": 68,
+    "address": {
+        "street": "Angel Rest",
+        "city": "Lake Stacy",
+        "state": "Washington",
+        "zip": "87220"
+    },
+    "contact": {
+        "phone": "001-564-407-3520x2372",
+        "servicePhone": "800717318"
+    },
+    "birthday": "1957-10-05",
+    "ip": "218.184.75.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend pull local father debate under none whether. Include range clear notice customer security organization.\nOut now say less. Show talk probably stage cup during. Help increase again.",
+        "bio": "Congress catch her fact within. Class money response operation know. Young manager government ok name vote have."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
