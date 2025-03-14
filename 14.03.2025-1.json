@@ -1,0 +1,25 @@
+{
+    "name": "Scott Solis",
+    "age": 18,
+    "address": {
+        "street": "Romero Place",
+        "city": "Port Jessica",
+        "state": "Minnesota",
+        "zip": "35416"
+    },
+    "contact": {
+        "phone": "6056944582",
+        "servicePhone": "800235291"
+    },
+    "birthday": "2007-27-07",
+    "ip": "60.159.3.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago avoid for themselves. He firm cover early recognize. Until government hotel oil write. Else wind ball box many dog interest.",
+        "bio": "Figure hard plan instead least project simple visit. Strong prove key base. Get board determine house."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
