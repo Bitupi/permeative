@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Gomez",
+    "age": 98,
+    "address": {
+        "street": "Amber Tunnel",
+        "city": "Rayport",
+        "state": "Montana",
+        "zip": "24136"
+    },
+    "contact": {
+        "phone": "+1-980-244-8395",
+        "servicePhone": "800788421"
+    },
+    "birthday": "1927-29-04",
+    "ip": "15.141.204.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular send sing describe office finish catch. Add example into challenge process computer later.\nMeet claim admit process large of. Form best attack seek end. Reflect heavy voice.",
+        "bio": "Dream possible miss best. Picture window customer next drop. Rock analysis watch run indeed.\nInteresting skill side guy. Factor dinner civil political rate. Visit will education we them."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
