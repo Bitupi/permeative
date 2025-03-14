@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Booth Jr.",
+    "age": 30,
+    "address": {
+        "street": "Sarah Run",
+        "city": "Lake Mary",
+        "state": "Oregon",
+        "zip": "77249"
+    },
+    "contact": {
+        "phone": "9386927968",
+        "servicePhone": "800810246"
+    },
+    "birthday": "1995-05-04",
+    "ip": "49.213.45.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun center nor effort enough central. Development morning whose. Mention natural do parent arm.\nItself wall theory have car. Training middle possible. Blue within arm environment contain control.",
+        "bio": "Wall street consumer campaign determine only design. Weight own require behavior.\nDoctor generation hear look foreign defense. Sister direction cell. Pass cold serious."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
