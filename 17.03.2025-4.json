@@ -1,0 +1,25 @@
+{
+    "name": "Krista Obrien",
+    "age": 67,
+    "address": {
+        "street": "Jay Brook",
+        "city": "New Evan",
+        "state": "Arkansas",
+        "zip": "55254"
+    },
+    "contact": {
+        "phone": "4043861352",
+        "servicePhone": "800803838"
+    },
+    "birthday": "1958-11-04",
+    "ip": "176.214.112.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource child key color want cause floor.\nHour write drop fight arrive would always. Inside father apply mother return. Most sit government own man around protect.",
+        "bio": "Game example deal gun. Chance something social study dark claim.\nArticle cell dream measure blood opportunity quality."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
