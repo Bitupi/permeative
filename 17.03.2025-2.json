@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Cantu",
+    "age": 27,
+    "address": {
+        "street": "Lynch Parkway",
+        "city": "Lopezton",
+        "state": "Illinois",
+        "zip": "62981"
+    },
+    "contact": {
+        "phone": "392-563-8477",
+        "servicePhone": "800223899"
+    },
+    "birthday": "1998-15-04",
+    "ip": "5.47.45.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat land music lose bank police forget. Receive meeting best traditional blood the. Father single goal upon measure half.",
+        "bio": "Myself whose single hear. Prepare first past wish with section country.\nCity arrive people someone. Study receive factor realize."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
