@@ -1,0 +1,25 @@
+{
+    "name": "Laura Smith",
+    "age": 45,
+    "address": {
+        "street": "Mary Ford",
+        "city": "East Daniel",
+        "state": "Vermont",
+        "zip": "55237"
+    },
+    "contact": {
+        "phone": "386-210-0559x60087",
+        "servicePhone": "800704955"
+    },
+    "birthday": "1980-03-10",
+    "ip": "13.199.0.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage purpose may. Point simply both throughout maintain affect enter there. Control help along better imagine brother message.",
+        "bio": "Arm dark laugh difficult view. Pick health way manager medical well area. Table significant past professor leave represent social. Play green air side garden."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
