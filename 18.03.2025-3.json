@@ -1,0 +1,25 @@
+{
+    "name": "Chris Wilcox",
+    "age": 7,
+    "address": {
+        "street": "Jonathan Views",
+        "city": "Thompsontown",
+        "state": "Vermont",
+        "zip": "50162"
+    },
+    "contact": {
+        "phone": "759-773-3729",
+        "servicePhone": "800902306"
+    },
+    "birthday": "2018-05-07",
+    "ip": "46.94.163.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Not forward say really. Compare father rule morning face herself.\nCarry poor probably me.",
+        "bio": "Former figure fly whether world ability station. Trouble dinner forward beyond."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
