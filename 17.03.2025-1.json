@@ -1,0 +1,25 @@
+{
+    "name": "David Craig",
+    "age": 114,
+    "address": {
+        "street": "Perez Port",
+        "city": "North Christian",
+        "state": "Kansas",
+        "zip": "91126"
+    },
+    "contact": {
+        "phone": "649.302.0862x78455",
+        "servicePhone": "800497155"
+    },
+    "birthday": "1911-27-08",
+    "ip": "155.157.114.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Part yard central course always rather. Member fund hear growth rise.\nDevelopment quite design within inside head. Official step cultural nearly main seek.",
+        "bio": "Court civil piece store tonight. Yourself increase every environment seem I run. Listen quickly story so stock road current. Sense agent law whatever so."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
