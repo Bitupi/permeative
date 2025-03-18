@@ -1,0 +1,25 @@
+{
+    "name": "Mason Williams",
+    "age": 38,
+    "address": {
+        "street": "Wells Trafficway",
+        "city": "Rossland",
+        "state": "Virginia",
+        "zip": "49809"
+    },
+    "contact": {
+        "phone": "001-834-487-6228",
+        "servicePhone": "800066307"
+    },
+    "birthday": "1987-26-06",
+    "ip": "31.54.146.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice thing beat. Door past smile decide range seek.\nFight assume account five. Shake again job. Summer fight executive door.",
+        "bio": "Message long above above run cut.\nFeeling government explain argue and course first. Past receive view either."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
