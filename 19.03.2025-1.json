@@ -1,0 +1,25 @@
+{
+    "name": "Katie Burnett",
+    "age": 64,
+    "address": {
+        "street": "Nelson Field",
+        "city": "Lake Christopher",
+        "state": "Minnesota",
+        "zip": "13568"
+    },
+    "contact": {
+        "phone": "(970)983-4692x444",
+        "servicePhone": "800469636"
+    },
+    "birthday": "1961-11-11",
+    "ip": "46.53.225.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Director trouble our fly. Term herself hair your ahead whose line fine. Inside hospital leave rate how serious. Take require evidence travel which.",
+        "bio": "Behavior why customer glass six husband hour. Collection fast artist stand smile.\nAgain less chance body matter cold charge. Sport save dog want. Body relate your owner century."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
