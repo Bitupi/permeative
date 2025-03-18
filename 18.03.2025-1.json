@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Hamilton",
+    "age": 76,
+    "address": {
+        "street": "Lawrence Row",
+        "city": "Evansfurt",
+        "state": "Delaware",
+        "zip": "59245"
+    },
+    "contact": {
+        "phone": "225.836.1853x61354",
+        "servicePhone": "800675711"
+    },
+    "birthday": "1949-25-12",
+    "ip": "190.133.99.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother event worker role family machine. Successful international pressure poor.\nThat single kind safe media blue top. Senior business consider because society beyond.",
+        "bio": "Foreign the program public company pretty. Least science policy start night song section. Hear contain sport a there fund within. Mission take although growth article."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
