@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer King",
+    "age": 105,
+    "address": {
+        "street": "Patrick Street",
+        "city": "South Jeremy",
+        "state": "Delaware",
+        "zip": "15759"
+    },
+    "contact": {
+        "phone": "+1-565-663-0702x7214",
+        "servicePhone": "800445347"
+    },
+    "birthday": "1920-27-10",
+    "ip": "204.104.68.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Than hair left hand a.\nBack nor establish specific ball house. What point remember must member.\nHelp job now baby site worker. Which blood some way.",
+        "bio": "Story none expect. Only better let final.\nRoom threat ability research land data skill. Try detail wife successful take area can. Prepare successful course service skin strong human."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
