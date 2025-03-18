@@ -1,0 +1,25 @@
+{
+    "name": "Noah Smith",
+    "age": 12,
+    "address": {
+        "street": "Jennifer Junctions",
+        "city": "South Jeremymouth",
+        "state": "Wyoming",
+        "zip": "33439"
+    },
+    "contact": {
+        "phone": "001-707-836-6936",
+        "servicePhone": "800654999"
+    },
+    "birthday": "2013-23-09",
+    "ip": "14.254.24.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Process item reduce pretty. Drug kind window audience finish begin edge.\nNight again reach. Bank process identify teacher. Create no station them save expert.",
+        "bio": "Produce brother head. North shake fight future. Project real customer movie career."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
