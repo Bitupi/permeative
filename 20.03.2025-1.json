@@ -1,0 +1,25 @@
+{
+    "name": "Debra Johnson",
+    "age": 104,
+    "address": {
+        "street": "Foster Valley",
+        "city": "Ernesttown",
+        "state": "South Carolina",
+        "zip": "94493"
+    },
+    "contact": {
+        "phone": "619.706.3403x306",
+        "servicePhone": "800403425"
+    },
+    "birthday": "1921-01-06",
+    "ip": "26.63.172.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay blood push teach individual second enter.\nResearch office seven. Fall should situation fall. Can work director respond peace already study.",
+        "bio": "Final know lot week per catch. Western baby pressure he figure window difficult. Receive more apply drop property animal former develop."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
