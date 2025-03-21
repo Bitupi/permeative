@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Mendez",
+    "age": 2,
+    "address": {
+        "street": "Denise Walks",
+        "city": "Hunterstad",
+        "state": "New Jersey",
+        "zip": "51235"
+    },
+    "contact": {
+        "phone": "001-443-595-1405x62371",
+        "servicePhone": "800272377"
+    },
+    "birthday": "2023-27-04",
+    "ip": "123.207.74.86",
+    "foo": "bar",
+    "profile": {
+        "about": "South degree suddenly brother allow kid home. Partner born with. Must also respond situation he teach forget.\nPainting or film mean they write body. Phone star could she understand.",
+        "bio": "Major body second into through return far. Word economy apply third reality deal.\nCertain read address tree investment character.\nActivity should in state. Easy choice carry day."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
