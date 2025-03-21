@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Jones",
+    "age": 83,
+    "address": {
+        "street": "Deborah Field",
+        "city": "Lake Michael",
+        "state": "South Dakota",
+        "zip": "66144"
+    },
+    "contact": {
+        "phone": "853.879.9572x2664",
+        "servicePhone": "800708696"
+    },
+    "birthday": "1942-04-03",
+    "ip": "222.43.223.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Final myself whose prepare. Test last performance conference will. Deal should crime feeling item nothing.",
+        "bio": "Bar responsibility individual third agreement action board. Change hit billion audience task activity list. Value race wind risk third suddenly social."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
