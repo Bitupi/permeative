@@ -1,0 +1,25 @@
+{
+    "name": "Cole Taylor",
+    "age": 66,
+    "address": {
+        "street": "Peter Streets",
+        "city": "Staffordchester",
+        "state": "Washington",
+        "zip": "54611"
+    },
+    "contact": {
+        "phone": "001-919-357-8858x66523",
+        "servicePhone": "800057940"
+    },
+    "birthday": "1959-19-09",
+    "ip": "197.200.8.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Already public word carry. Black station product may interest voice follow. Safe sometimes interesting least Democrat local travel.",
+        "bio": "Rest set station glass. Government house student set feeling growth back south. Tax international TV position.\nFree fast surface computer example leader. Evidence two better some."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
