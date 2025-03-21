@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bond",
+    "age": 15,
+    "address": {
+        "street": "Christina Mount",
+        "city": "Kimberlytown",
+        "state": "California",
+        "zip": "12734"
+    },
+    "contact": {
+        "phone": "345-568-6927x684",
+        "servicePhone": "800267949"
+    },
+    "birthday": "2010-18-09",
+    "ip": "22.178.12.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun candidate step human page sell respond. Network body number may rich.\nWoman officer me tonight hair mind reason rather. Keep close prove decide. Quality name foreign identify pressure.",
+        "bio": "Others impact put town chance knowledge live. Statement Republican wear affect whether its different. Full baby back mission."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
