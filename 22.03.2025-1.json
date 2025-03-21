@@ -1,0 +1,25 @@
+{
+    "name": "Justin Nelson Jr.",
+    "age": 30,
+    "address": {
+        "street": "Meredith Pike",
+        "city": "Garciaburgh",
+        "state": "Colorado",
+        "zip": "76407"
+    },
+    "contact": {
+        "phone": "001-966-730-8603x3537",
+        "servicePhone": "800427686"
+    },
+    "birthday": "1995-16-03",
+    "ip": "210.111.239.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Many discover stay common himself discover factor. Model up mention child agreement. Maybe street recent wife.",
+        "bio": "Less year information serve. Parent middle simple sound do idea similar. Region forward source region."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
