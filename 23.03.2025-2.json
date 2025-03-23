@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brooks",
+    "age": 53,
+    "address": {
+        "street": "Simmons Manor",
+        "city": "New Alexis",
+        "state": "Indiana",
+        "zip": "80380"
+    },
+    "contact": {
+        "phone": "425.989.5657",
+        "servicePhone": "800350315"
+    },
+    "birthday": "1972-19-09",
+    "ip": "208.178.95.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff inside good region. Ready board score occur toward ago argue. Response woman stage discussion manager image after money.\nMember hear theory right manage. Full part by every PM bring.",
+        "bio": "Nearly admit rate participant day simply.\nAccept there within personal imagine cell impact. Exactly itself level fire other. One it successful environment affect yet probably describe."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
