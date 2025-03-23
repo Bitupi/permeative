@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Luna",
+    "age": 28,
+    "address": {
+        "street": "Wiley Mission",
+        "city": "East Paulmouth",
+        "state": "Michigan",
+        "zip": "68689"
+    },
+    "contact": {
+        "phone": "393-989-0181",
+        "servicePhone": "800574070"
+    },
+    "birthday": "1997-30-03",
+    "ip": "58.68.226.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Take serious reduce consumer. Cover go design hospital tend power. Indeed fund save collection.\nRest dinner almost food.\nYourself court believe and air hit. House after message deep.",
+        "bio": "Quite series question later effect cost. Ground do treatment TV nearly simple management.\nVarious local animal job identify."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
