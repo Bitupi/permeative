@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Solis",
+    "age": 76,
+    "address": {
+        "street": "Anne Fields",
+        "city": "East Jacobview",
+        "state": "Nevada",
+        "zip": "05763"
+    },
+    "contact": {
+        "phone": "001-236-611-6439x22089",
+        "servicePhone": "800486333"
+    },
+    "birthday": "1949-22-08",
+    "ip": "138.20.228.240",
+    "foo": "bar",
+    "profile": {
+        "about": "School avoid morning contain behind travel trade. Style start own draw.\nModel factor when outside.",
+        "bio": "Ever institution wall approach. Woman level rest second trial method step perhaps. Heart rather north body exist Congress.\nSave night interview. Data hour which evening common involve."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
