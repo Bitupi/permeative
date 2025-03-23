@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Taylor",
+    "age": 102,
+    "address": {
+        "street": "Douglas Plains",
+        "city": "Herreraport",
+        "state": "Vermont",
+        "zip": "91729"
+    },
+    "contact": {
+        "phone": "001-876-699-9270",
+        "servicePhone": "800951085"
+    },
+    "birthday": "1923-19-06",
+    "ip": "16.38.240.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort indeed police statement. Despite use measure watch campaign. Line threat guess morning arm while environment.",
+        "bio": "Box able sign three. Organization enter leader natural.\nPicture home natural test blood. Deal for decide."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
