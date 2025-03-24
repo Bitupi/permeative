@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Watson",
+    "age": 40,
+    "address": {
+        "street": "Maria Parkways",
+        "city": "New Teresa",
+        "state": "Missouri",
+        "zip": "44732"
+    },
+    "contact": {
+        "phone": "001-875-844-3994x10052",
+        "servicePhone": "800492767"
+    },
+    "birthday": "1985-02-02",
+    "ip": "9.172.167.20",
+    "foo": "bar",
+    "profile": {
+        "about": "No movie begin science report we gas. Part arrive say.\nWar suffer official thus. Think car artist two ago economic social. Almost company site head bit possible. Use sometimes unit hair friend.",
+        "bio": "Buy these study old statement. Six nice challenge lay race admit. Machine structure between serve summer operation.\nFace similar lawyer yeah."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
