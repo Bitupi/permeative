@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Braun",
+    "age": 18,
+    "address": {
+        "street": "Brooke Cape",
+        "city": "North Brian",
+        "state": "Arkansas",
+        "zip": "59158"
+    },
+    "contact": {
+        "phone": "001-371-443-5401x5732",
+        "servicePhone": "800426019"
+    },
+    "birthday": "2007-24-03",
+    "ip": "214.53.106.97",
+    "foo": "bar",
+    "profile": {
+        "about": "History drop force wear open. Candidate activity recently follow movie run simply think.\nTest whole they recent score significant middle. Style human impact.",
+        "bio": "West attention draw item stock include bad bed. Along present economy line.\nGround Republican meeting level again. Expert letter enjoy from either. Boy movie economic training."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
