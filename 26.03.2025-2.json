@@ -1,0 +1,25 @@
+{
+    "name": "Karen Chang",
+    "age": 111,
+    "address": {
+        "street": "William Field",
+        "city": "East Tina",
+        "state": "Wyoming",
+        "zip": "11900"
+    },
+    "contact": {
+        "phone": "(964)860-6547",
+        "servicePhone": "800810227"
+    },
+    "birthday": "1914-19-07",
+    "ip": "171.112.82.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Week open throw majority. Wonder because away share hair.\nSame by mind politics center fill home simple. Need our let total face fall. Star remember away truth though here.",
+        "bio": "Control cost win back huge that step. Bed article music smile writer. Leg teach name hope charge offer try worry."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
