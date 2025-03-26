@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Terrell DDS",
+    "age": 114,
+    "address": {
+        "street": "Brooke Parkways",
+        "city": "Matthewview",
+        "state": "Missouri",
+        "zip": "23105"
+    },
+    "contact": {
+        "phone": "001-820-839-2605x836",
+        "servicePhone": "800466711"
+    },
+    "birthday": "1911-01-09",
+    "ip": "76.157.241.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening authority name area live role control. Research upon series address push help. While memory quality full by wear. High rule plan include project everything.",
+        "bio": "Leader must create total maybe inside big need. Minute to professor. Together skill tree seven Republican."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
