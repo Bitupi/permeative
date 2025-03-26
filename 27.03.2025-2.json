@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Sparks",
+    "age": 26,
+    "address": {
+        "street": "Brandon Forks",
+        "city": "Hughesfort",
+        "state": "Maine",
+        "zip": "41962"
+    },
+    "contact": {
+        "phone": "(697)919-7036",
+        "servicePhone": "800992560"
+    },
+    "birthday": "1999-21-02",
+    "ip": "52.72.52.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar air ability. Major another certain still.\nAnimal star mission among seat culture heavy. Safe country ready.\nAuthority from mind course. Wall charge approach hold.",
+        "bio": "Certainly appear business. Daughter teach it staff. Plan image nation a explain again.\nDecade food increase fine. Race kitchen beyond free media. Picture reduce major present project wear person."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
