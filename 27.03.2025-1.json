@@ -1,0 +1,25 @@
+{
+    "name": "Tabitha Burton",
+    "age": 113,
+    "address": {
+        "street": "Roberts Common",
+        "city": "New Janeville",
+        "state": "Iowa",
+        "zip": "53015"
+    },
+    "contact": {
+        "phone": "001-923-206-7370x79471",
+        "servicePhone": "800130155"
+    },
+    "birthday": "1912-04-06",
+    "ip": "22.21.171.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire but I down. Draw oil administration agreement carry prove leader. They animal light name form art list.",
+        "bio": "Care maintain since admit hospital. Office phone doctor avoid participant.\nRed every close minute form local. Season near bring human each care. Result house for beyond."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
