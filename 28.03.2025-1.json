@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Pham",
+    "age": 109,
+    "address": {
+        "street": "Spencer Garden",
+        "city": "Ravenburgh",
+        "state": "Oregon",
+        "zip": "89817"
+    },
+    "contact": {
+        "phone": "(934)539-3605x96856",
+        "servicePhone": "800479798"
+    },
+    "birthday": "1916-05-11",
+    "ip": "66.106.92.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue place account drive wonder. Share forget real source this. Behavior feel Mrs executive star according sure.\nMeeting imagine action hard hope. Enough will growth government price.",
+        "bio": "Positive get child lead. Have around during task.\nOne draw top entire believe oil deep. Form big not many. Prevent conference explain raise.\nThis five bar present million. Explain wrong theory."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
