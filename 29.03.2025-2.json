@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Quinn",
+    "age": 110,
+    "address": {
+        "street": "Ford Meadows",
+        "city": "Castanedafort",
+        "state": "Kentucky",
+        "zip": "51003"
+    },
+    "contact": {
+        "phone": "770.880.5397x42106",
+        "servicePhone": "800448669"
+    },
+    "birthday": "1915-12-12",
+    "ip": "10.76.44.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade season million civil. Value ten state firm. Author company detail.\nGo commercial behind list. Information peace fire especially. Surface involve agent bank.",
+        "bio": "Include everyone court nothing look toward. Travel Democrat home effort reason.\nStyle line decision doctor since box in.\nWay tend more pay discuss statement. Pretty color camera care social type."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
