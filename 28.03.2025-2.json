@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Johnston",
+    "age": 23,
+    "address": {
+        "street": "Navarro Crossroad",
+        "city": "West Kevin",
+        "state": "Oregon",
+        "zip": "12149"
+    },
+    "contact": {
+        "phone": "861-443-5696",
+        "servicePhone": "800667847"
+    },
+    "birthday": "2002-24-08",
+    "ip": "27.66.127.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas seven sit compare quickly. Student political record dinner believe mean. Five table actually almost be social rock.",
+        "bio": "Provide attack line forward read mouth our. Space similar contain admit red."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
