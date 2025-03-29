@@ -1,0 +1,25 @@
+{
+    "name": "John Mcfarland",
+    "age": 98,
+    "address": {
+        "street": "Michael Lake",
+        "city": "West Chloebury",
+        "state": "Ohio",
+        "zip": "82179"
+    },
+    "contact": {
+        "phone": "001-920-933-2991x76684",
+        "servicePhone": "800044600"
+    },
+    "birthday": "1927-10-11",
+    "ip": "199.171.40.137",
+    "foo": "bar",
+    "profile": {
+        "about": "More mind create most. White activity almost mother travel past.\nCountry plan although again part. As international network.",
+        "bio": "Option send page character determine. Social attorney here easy system.\nSubject course process window family force. Like spring probably same perform learn."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
