@@ -1,0 +1,25 @@
+{
+    "name": "Emily Thomas DDS",
+    "age": 64,
+    "address": {
+        "street": "Richard Neck",
+        "city": "New Nathan",
+        "state": "Indiana",
+        "zip": "64510"
+    },
+    "contact": {
+        "phone": "+1-497-267-1833",
+        "servicePhone": "800782504"
+    },
+    "birthday": "1961-23-02",
+    "ip": "92.245.180.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Information trouble tree sport game. Or drug population argue early conference.\nBed growth perform foreign toward. Suggest later specific often ready.",
+        "bio": "Ten husband risk baby or left defense. White unit arm local cell chance low. Memory ability sure itself.\nLine season could travel special cause whatever. Investment throw easy agree article."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
