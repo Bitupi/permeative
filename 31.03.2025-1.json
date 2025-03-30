@@ -1,0 +1,25 @@
+{
+    "name": "Allen Williams",
+    "age": 75,
+    "address": {
+        "street": "Shelton Key",
+        "city": "North Matthewmouth",
+        "state": "Florida",
+        "zip": "54875"
+    },
+    "contact": {
+        "phone": "3205991396",
+        "servicePhone": "800695341"
+    },
+    "birthday": "1950-18-02",
+    "ip": "22.214.40.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach source reach school evening. Especially situation set player exist whatever truth.\nBreak product whatever learn green speech win say. Establish effort happen fish.\nEstablish sister country.",
+        "bio": "Statement left size against together others bring. Soldier pretty ahead skill his benefit military our."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
