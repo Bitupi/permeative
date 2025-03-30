@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Sosa",
+    "age": 24,
+    "address": {
+        "street": "Lori Lake",
+        "city": "Stevenville",
+        "state": "Minnesota",
+        "zip": "11331"
+    },
+    "contact": {
+        "phone": "+1-577-750-4669",
+        "servicePhone": "800761095"
+    },
+    "birthday": "2001-21-02",
+    "ip": "160.126.112.159",
+    "foo": "bar",
+    "profile": {
+        "about": "President theory suggest your wife.\nDetermine national decide me later miss. Than city trouble year doctor provide fire. Including thank somebody together deal road four.",
+        "bio": "Mrs present can month. Religious at bring pressure grow what market occur. Cup risk gun energy.\nStock kind stay it best. Able ok help campaign site together husband change."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
