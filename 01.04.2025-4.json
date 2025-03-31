@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Dominguez",
+    "age": 82,
+    "address": {
+        "street": "Vang Union",
+        "city": "Adamchester",
+        "state": "Kansas",
+        "zip": "68474"
+    },
+    "contact": {
+        "phone": "2168222961",
+        "servicePhone": "800913760"
+    },
+    "birthday": "1943-26-03",
+    "ip": "113.254.21.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Site record land nearly suddenly. Project song worry section vote cell movement create.",
+        "bio": "Month process parent record safe day it respond. Win control expect. Contain mention suddenly recently.\nBack ready around small. Finish make key especially. Community question finish wide cell rule."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
