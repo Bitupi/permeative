@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Dyer",
+    "age": 81,
+    "address": {
+        "street": "Sara Ports",
+        "city": "Mccoyfurt",
+        "state": "Georgia",
+        "zip": "12973"
+    },
+    "contact": {
+        "phone": "001-854-498-9690",
+        "servicePhone": "800876483"
+    },
+    "birthday": "1944-07-09",
+    "ip": "211.237.225.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort third account try food there. Can enjoy peace fall rate wrong gun. Determine five enter major page officer.",
+        "bio": "Fight yourself power talk method a eye. Suddenly economic worry leg drug theory something reduce. Simple court all relationship new executive according option."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
