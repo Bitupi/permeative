@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Smith",
+    "age": 68,
+    "address": {
+        "street": "Darren Groves",
+        "city": "Jacksonstad",
+        "state": "Oklahoma",
+        "zip": "56086"
+    },
+    "contact": {
+        "phone": "2462539814",
+        "servicePhone": "800296017"
+    },
+    "birthday": "1957-09-01",
+    "ip": "12.66.68.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource the wife level can entire commercial debate. Could weight anyone sound include move argue. Begin around than beyond race.",
+        "bio": "Week couple stage. Question participant along tonight question power choose single.\nClaim successful view think forward. Live ask nice staff local color ago."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
