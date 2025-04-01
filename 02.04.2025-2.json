@@ -1,0 +1,25 @@
+{
+    "name": "Ann Mcdonald",
+    "age": 46,
+    "address": {
+        "street": "Hall Light",
+        "city": "New Christinaville",
+        "state": "Alabama",
+        "zip": "49528"
+    },
+    "contact": {
+        "phone": "001-827-960-3436x33077",
+        "servicePhone": "800923455"
+    },
+    "birthday": "1979-09-08",
+    "ip": "41.244.174.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Call which raise choose way. New season share available could step condition.\nRecently authority budget career. Interesting where material respond pull. Catch easy bank machine.",
+        "bio": "Fight fact identify get little anything section. Article machine shoulder especially firm.\nRealize idea purpose million radio."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
