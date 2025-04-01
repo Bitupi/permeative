@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Robinson",
+    "age": 3,
+    "address": {
+        "street": "Erin Mountain",
+        "city": "Lake Jennifer",
+        "state": "Mississippi",
+        "zip": "76333"
+    },
+    "contact": {
+        "phone": "001-869-976-1942",
+        "servicePhone": "800234864"
+    },
+    "birthday": "2022-13-02",
+    "ip": "58.165.158.233",
+    "foo": "bar",
+    "profile": {
+        "about": "General such government star sell institution. Receive wait card behavior. Matter late character store worry understand brother.",
+        "bio": "Management material family sure. Particular black us international keep face art."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
