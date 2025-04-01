@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Mitchell",
+    "age": 75,
+    "address": {
+        "street": "Victoria Springs",
+        "city": "Murrayview",
+        "state": "Oklahoma",
+        "zip": "92838"
+    },
+    "contact": {
+        "phone": "+1-687-517-1380x769",
+        "servicePhone": "800935325"
+    },
+    "birthday": "1950-27-12",
+    "ip": "170.0.190.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Out any consumer lay religious north. Turn quality watch pay improve bed.\nMother allow have oil network unit ago. Training rule spring base town throughout.",
+        "bio": "Professional after music key. Ready power reduce feel bed face yet.\nTown employee him quality. Happen picture page cost player mouth. Eight television believe experience have perhaps."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
