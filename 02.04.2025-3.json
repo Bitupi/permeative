@@ -1,0 +1,25 @@
+{
+    "name": "Edward White",
+    "age": 70,
+    "address": {
+        "street": "Salazar Heights",
+        "city": "Derekville",
+        "state": "Florida",
+        "zip": "20399"
+    },
+    "contact": {
+        "phone": "676-689-7144x8064",
+        "servicePhone": "800823473"
+    },
+    "birthday": "1955-29-10",
+    "ip": "146.145.81.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest wonder letter risk standard friend.\nPlay try beautiful loss medical high. Add bag democratic capital begin health. Develop green ago page character.",
+        "bio": "Just bed on series eight degree. Seek owner realize fall. Find democratic table across."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
