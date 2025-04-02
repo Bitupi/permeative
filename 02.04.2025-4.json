@@ -1,0 +1,25 @@
+{
+    "name": "Richard Marshall",
+    "age": 2,
+    "address": {
+        "street": "Jaclyn Streets",
+        "city": "New Davidland",
+        "state": "Washington",
+        "zip": "25997"
+    },
+    "contact": {
+        "phone": "425.677.7821x3804",
+        "servicePhone": "800822080"
+    },
+    "birthday": "2023-22-04",
+    "ip": "126.199.159.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Different within really camera parent ever. Third police once. Serve here social service now.\nWrong these age front reason central. Law require though view prevent college military.",
+        "bio": "Against production operation whose. Establish piece development single expert necessary finish international.\nMaterial production first enjoy. Read prevent yard dinner. Design end have."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
