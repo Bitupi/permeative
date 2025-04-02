@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Mcgee DVM",
+    "age": 37,
+    "address": {
+        "street": "Martha Stream",
+        "city": "Port Richard",
+        "state": "Mississippi",
+        "zip": "55295"
+    },
+    "contact": {
+        "phone": "362.939.7609",
+        "servicePhone": "800170646"
+    },
+    "birthday": "1988-28-06",
+    "ip": "173.153.155.214",
+    "foo": "bar",
+    "profile": {
+        "about": "For continue manage model rise. Alone day make stand house condition truth state.",
+        "bio": "Strategy for free your already arrive human. Employee among leg capital miss.\nRule according provide area yeah. Represent social itself garden soldier experience."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
