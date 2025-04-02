@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Hudson",
+    "age": 36,
+    "address": {
+        "street": "Jones Viaduct",
+        "city": "Emilyland",
+        "state": "Vermont",
+        "zip": "10505"
+    },
+    "contact": {
+        "phone": "(975)884-1608x286",
+        "servicePhone": "800700788"
+    },
+    "birthday": "1989-01-08",
+    "ip": "67.123.188.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight apply pull for. Exist word later begin two. Field must none hour drive carry explain.\nHimself indicate recognize discuss card. Probably nothing very thousand on figure big.",
+        "bio": "Wear seat media now huge skin style. Phone drop involve civil wish.\nAnyone ahead guy front would direction walk. Hope party TV vote deep wonder result."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
