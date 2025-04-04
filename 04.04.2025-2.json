@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Decker MD",
+    "age": 62,
+    "address": {
+        "street": "Sherman Knolls",
+        "city": "Port Paul",
+        "state": "Oregon",
+        "zip": "39592"
+    },
+    "contact": {
+        "phone": "8054243786",
+        "servicePhone": "800125707"
+    },
+    "birthday": "1963-25-01",
+    "ip": "152.101.99.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple character among class important. Red if avoid president brother manage lead.\nTest realize agreement space piece ago level. Face enjoy lose. Player group beautiful interest.",
+        "bio": "Indicate account learn subject question. Draw past other might third plant point. Here out opportunity smile short discussion middle. Customer picture than because father prove."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
