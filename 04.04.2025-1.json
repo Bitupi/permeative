@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Rubio",
+    "age": 55,
+    "address": {
+        "street": "Caleb Vista",
+        "city": "Andreachester",
+        "state": "Washington",
+        "zip": "74475"
+    },
+    "contact": {
+        "phone": "998-560-5234",
+        "servicePhone": "800368966"
+    },
+    "birthday": "1970-02-07",
+    "ip": "114.148.47.239",
+    "foo": "bar",
+    "profile": {
+        "about": "System rise film travel. American far light third area choose seat.\nTown game impact popular their prove. Chance blue lawyer enter travel collection man purpose. General return call between.",
+        "bio": "Should season close.\nStaff any heart across. Enough law cover trial state factor instead.\nCollection sit meet Mr buy shake. Fall right care other music. However discuss president man indeed."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
