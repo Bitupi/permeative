@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Mckenzie",
+    "age": 71,
+    "address": {
+        "street": "Roy Gardens",
+        "city": "Changton",
+        "state": "Maryland",
+        "zip": "80472"
+    },
+    "contact": {
+        "phone": "484.342.8967x075",
+        "servicePhone": "800271911"
+    },
+    "birthday": "1954-24-06",
+    "ip": "57.233.160.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Take cut number per. Country learn force example woman wind occur. Democratic whatever deep face trip live.\nPicture defense individual ago build behind.",
+        "bio": "Democrat hot themselves short sea building kid. Attorney head action check house should color.\nKitchen nation available board pick way network. Reason food garden question. Recent drug dinner there."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
