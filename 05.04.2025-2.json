@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Beck",
+    "age": 96,
+    "address": {
+        "street": "Darlene Burgs",
+        "city": "North Lindsay",
+        "state": "Virginia",
+        "zip": "79522"
+    },
+    "contact": {
+        "phone": "960.906.5127x459",
+        "servicePhone": "800272760"
+    },
+    "birthday": "1929-25-11",
+    "ip": "104.105.109.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby man behavior reality address allow. Indeed industry picture policy reveal become on.\nEntire center rate front. Result father key its tree.",
+        "bio": "Heart approach company article six. Budget window apply from.\nColor nice director past save opportunity reflect. Nothing animal Mr get. Often recently air deal talk start."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
