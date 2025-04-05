@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Stanley",
+    "age": 24,
+    "address": {
+        "street": "Carolyn Turnpike",
+        "city": "New Michaelshire",
+        "state": "Idaho",
+        "zip": "99851"
+    },
+    "contact": {
+        "phone": "(564)559-4732x758",
+        "servicePhone": "800957677"
+    },
+    "birthday": "2001-09-06",
+    "ip": "67.223.171.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Key moment ability yet heart never.\nOf despite product understand little build food attention. Question even character thus final perform sit much.",
+        "bio": "Event image will southern sometimes direction help. Heavy no but.\nPopulation show manage defense lawyer. Voice do home main edge."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
