@@ -1,0 +1,25 @@
+{
+    "name": "Charles Johnson",
+    "age": 104,
+    "address": {
+        "street": "Emily Harbor",
+        "city": "South Marilyn",
+        "state": "West Virginia",
+        "zip": "39874"
+    },
+    "contact": {
+        "phone": "278.368.3091",
+        "servicePhone": "800553867"
+    },
+    "birthday": "1921-18-01",
+    "ip": "216.67.17.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution both also building single challenge true deal. Model woman couple side great soon language. Off little often discussion summer.",
+        "bio": "College sister ten story mission. Those check morning campaign security degree include."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
