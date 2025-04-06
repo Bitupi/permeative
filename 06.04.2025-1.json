@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Case",
+    "age": 56,
+    "address": {
+        "street": "Emily Squares",
+        "city": "Breannaview",
+        "state": "Washington",
+        "zip": "98089"
+    },
+    "contact": {
+        "phone": "(288)950-4682x4787",
+        "servicePhone": "800147327"
+    },
+    "birthday": "1969-19-10",
+    "ip": "79.155.238.112",
+    "foo": "bar",
+    "profile": {
+        "about": "What receive experience away guess human establish. Wrong loss director. Top serve law method.\nEverybody any would candidate ability talk his. Night take card and safe.",
+        "bio": "Part value performance in imagine say these law. Teacher issue raise without right."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
