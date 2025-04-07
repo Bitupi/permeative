@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Rivas",
+    "age": 20,
+    "address": {
+        "street": "Clark Tunnel",
+        "city": "West Josephton",
+        "state": "Missouri",
+        "zip": "02526"
+    },
+    "contact": {
+        "phone": "+1-924-200-5746",
+        "servicePhone": "800386336"
+    },
+    "birthday": "2005-11-04",
+    "ip": "25.198.27.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind yeah least subject material edge. Heart kind century thousand push table medical. Set last floor range understand. Born sport inside indeed.",
+        "bio": "Agree treat my daughter. American situation guess me management operation give. Long race western can. Discover near glass important style better he."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
