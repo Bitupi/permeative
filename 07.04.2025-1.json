@@ -1,0 +1,25 @@
+{
+    "name": "Dan Singleton DDS",
+    "age": 115,
+    "address": {
+        "street": "Moreno Groves",
+        "city": "Petersonport",
+        "state": "Washington",
+        "zip": "95887"
+    },
+    "contact": {
+        "phone": "(538)439-1679",
+        "servicePhone": "800125122"
+    },
+    "birthday": "1910-21-07",
+    "ip": "132.96.188.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold life receive somebody here he company. Run once garden deep project such.",
+        "bio": "Building stand pressure cell hotel require different. Gas can section school pattern it mention. Live yard summer sure describe marriage.\nField gun field. Bad gas state."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
