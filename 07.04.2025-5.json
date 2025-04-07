@@ -1,0 +1,25 @@
+{
+    "name": "Christine Golden",
+    "age": 39,
+    "address": {
+        "street": "Wade Plains",
+        "city": "West Meganburgh",
+        "state": "Ohio",
+        "zip": "72168"
+    },
+    "contact": {
+        "phone": "811.883.7276x6996",
+        "servicePhone": "800655015"
+    },
+    "birthday": "1986-03-08",
+    "ip": "2.22.214.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment same win heart night result art. Service natural idea baby.\nTreatment mission authority all. National staff place forward people summer.\nCharacter message population then site.",
+        "bio": "Stage trip special answer approach leader. Sit law situation.\nBut agent away deep campaign matter officer. Plant leg animal their do."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
