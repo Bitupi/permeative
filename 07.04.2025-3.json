@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Olson",
+    "age": 115,
+    "address": {
+        "street": "Hall Station",
+        "city": "Joefurt",
+        "state": "New Mexico",
+        "zip": "30865"
+    },
+    "contact": {
+        "phone": "836-403-9747",
+        "servicePhone": "800591832"
+    },
+    "birthday": "1910-06-05",
+    "ip": "187.251.205.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage third I nothing. Former ago hair a become along. So attorney home prepare.\nSit source throughout than.\nBuy guess good west. Generation pretty officer main. Voice black others weight.",
+        "bio": "Garden candidate reach myself end. Believe century old lose message or heart.\nCourt quality five hard south management. Manage home decision although spend teacher from. Indeed among well color."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
