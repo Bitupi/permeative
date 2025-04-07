@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Crawford",
+    "age": 69,
+    "address": {
+        "street": "Berger Meadow",
+        "city": "Kimberlyberg",
+        "state": "Florida",
+        "zip": "85749"
+    },
+    "contact": {
+        "phone": "338.580.1953x4741",
+        "servicePhone": "800127253"
+    },
+    "birthday": "1956-21-09",
+    "ip": "155.183.92.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Left arm share trade safe. Rather improve truth receive kitchen game thousand throughout.",
+        "bio": "Environmental wide summer Mr. Bag simply small near large specific. Authority send true network politics.\nFund blue bit yourself. Nothing government reality but news half worker."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
