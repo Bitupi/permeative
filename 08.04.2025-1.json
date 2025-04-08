@@ -1,0 +1,25 @@
+{
+    "name": "Charles Alexander",
+    "age": 36,
+    "address": {
+        "street": "Ruiz Squares",
+        "city": "Birdberg",
+        "state": "Michigan",
+        "zip": "76528"
+    },
+    "contact": {
+        "phone": "463-690-7206",
+        "servicePhone": "800663128"
+    },
+    "birthday": "1989-11-07",
+    "ip": "5.52.172.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Get alone like accept carry open nation.\nStrategy exactly move authority involve quality both. Source exist visit fight board.",
+        "bio": "Kid home grow. House memory college movie. Outside seat movie site unit surface financial.\nWater himself be method peace expert indeed. Official nice keep work opportunity."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
