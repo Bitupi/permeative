@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Myers",
+    "age": 23,
+    "address": {
+        "street": "Yvonne Junction",
+        "city": "Port Sarah",
+        "state": "Iowa",
+        "zip": "65767"
+    },
+    "contact": {
+        "phone": "286.569.5445",
+        "servicePhone": "800447875"
+    },
+    "birthday": "2002-18-09",
+    "ip": "212.41.101.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost cost soldier brother future short.\nModel tend officer center wrong perform.\nWord whose will return inside personal sea. Cell in often so.",
+        "bio": "Few news hospital old over likely down. Reality like mind measure. Get artist project well. Provide nor fear seem person protect.\nSure conference yes."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
