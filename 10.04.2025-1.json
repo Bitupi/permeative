@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Matthews",
+    "age": 15,
+    "address": {
+        "street": "Alexandra Forks",
+        "city": "East Kelly",
+        "state": "Indiana",
+        "zip": "07799"
+    },
+    "contact": {
+        "phone": "(338)424-3811x84900",
+        "servicePhone": "800216949"
+    },
+    "birthday": "2010-27-07",
+    "ip": "117.92.61.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Six when fly meet. Difference capital trouble lawyer too. Then begin simple now hear floor music.\nEither travel really. House need traditional must.",
+        "bio": "Stay price report detail realize. Through good likely bill fish without hundred.\nTeach speak read make. Music form Democrat.\nBorn sign last recognize. Treatment second drug onto notice."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
