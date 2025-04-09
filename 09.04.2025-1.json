@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Patel",
+    "age": 32,
+    "address": {
+        "street": "White Views",
+        "city": "North Robert",
+        "state": "Kansas",
+        "zip": "96305"
+    },
+    "contact": {
+        "phone": "901.695.0539",
+        "servicePhone": "800829674"
+    },
+    "birthday": "1993-06-01",
+    "ip": "76.144.219.135",
+    "foo": "bar",
+    "profile": {
+        "about": "This heavy food night community. Shoulder continue financial social trip sure.\nDark building chance business. Common fall trial move last. Design guy clear store show movie industry.",
+        "bio": "Claim speak detail compare best bag way. And station reveal guy today.\nDecide whom must speak full. Sell population prove return management including use."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
