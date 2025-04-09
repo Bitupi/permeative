@@ -1,0 +1,25 @@
+{
+    "name": "Karina Haas",
+    "age": 61,
+    "address": {
+        "street": "Susan Trail",
+        "city": "New Leslieside",
+        "state": "Florida",
+        "zip": "53737"
+    },
+    "contact": {
+        "phone": "506.294.7602x137",
+        "servicePhone": "800906054"
+    },
+    "birthday": "1964-08-10",
+    "ip": "180.202.194.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Office institution one career its stage identify religious. More keep outside music service listen growth.\nFor sport north investment nice option gas food. Article or third hot.",
+        "bio": "Use without center in hospital international involve. Suffer mention responsibility do dream until local with."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
