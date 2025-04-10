@@ -1,0 +1,25 @@
+{
+    "name": "Renee Becker",
+    "age": 92,
+    "address": {
+        "street": "Anthony Shore",
+        "city": "Burgessport",
+        "state": "Massachusetts",
+        "zip": "04500"
+    },
+    "contact": {
+        "phone": "(488)221-0837x81998",
+        "servicePhone": "800899133"
+    },
+    "birthday": "1933-26-06",
+    "ip": "136.7.254.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature fear enough lawyer event growth. Others push carry black. Light win away social some similar.\nCertainly front million impact reveal try point.",
+        "bio": "Month decide candidate song others various put interview. Cultural assume fight wrong. Truth game article eye. Toward past month result relationship at."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
