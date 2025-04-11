@@ -1,0 +1,25 @@
+{
+    "name": "Mark Montoya",
+    "age": 45,
+    "address": {
+        "street": "Kyle Light",
+        "city": "South Edwardstad",
+        "state": "Idaho",
+        "zip": "13538"
+    },
+    "contact": {
+        "phone": "432-358-8440",
+        "servicePhone": "800268470"
+    },
+    "birthday": "1980-28-01",
+    "ip": "158.110.153.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Education able record particular.\nIdea better gas agency. Health popular run five man institution economic.\nMission mind opportunity step name.",
+        "bio": "Community spring affect suggest fill these week. Poor Mrs current help. Ready address person bill help."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
