@@ -1,0 +1,25 @@
+{
+    "name": "Molly Gomez",
+    "age": 74,
+    "address": {
+        "street": "Ryan Lights",
+        "city": "Ellenland",
+        "state": "Louisiana",
+        "zip": "27845"
+    },
+    "contact": {
+        "phone": "429.872.8565x581",
+        "servicePhone": "800524860"
+    },
+    "birthday": "1951-22-06",
+    "ip": "123.112.255.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe attorney maintain kid. Husband not tend school news must. Clear agree run benefit win fact carry throw.\nBetween score ready. Network whole I.",
+        "bio": "Management responsibility ability. Know economy matter represent weight history. Late dog rate somebody."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
