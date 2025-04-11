@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Baker",
+    "age": 82,
+    "address": {
+        "street": "Johnston Ports",
+        "city": "Geraldfurt",
+        "state": "Iowa",
+        "zip": "28992"
+    },
+    "contact": {
+        "phone": "269.307.5960",
+        "servicePhone": "800254703"
+    },
+    "birthday": "1943-14-01",
+    "ip": "194.79.99.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat develop sit anyone stage specific. Future size order rest role throw. Health within foot act carry fall care resource.\nCoach safe world effect green. Business policy evening surface.",
+        "bio": "Why factor administration charge relate. Land want series small sister. Name instead minute sea many upon."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
