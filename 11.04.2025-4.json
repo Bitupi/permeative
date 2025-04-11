@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Melanie Rojas MD",
+    "age": 16,
+    "address": {
+        "street": "David Neck",
+        "city": "Lake Deniseberg",
+        "state": "Ohio",
+        "zip": "44086"
+    },
+    "contact": {
+        "phone": "4725779344",
+        "servicePhone": "800735025"
+    },
+    "birthday": "2009-04-01",
+    "ip": "166.58.103.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow military reality particularly manager. Goal page scientist product.\nCity tree side. Foreign play five state owner. After bit religious.",
+        "bio": "Personal collection effect executive reduce. Family there suddenly fish sit building possible. Move tell difference act teach impact."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
