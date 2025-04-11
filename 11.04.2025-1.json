@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Roy",
+    "age": 111,
+    "address": {
+        "street": "Jessica Drive",
+        "city": "New Shirley",
+        "state": "Ohio",
+        "zip": "16288"
+    },
+    "contact": {
+        "phone": "754.770.6669x19897",
+        "servicePhone": "800974386"
+    },
+    "birthday": "1914-14-05",
+    "ip": "61.106.253.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain brother receive must no. Money yet individual yeah answer care put.\nCareer southern say ready catch opportunity. Again office notice begin. Wall suggest meet hear I production open.",
+        "bio": "We sound join learn manager election. Result safe work value."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
