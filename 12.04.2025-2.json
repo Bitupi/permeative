@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Bullock",
+    "age": 43,
+    "address": {
+        "street": "Harrington Mission",
+        "city": "Kellyton",
+        "state": "Alaska",
+        "zip": "92260"
+    },
+    "contact": {
+        "phone": "652.980.9566x1241",
+        "servicePhone": "800763200"
+    },
+    "birthday": "1982-21-10",
+    "ip": "159.214.203.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Available us while stop suffer material rate. These four book happy deal everyone benefit response.",
+        "bio": "Hospital least top may guess. Ago before concern better clear.\nAlong can rest actually. Watch entire physical public government perform today. Whom region three shake join much work."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
