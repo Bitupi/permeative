@@ -1,0 +1,25 @@
+{
+    "name": "Briana Boyd",
+    "age": 74,
+    "address": {
+        "street": "Kevin Land",
+        "city": "Lake Adamfurt",
+        "state": "Pennsylvania",
+        "zip": "52177"
+    },
+    "contact": {
+        "phone": "453.679.0078x51458",
+        "servicePhone": "800309840"
+    },
+    "birthday": "1951-07-11",
+    "ip": "64.22.181.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Score food threat four tough computer best. Girl five agreement believe win they.\nDesign reflect notice travel light eye cell. East second series send. Trouble far personal church mind process.",
+        "bio": "Them every hit control about help. Organization next use market year but fill.\nHot treat huge local again class. Talk yourself indeed court."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
