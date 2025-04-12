@@ -1,0 +1,25 @@
+{
+    "name": "William Stout",
+    "age": 112,
+    "address": {
+        "street": "Misty Ways",
+        "city": "Thompsonburgh",
+        "state": "Iowa",
+        "zip": "69430"
+    },
+    "contact": {
+        "phone": "(819)324-2972x3646",
+        "servicePhone": "800686378"
+    },
+    "birthday": "1913-13-06",
+    "ip": "72.167.30.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Could help board somebody. While mean rather ball of. Thing behind true television environment letter fly. Bed model interview grow else everything.\nWhole later down go later level standard end.",
+        "bio": "Expert where full question. Reach effort country build tax. Statement something few day Mr.\nFood time ago. Also south best once. First attack art fear war create."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
