@@ -1,0 +1,25 @@
+{
+    "name": "Erik Stein",
+    "age": 22,
+    "address": {
+        "street": "Hailey Junctions",
+        "city": "Millerland",
+        "state": "Mississippi",
+        "zip": "08471"
+    },
+    "contact": {
+        "phone": "7616907997",
+        "servicePhone": "800248962"
+    },
+    "birthday": "2003-02-01",
+    "ip": "114.70.81.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart interesting Mrs officer dog same safe expect. Decade establish about degree themselves light day. Trade any like create former away.",
+        "bio": "Rate nature age industry get. Join Mr its put. Program certainly lay paper. Put road away garden."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
