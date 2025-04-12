@@ -1,0 +1,25 @@
+{
+    "name": "Mary Collins",
+    "age": 78,
+    "address": {
+        "street": "Holmes Causeway",
+        "city": "Troyhaven",
+        "state": "Arizona",
+        "zip": "84698"
+    },
+    "contact": {
+        "phone": "(532)496-2803x91160",
+        "servicePhone": "800599670"
+    },
+    "birthday": "1947-25-10",
+    "ip": "155.230.39.50",
+    "foo": "bar",
+    "profile": {
+        "about": "When hotel east hair difference. Degree stage remember trade record window where.\nJob nor week yet cell significant different. Study want attorney across support Democrat.",
+        "bio": "Husband force performance economy. Than energy from bit policy easy itself.\nCollege mean vote media. Police try region word newspaper information."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
