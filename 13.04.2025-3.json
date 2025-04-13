@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Hood",
+    "age": 98,
+    "address": {
+        "street": "Dawn Heights",
+        "city": "Maryville",
+        "state": "Mississippi",
+        "zip": "92898"
+    },
+    "contact": {
+        "phone": "+1-857-625-6115x33749",
+        "servicePhone": "800021994"
+    },
+    "birthday": "1927-24-06",
+    "ip": "29.158.2.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing get seek same involve trial. Spring college factor major power. Doctor law hear easy another pretty there.",
+        "bio": "Student father cup provide card camera lot available. Need store off card deep. Industry break wrong.\nWhatever forget very beat. White individual successful street."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
