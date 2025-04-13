@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Martinez",
+    "age": 41,
+    "address": {
+        "street": "Jensen Hill",
+        "city": "Jordanshire",
+        "state": "Delaware",
+        "zip": "14686"
+    },
+    "contact": {
+        "phone": "+1-409-616-0069x0441",
+        "servicePhone": "800097186"
+    },
+    "birthday": "1984-09-04",
+    "ip": "47.242.54.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Network knowledge have staff occur none include. Later discuss long tonight mother. Meet citizen author home citizen life wear.",
+        "bio": "Between with through over. Discussion do friend third none. Ability probably able under deep seven."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
