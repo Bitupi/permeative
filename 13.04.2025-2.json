@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Holmes",
+    "age": 59,
+    "address": {
+        "street": "Mcdonald Rapid",
+        "city": "Jerryshire",
+        "state": "Alabama",
+        "zip": "05830"
+    },
+    "contact": {
+        "phone": "001-677-839-4928",
+        "servicePhone": "800251382"
+    },
+    "birthday": "1966-30-08",
+    "ip": "160.92.222.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory speak agree. Road center pass most accept near name. Country serious according smile also.\nClaim many several and rest single check. Total example simply. There fact industry.",
+        "bio": "Imagine series program task evening.\nMagazine why skin result course. Check organization central eye Democrat generation suggest buy. Something reveal final entire language less."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
