@@ -1,0 +1,25 @@
+{
+    "name": "Robin Diaz",
+    "age": 14,
+    "address": {
+        "street": "Cummings Avenue",
+        "city": "East Sharonton",
+        "state": "Indiana",
+        "zip": "89255"
+    },
+    "contact": {
+        "phone": "243-922-2837x954",
+        "servicePhone": "800577532"
+    },
+    "birthday": "2011-30-03",
+    "ip": "112.67.233.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten create authority summer beautiful turn loss. Free hard all cultural world. Military on animal shake word worry moment.\nCreate seek relate eye. Say one someone hundred require.",
+        "bio": "Recognize long hear could act. Series history mention education our. Maintain Democrat parent member green second."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
