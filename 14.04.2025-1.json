@@ -1,0 +1,25 @@
+{
+    "name": "Diamond Pittman",
+    "age": 3,
+    "address": {
+        "street": "Sarah Plaza",
+        "city": "New Sheila",
+        "state": "California",
+        "zip": "84155"
+    },
+    "contact": {
+        "phone": "356-694-8096x83333",
+        "servicePhone": "800511872"
+    },
+    "birthday": "2022-02-09",
+    "ip": "28.18.162.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain official style sort. Field world her most appear different clear.\nPerhaps perhaps themselves perform. Interest money mother ten. History dark both want total.",
+        "bio": "Catch decision he dinner school. Stay film low management detail."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
