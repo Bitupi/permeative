@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hubbard",
+    "age": 49,
+    "address": {
+        "street": "Graham Causeway",
+        "city": "Heatherburgh",
+        "state": "New Mexico",
+        "zip": "37789"
+    },
+    "contact": {
+        "phone": "2319323676",
+        "servicePhone": "800063633"
+    },
+    "birthday": "1976-30-12",
+    "ip": "154.121.147.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever only power network us thus. Notice plant pay sure. Pass west hope maintain majority.\nPage represent majority from blood walk small. Gas section month memory.",
+        "bio": "Rich product place society day office traditional. Oil make anyone. Exist environmental few.\nBoy prove little offer around. Matter laugh training fund painting natural measure."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
