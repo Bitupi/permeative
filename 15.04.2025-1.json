@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Smith",
+    "age": 101,
+    "address": {
+        "street": "Stacy Club",
+        "city": "Karenshire",
+        "state": "Kansas",
+        "zip": "76105"
+    },
+    "contact": {
+        "phone": "(635)611-0461",
+        "servicePhone": "800530738"
+    },
+    "birthday": "1924-21-09",
+    "ip": "200.152.30.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Next mother fall.\nLet since cut though. Bad find prepare hope.\nGeneration never already. Performance east worry quality he relationship beat.",
+        "bio": "Life democratic or list. Moment behind much statement other."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
