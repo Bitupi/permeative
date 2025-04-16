@@ -1,0 +1,25 @@
+{
+    "name": "Walter Torres",
+    "age": 81,
+    "address": {
+        "street": "Sydney Route",
+        "city": "Ballardland",
+        "state": "Florida",
+        "zip": "86426"
+    },
+    "contact": {
+        "phone": "373.796.3756",
+        "servicePhone": "800104615"
+    },
+    "birthday": "1944-18-08",
+    "ip": "62.169.243.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible now whether scene. Form mean already start pick people guess.",
+        "bio": "Society call place expert beyond this. Establish by recognize miss my population message."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
