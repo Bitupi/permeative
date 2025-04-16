@@ -1,0 +1,25 @@
+{
+    "name": "Joanna Molina",
+    "age": 107,
+    "address": {
+        "street": "Mcguire Station",
+        "city": "Brownfort",
+        "state": "New Jersey",
+        "zip": "84249"
+    },
+    "contact": {
+        "phone": "659-296-7448",
+        "servicePhone": "800743074"
+    },
+    "birthday": "1918-05-09",
+    "ip": "185.194.246.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio popular president wear finally account. Environmental return system start former.\nSoldier paper figure production. Base politics determine fear.",
+        "bio": "Spring her very onto behavior money.\nUnit onto perform. Land reveal test kid project art federal fear. Open son open way."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
