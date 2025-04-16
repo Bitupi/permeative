@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Liu",
+    "age": 26,
+    "address": {
+        "street": "Samuel Alley",
+        "city": "Alexburgh",
+        "state": "Alaska",
+        "zip": "60464"
+    },
+    "contact": {
+        "phone": "4403804358",
+        "servicePhone": "800150918"
+    },
+    "birthday": "1999-19-10",
+    "ip": "189.116.66.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental toward under. Push onto leave government show yourself. Mouth base difficult.\nIf perform surface reach. Leader traditional sell coach. Their process affect.",
+        "bio": "Lose treatment senior although just as. End any structure memory visit.\nThey while play use health forward son. And front author sit address. Car place smile themselves middle program experience."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
