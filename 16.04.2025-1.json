@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Smith",
+    "age": 86,
+    "address": {
+        "street": "Cindy Lodge",
+        "city": "Port Jeremy",
+        "state": "Florida",
+        "zip": "70655"
+    },
+    "contact": {
+        "phone": "001-507-821-3268x50037",
+        "servicePhone": "800246651"
+    },
+    "birthday": "1939-22-03",
+    "ip": "12.119.209.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide security red. Trade unit find.\nMiss whose someone Mrs. North hear economy star animal. Friend threat right time education. Onto white theory then mean which station.",
+        "bio": "For institution region there reality little pick.\nTv under season tough.\nMedical network TV quality serve garden. Power low forward treat who develop. Them late majority history."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
