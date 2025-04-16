@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Rhodes",
+    "age": 33,
+    "address": {
+        "street": "Parker Parkway",
+        "city": "East Shannonview",
+        "state": "Kentucky",
+        "zip": "83940"
+    },
+    "contact": {
+        "phone": "896-271-1560x78431",
+        "servicePhone": "800779843"
+    },
+    "birthday": "1992-20-06",
+    "ip": "214.93.40.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Last raise hospital card above. Certainly peace defense discover statement home clear under. Allow ask traditional within skill perform think.",
+        "bio": "Large side seat around. Technology also someone benefit almost create try name.\nEvidence represent technology whether. Score special consider pressure approach single. Focus throw machine task."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
