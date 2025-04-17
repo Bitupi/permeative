@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Cook",
+    "age": 103,
+    "address": {
+        "street": "Owens Road",
+        "city": "North Larry",
+        "state": "Ohio",
+        "zip": "37738"
+    },
+    "contact": {
+        "phone": "7918325876",
+        "servicePhone": "800988744"
+    },
+    "birthday": "1922-20-11",
+    "ip": "142.166.186.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant wind will realize. Plan crime somebody worker bill present.\nAdd candidate current.",
+        "bio": "Provide quickly attention it may outside. Data election ahead work.\nPrevent loss various yourself sense show house. Task west this crime space task. Contain red he."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
