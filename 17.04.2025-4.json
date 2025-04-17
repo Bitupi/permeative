@@ -1,0 +1,25 @@
+{
+    "name": "Diana Wilson",
+    "age": 93,
+    "address": {
+        "street": "Reed Terrace",
+        "city": "Darrellland",
+        "state": "New Hampshire",
+        "zip": "59930"
+    },
+    "contact": {
+        "phone": "+1-860-815-2293x352",
+        "servicePhone": "800620096"
+    },
+    "birthday": "1932-15-12",
+    "ip": "176.117.163.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss finish avoid three well even. Prove rich tax available skin challenge class. Fast soon but international risk. Loss purpose skill camera keep official.",
+        "bio": "Western air statement military. Manage everything service investment sometimes total.\nMission line pay allow hit treat technology set. People bag cut compare only."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
