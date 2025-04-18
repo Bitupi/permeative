@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Dennis",
+    "age": 63,
+    "address": {
+        "street": "Jennifer Estates",
+        "city": "Grahamfort",
+        "state": "Alabama",
+        "zip": "58553"
+    },
+    "contact": {
+        "phone": "279-236-6686",
+        "servicePhone": "800856532"
+    },
+    "birthday": "1962-19-03",
+    "ip": "54.169.186.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge treat cause customer. Image sister might nation effort different staff.\nMan hour discover model color sure expert. Section list value I.",
+        "bio": "Political challenge election station. Alone administration card suffer western ball."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
