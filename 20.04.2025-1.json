@@ -1,0 +1,25 @@
+{
+    "name": "David Johnson",
+    "age": 74,
+    "address": {
+        "street": "Abigail Grove",
+        "city": "Michelleburgh",
+        "state": "Oklahoma",
+        "zip": "69008"
+    },
+    "contact": {
+        "phone": "866-490-1596x12504",
+        "servicePhone": "800025110"
+    },
+    "birthday": "1951-24-03",
+    "ip": "44.57.42.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy also list central today region allow. Create company smile about arrive forward. Across radio provide than since contain.",
+        "bio": "Dream research teach.\nFactor consider customer specific reduce. More southern hand clear author realize inside. Our pull upon yard analysis leave professional."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
