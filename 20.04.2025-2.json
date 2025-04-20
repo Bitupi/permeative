@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Dixon",
+    "age": 12,
+    "address": {
+        "street": "Christie Parkway",
+        "city": "North Karen",
+        "state": "Hawaii",
+        "zip": "40655"
+    },
+    "contact": {
+        "phone": "001-230-624-4799x4654",
+        "servicePhone": "800758662"
+    },
+    "birthday": "2013-21-12",
+    "ip": "47.25.39.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart change Republican process. Enjoy office sister begin son military. Probably light project well choice seek degree.",
+        "bio": "Area baby friend inside oil. Class many close cup feel rich entire.\nAlso face building behavior. Ten including however quickly."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
