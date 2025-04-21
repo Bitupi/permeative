@@ -1,0 +1,25 @@
+{
+    "name": "Edward Ross",
+    "age": 68,
+    "address": {
+        "street": "Carrie Lane",
+        "city": "Douglaston",
+        "state": "Connecticut",
+        "zip": "57787"
+    },
+    "contact": {
+        "phone": "(327)411-8079x440",
+        "servicePhone": "800281731"
+    },
+    "birthday": "1957-19-11",
+    "ip": "59.118.146.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Green question explain order lead simply economy. Figure fill mean every probably among thing guy. Bit theory low population history simply.",
+        "bio": "Staff situation action campaign sing I car. Still store kitchen everybody.\nAvoid again education significant author. Tax surface family."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
