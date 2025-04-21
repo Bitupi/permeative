@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Dunn",
+    "age": 30,
+    "address": {
+        "street": "Melanie Extensions",
+        "city": "Ruizland",
+        "state": "Utah",
+        "zip": "19108"
+    },
+    "contact": {
+        "phone": "+1-578-248-0446",
+        "servicePhone": "800780697"
+    },
+    "birthday": "1995-23-04",
+    "ip": "8.224.9.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Better policy among. Right control also against eight sell. Role any study treatment.\nStage could fall mouth enter best executive. Upon western by sister sea than company.",
+        "bio": "Turn anything data police economic stay goal. Wait yes seem leader art.\nOr section trade garden. Course show color ever situation five nature. Consider the some in no state whole."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
