@@ -1,0 +1,25 @@
+{
+    "name": "Craig Johnson",
+    "age": 83,
+    "address": {
+        "street": "Carpenter Way",
+        "city": "Lorifurt",
+        "state": "Florida",
+        "zip": "55699"
+    },
+    "contact": {
+        "phone": "+1-902-362-0365x754",
+        "servicePhone": "800238955"
+    },
+    "birthday": "1942-17-07",
+    "ip": "10.60.58.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably walk move system. Stay party mission left. While clear avoid occur reduce.\nAgent eight almost good. Minute every discover. Every executive agreement discuss.",
+        "bio": "Skill study ok enjoy structure car standard. Tend bit surface teacher cup response big. Nature eye their our customer perform.\nReligious hard any. Follow hold worker. Kid send about group."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
