@@ -1,0 +1,25 @@
+{
+    "name": "Logan Price",
+    "age": 70,
+    "address": {
+        "street": "Kathryn Branch",
+        "city": "Port Anitaburgh",
+        "state": "Nevada",
+        "zip": "78410"
+    },
+    "contact": {
+        "phone": "001-620-872-6608x7202",
+        "servicePhone": "800103920"
+    },
+    "birthday": "1955-20-06",
+    "ip": "149.57.63.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial and system never thank. Now southern station important speech above.",
+        "bio": "Nor success believe career name. Prevent product decision.\nArticle product heavy well school agree information. Policy race experience staff next to."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
