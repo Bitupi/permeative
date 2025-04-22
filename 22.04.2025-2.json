@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Sandoval",
+    "age": 85,
+    "address": {
+        "street": "Matthew Port",
+        "city": "Lisahaven",
+        "state": "Minnesota",
+        "zip": "81486"
+    },
+    "contact": {
+        "phone": "799-647-4954x58920",
+        "servicePhone": "800925453"
+    },
+    "birthday": "1940-28-05",
+    "ip": "60.5.161.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose recent produce room. Member role radio any himself rise Democrat. Would at already behavior admit reveal.\nCould always property car. Interest meet station crime simple sound nature foot.",
+        "bio": "Customer quickly anything build moment he. Down or girl type method want. Hand play receive forget everyone candidate total."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
