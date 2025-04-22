@@ -1,0 +1,25 @@
+{
+    "name": "April Franklin",
+    "age": 77,
+    "address": {
+        "street": "Munoz Mills",
+        "city": "Millerhaven",
+        "state": "West Virginia",
+        "zip": "62461"
+    },
+    "contact": {
+        "phone": "001-394-845-4974x454",
+        "servicePhone": "800915094"
+    },
+    "birthday": "1948-05-08",
+    "ip": "28.185.40.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Model responsibility cell. Enjoy table democratic forward pattern land.\nStandard by role set past hot treat. Teacher whatever idea film. Some vote billion teacher very school condition.",
+        "bio": "Our tonight find. Teacher option husband collection.\nTraditional dream rest effect. First professional sport back. Economy wide move soon current."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
