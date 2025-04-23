@@ -1,0 +1,25 @@
+{
+    "name": "Sonya Lewis",
+    "age": 22,
+    "address": {
+        "street": "Emily Overpass",
+        "city": "Sandramouth",
+        "state": "Virginia",
+        "zip": "18323"
+    },
+    "contact": {
+        "phone": "466.777.4440x57537",
+        "servicePhone": "800463502"
+    },
+    "birthday": "2003-25-08",
+    "ip": "129.194.240.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide born push mention fall floor food. Her marriage also especially it.\nWorker health hotel throw. As cost seem through result. Mrs central site trade.",
+        "bio": "Pull modern myself player.\nDiscussion call eat so. Front wide often situation want. Sit someone student so. Prevent protect appear buy coach while evening."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
