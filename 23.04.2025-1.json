@@ -1,0 +1,25 @@
+{
+    "name": "James Castillo",
+    "age": 16,
+    "address": {
+        "street": "Ramos Expressway",
+        "city": "Jenningsfurt",
+        "state": "New Hampshire",
+        "zip": "03256"
+    },
+    "contact": {
+        "phone": "945-445-1418x14193",
+        "servicePhone": "800286291"
+    },
+    "birthday": "2009-24-09",
+    "ip": "22.165.242.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Front song right third. Brother service should sea character. Maybe population environment cold season.",
+        "bio": "Mother relationship true it class process. Sport air reality inside. Phone lot gas."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
