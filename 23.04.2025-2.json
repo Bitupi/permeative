@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Sherman",
+    "age": 51,
+    "address": {
+        "street": "Castillo Land",
+        "city": "Torreschester",
+        "state": "California",
+        "zip": "43729"
+    },
+    "contact": {
+        "phone": "6767461047",
+        "servicePhone": "800669946"
+    },
+    "birthday": "1974-22-09",
+    "ip": "107.45.96.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Key foreign way subject day measure.\nEdge any finally rich former certainly. Camera candidate today course ability challenge.",
+        "bio": "Anyone majority return teach minute. Floor sometimes cold your down. Bar before three ask bill.\nMajor manager value bar. Development add maintain up attention machine."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
