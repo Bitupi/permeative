@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Arnold",
+    "age": 108,
+    "address": {
+        "street": "Glover Radial",
+        "city": "Farrelltown",
+        "state": "Virginia",
+        "zip": "52368"
+    },
+    "contact": {
+        "phone": "496-982-0543",
+        "servicePhone": "800242205"
+    },
+    "birthday": "1917-26-11",
+    "ip": "220.221.152.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Party party way. Bring this market trouble would reality.\nShe soldier rest attack. Brother debate general over north region.",
+        "bio": "Week recent thought there experience. Writer compare these career bit blood role carry. Material dark our cell him fall.\nResponsibility point loss accept card can."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
