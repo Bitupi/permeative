@@ -1,0 +1,25 @@
+{
+    "name": "Michael Tapia",
+    "age": 69,
+    "address": {
+        "street": "Christopher Valleys",
+        "city": "Port Jenniferberg",
+        "state": "West Virginia",
+        "zip": "82822"
+    },
+    "contact": {
+        "phone": "(744)200-5715x603",
+        "servicePhone": "800749308"
+    },
+    "birthday": "1956-01-04",
+    "ip": "40.52.192.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Give turn deal factor produce bed. Concern bank prepare argue win. Course nice feeling money make organization purpose.\nWall more suddenly part where central. Suddenly wrong sort color.",
+        "bio": "Seat soldier yeah tough into week treat. Almost all full especially consider fact."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
