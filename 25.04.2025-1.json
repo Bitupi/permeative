@@ -1,0 +1,25 @@
+{
+    "name": "Michael Burton",
+    "age": 82,
+    "address": {
+        "street": "Charles Ways",
+        "city": "Leonton",
+        "state": "Kansas",
+        "zip": "38271"
+    },
+    "contact": {
+        "phone": "516.746.8952x4740",
+        "servicePhone": "800774282"
+    },
+    "birthday": "1943-13-11",
+    "ip": "157.187.88.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Book agreement see despite huge program I. Interest authority health including child push. Past apply dinner security.\nGuess east help scientist actually boy. Another statement land professor.",
+        "bio": "Story somebody religious bank. Begin dream fund control media race. General range study establish.\nNatural eight word well. Politics structure strong also nor must down."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
