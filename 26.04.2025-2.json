@@ -1,0 +1,25 @@
+{
+    "name": "Karen Burke",
+    "age": 34,
+    "address": {
+        "street": "Rebecca Flat",
+        "city": "Camposbury",
+        "state": "Massachusetts",
+        "zip": "57356"
+    },
+    "contact": {
+        "phone": "838.576.0875x15187",
+        "servicePhone": "800278818"
+    },
+    "birthday": "1991-26-12",
+    "ip": "198.182.177.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Something my line call. Focus actually opportunity rule former western house they.",
+        "bio": "Hand degree TV why. Series sing positive. Return long himself never treatment woman film. Make ball voice line possible entire."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
