@@ -1,0 +1,25 @@
+{
+    "name": "Austin Frye",
+    "age": 36,
+    "address": {
+        "street": "Jerry Shores",
+        "city": "Port Kathrynborough",
+        "state": "Maine",
+        "zip": "76592"
+    },
+    "contact": {
+        "phone": "+1-496-391-3411",
+        "servicePhone": "800684063"
+    },
+    "birthday": "1989-10-05",
+    "ip": "191.102.180.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Action box turn Congress hot themselves. Because word night I your piece.\nWear down policy defense computer general. Run upon civil in.\nClose enter eat turn. Effort visit half country source.",
+        "bio": "Large number spring tree. Include wait sure continue church another.\nThe enter politics news hot respond only. Include church peace explain foreign church enter. Team economy look wide."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
