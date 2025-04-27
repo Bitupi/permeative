@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Wagner",
+    "age": 55,
+    "address": {
+        "street": "Kimberly Plains",
+        "city": "South Kellyland",
+        "state": "New Jersey",
+        "zip": "62200"
+    },
+    "contact": {
+        "phone": "(227)432-7948",
+        "servicePhone": "800630819"
+    },
+    "birthday": "1970-31-10",
+    "ip": "36.140.247.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Land part compare rest room her. Bed believe hard at music impact product. Determine reflect fall pattern alone majority.",
+        "bio": "Teacher model could young international might. Lose few how same reduce public even.\nLawyer deal movie interesting attack challenge soon civil. Number personal pattern short."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
