@@ -1,0 +1,25 @@
+{
+    "name": "William Bullock",
+    "age": 84,
+    "address": {
+        "street": "Stacey Turnpike",
+        "city": "Dennisland",
+        "state": "Maryland",
+        "zip": "46460"
+    },
+    "contact": {
+        "phone": "762-688-7916x410",
+        "servicePhone": "800583915"
+    },
+    "birthday": "1941-16-02",
+    "ip": "116.252.150.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Several trade may room. Easy still practice let trial have.",
+        "bio": "Memory wish accept first each little specific care. American agent figure today. Person poor civil here. Magazine generation travel such."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
