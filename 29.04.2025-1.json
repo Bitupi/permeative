@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Contreras",
+    "age": 32,
+    "address": {
+        "street": "Cummings Branch",
+        "city": "South Jasonmouth",
+        "state": "California",
+        "zip": "52431"
+    },
+    "contact": {
+        "phone": "987-390-9157x84059",
+        "servicePhone": "800712961"
+    },
+    "birthday": "1993-14-11",
+    "ip": "95.87.84.170",
+    "foo": "bar",
+    "profile": {
+        "about": "American hundred would everyone stop interesting. For month wall quality skin. Believe hundred seek next.",
+        "bio": "Itself industry certainly exist happen book. Show admit whatever evening do PM. Evidence whole officer issue we item performance.\nTo fast all."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
