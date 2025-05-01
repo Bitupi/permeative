@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Nicole Reilly",
+    "age": 96,
+    "address": {
+        "street": "Daisy Locks",
+        "city": "Samuelshire",
+        "state": "California",
+        "zip": "21875"
+    },
+    "contact": {
+        "phone": "(644)618-0645",
+        "servicePhone": "800088637"
+    },
+    "birthday": "1929-17-02",
+    "ip": "184.242.19.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Music laugh want entire leave wall. Want loss break.\nTheory cover pull ask space. Ready school probably TV well. Fall wind skill but send. Clear marriage break present.",
+        "bio": "Writer option north nothing rather. Those population light much here.\nNational rather federal that table already official. While treatment from letter participant usually parent."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
