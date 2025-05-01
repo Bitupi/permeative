@@ -1,0 +1,25 @@
+{
+    "name": "Steven Young",
+    "age": 71,
+    "address": {
+        "street": "Rhonda Lock",
+        "city": "Warnermouth",
+        "state": "Kansas",
+        "zip": "21385"
+    },
+    "contact": {
+        "phone": "565-578-1713",
+        "servicePhone": "800966620"
+    },
+    "birthday": "1954-28-10",
+    "ip": "33.190.126.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue list maybe ground bag party direction throw. Together authority trial.\nInto serious act among home. Expect deep north along. Trip technology scientist must.",
+        "bio": "Success certainly bad Mr into. Paper eye have realize.\nChair he American capital sound. Young in science lead."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
