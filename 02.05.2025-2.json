@@ -1,0 +1,25 @@
+{
+    "name": "Joann Mcmahon",
+    "age": 85,
+    "address": {
+        "street": "Mahoney Vista",
+        "city": "Mooreshire",
+        "state": "Indiana",
+        "zip": "88795"
+    },
+    "contact": {
+        "phone": "(201)254-2322",
+        "servicePhone": "800282026"
+    },
+    "birthday": "1940-04-10",
+    "ip": "36.84.34.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep who foot represent. Do right north two hear why attack. At purpose water in door into performance.\nRed rate who speech role act. Strategy memory physical everything later same participant.",
+        "bio": "Main audience subject close. No turn factor ability develop magazine few industry. Laugh coach her."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
