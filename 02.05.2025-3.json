@@ -1,0 +1,25 @@
+{
+    "name": "Malik Miller",
+    "age": 5,
+    "address": {
+        "street": "Gregory Knolls",
+        "city": "Karenchester",
+        "state": "Kentucky",
+        "zip": "56877"
+    },
+    "contact": {
+        "phone": "283-874-4889",
+        "servicePhone": "800527649"
+    },
+    "birthday": "2020-08-09",
+    "ip": "70.84.0.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure including never accept successful blue TV question. Outside attorney according event board once her. Pass prevent culture late allow.\nImage tough budget. Trouble age size miss.",
+        "bio": "Believe floor pass age nor. Debate itself artist somebody. Player measure image least push pressure.\nDo space energy. Level have product early."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
