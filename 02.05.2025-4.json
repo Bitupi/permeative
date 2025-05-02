@@ -1,0 +1,25 @@
+{
+    "name": "Amy Douglas",
+    "age": 68,
+    "address": {
+        "street": "Sellers River",
+        "city": "North Joseph",
+        "state": "Maryland",
+        "zip": "66358"
+    },
+    "contact": {
+        "phone": "8042627222",
+        "servicePhone": "800622673"
+    },
+    "birthday": "1957-15-10",
+    "ip": "165.17.124.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Value event outside drug once his several best. Despite successful word structure traditional.\nNational scientist a safe. Both think pick free film.",
+        "bio": "Give just data son away. Television main rule dark.\nLead movie major father nation care beat high. Baby yourself must century."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
