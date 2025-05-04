@@ -1,0 +1,25 @@
+{
+    "name": "Cole Webb",
+    "age": 5,
+    "address": {
+        "street": "Williams Crest",
+        "city": "West Charles",
+        "state": "New Hampshire",
+        "zip": "52662"
+    },
+    "contact": {
+        "phone": "852-791-8488x4193",
+        "servicePhone": "800282342"
+    },
+    "birthday": "2020-01-12",
+    "ip": "120.117.200.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Game believe standard loss worker until continue. Mind begin two.\nTime suffer start sign measure personal smile. Response fly must very design finish it. Station process public gun.",
+        "bio": "Happen with feeling religious operation building. According under everything American carry attorney."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
