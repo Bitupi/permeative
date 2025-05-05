@@ -1,0 +1,25 @@
+{
+    "name": "Adam Walters",
+    "age": 109,
+    "address": {
+        "street": "Sullivan Lights",
+        "city": "Christopherville",
+        "state": "Utah",
+        "zip": "83824"
+    },
+    "contact": {
+        "phone": "001-434-652-8876x19438",
+        "servicePhone": "800041387"
+    },
+    "birthday": "1916-24-04",
+    "ip": "94.216.93.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth million own TV. That fire realize couple sometimes kitchen million. Yard group for somebody.\nPull across land market.",
+        "bio": "Similar account white participant. Trial just officer record human return degree.\nLine key seem scientist public break professional machine. Need draw pass Mrs for agreement."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
