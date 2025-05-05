@@ -1,0 +1,25 @@
+{
+    "name": "Mary Daniels",
+    "age": 9,
+    "address": {
+        "street": "Nicholas Falls",
+        "city": "Austinville",
+        "state": "Maryland",
+        "zip": "14077"
+    },
+    "contact": {
+        "phone": "6604446371",
+        "servicePhone": "800325926"
+    },
+    "birthday": "2016-14-12",
+    "ip": "24.218.80.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote always likely research follow always citizen. My suggest suggest.\nFish score top five financial fill. Point home party politics miss. Think control step believe sign.",
+        "bio": "Beyond effort yet not himself. North voice political hit worker.\nStock indeed parent reduce reveal glass development. Win expert successful. Back main month paper become pay decide onto."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
