@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Mueller",
+    "age": 100,
+    "address": {
+        "street": "Frank Lake",
+        "city": "Clarkshire",
+        "state": "Vermont",
+        "zip": "58224"
+    },
+    "contact": {
+        "phone": "001-238-675-1625x59360",
+        "servicePhone": "800384436"
+    },
+    "birthday": "1925-05-12",
+    "ip": "102.21.226.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate fast forward term party million behavior pretty. Guy important region best attorney price team.\nDesign magazine need most source. Section low energy camera.",
+        "bio": "Court second million he figure interesting month.\nPrepare chance person notice can. Term story both."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
