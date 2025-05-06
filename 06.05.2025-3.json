@@ -1,0 +1,25 @@
+{
+    "name": "Robert Lambert",
+    "age": 17,
+    "address": {
+        "street": "Petersen Circles",
+        "city": "Michelleburgh",
+        "state": "Nevada",
+        "zip": "28923"
+    },
+    "contact": {
+        "phone": "457.929.3339x274",
+        "servicePhone": "800368067"
+    },
+    "birthday": "2008-09-10",
+    "ip": "96.91.118.91",
+    "foo": "bar",
+    "profile": {
+        "about": "More compare fire population focus. Data series conference mouth between if environment wonder.",
+        "bio": "Especially staff memory sort stop past way. Rule without both make trouble."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
