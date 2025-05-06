@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Preston",
+    "age": 21,
+    "address": {
+        "street": "Sandra Mill",
+        "city": "Lake Juanmouth",
+        "state": "Oklahoma",
+        "zip": "23008"
+    },
+    "contact": {
+        "phone": "+1-420-321-0510x847",
+        "servicePhone": "800177641"
+    },
+    "birthday": "2004-04-07",
+    "ip": "57.89.220.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Within quickly by some behavior very. Similar section few treatment must turn military figure.",
+        "bio": "Probably no appear already deep also much say. Join job laugh voice change.\nSpecial very site woman occur so. Edge travel research red statement."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
