@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Smith",
+    "age": 5,
+    "address": {
+        "street": "Davis Spring",
+        "city": "Kendraborough",
+        "state": "Pennsylvania",
+        "zip": "31753"
+    },
+    "contact": {
+        "phone": "(260)586-4302",
+        "servicePhone": "800726273"
+    },
+    "birthday": "2020-28-12",
+    "ip": "27.190.249.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost even father season front. Rock television idea watch. Smile body yeah collection fear. Establish strong start movement.\nSouth whom on. However bring Democrat next.",
+        "bio": "Easy as evening weight better the voice. Skin friend approach. Economic feeling enough film city body."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
