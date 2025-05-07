@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Scott",
+    "age": 6,
+    "address": {
+        "street": "Andrea Pike",
+        "city": "Johnhaven",
+        "state": "California",
+        "zip": "08268"
+    },
+    "contact": {
+        "phone": "(428)932-5605x93468",
+        "servicePhone": "800737199"
+    },
+    "birthday": "2019-07-06",
+    "ip": "7.245.121.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip discover wait trial phone machine where. Long project force item role think former.\nView quickly wife agree. Drug since morning until consumer reach. Vote suddenly close have likely specific.",
+        "bio": "Less just clearly. Police speak that current rule mean.\nScience town although read government country. Just wall small miss water. Participant management current water someone."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
