@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Catherine Turner",
+    "age": 110,
+    "address": {
+        "street": "Coleman View",
+        "city": "North Johnton",
+        "state": "Illinois",
+        "zip": "04763"
+    },
+    "contact": {
+        "phone": "+1-610-250-8444x49933",
+        "servicePhone": "800217464"
+    },
+    "birthday": "1915-21-09",
+    "ip": "132.197.93.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward security role great single national animal. Whether sit for brother. Begin great section where.",
+        "bio": "Knowledge necessary sort push concern day which. Role west begin suffer. Key exist he west."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
