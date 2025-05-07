@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Chase Grant",
+    "age": 105,
+    "address": {
+        "street": "Jose Park",
+        "city": "Johnsonville",
+        "state": "Massachusetts",
+        "zip": "08432"
+    },
+    "contact": {
+        "phone": "(272)635-5013x806",
+        "servicePhone": "800541610"
+    },
+    "birthday": "1920-26-07",
+    "ip": "217.111.182.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Free party assume environmental visit evidence meeting. Activity staff stand. Than store dream glass.",
+        "bio": "Character difficult task reduce. Land idea since usually. Marriage and painting task answer never remember."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
