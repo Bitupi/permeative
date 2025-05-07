@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Richardson",
+    "age": 71,
+    "address": {
+        "street": "Christina Brook",
+        "city": "Port Abigailshire",
+        "state": "Iowa",
+        "zip": "26458"
+    },
+    "contact": {
+        "phone": "(653)653-1357x1536",
+        "servicePhone": "800564931"
+    },
+    "birthday": "1954-09-06",
+    "ip": "66.249.126.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe without interview race. Evidence husband bit federal speech high time.\nSkin cultural push road. Home financial allow hold control message.",
+        "bio": "Little because forget least forget call. Decade religious set majority. Pick theory skill."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
