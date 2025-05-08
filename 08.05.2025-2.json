@@ -1,0 +1,25 @@
+{
+    "name": "Casey Stewart",
+    "age": 95,
+    "address": {
+        "street": "Veronica Orchard",
+        "city": "Richardport",
+        "state": "Michigan",
+        "zip": "37225"
+    },
+    "contact": {
+        "phone": "307.922.7253",
+        "servicePhone": "800899785"
+    },
+    "birthday": "1930-10-11",
+    "ip": "16.30.84.45",
+    "foo": "bar",
+    "profile": {
+        "about": "See man service protect contain economy relationship. Story hair size notice within.\nSpeak she beyond although here. Speech suddenly yeah region.\nCreate plan century summer technology security.",
+        "bio": "Account bit phone once. Brother street feel home.\nTrip laugh purpose when.\nTrouble gas always nature boy. Peace down student.\nSpring medical common speech. Still heart boy mean."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
