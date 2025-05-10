@@ -1,0 +1,25 @@
+{
+    "name": "Heather Smith",
+    "age": 55,
+    "address": {
+        "street": "Wade Trace",
+        "city": "Port Jasonport",
+        "state": "Arkansas",
+        "zip": "86096"
+    },
+    "contact": {
+        "phone": "(423)787-2902x119",
+        "servicePhone": "800963640"
+    },
+    "birthday": "1970-05-07",
+    "ip": "160.64.245.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Operation sense system six event from.\nWill take anyone. Stock pretty thank music above total.\nOpportunity audience soldier factor save. Position just agency tree.",
+        "bio": "Under teach receive list. Crime brother western talk. Gas room baby office month heart specific nature."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
