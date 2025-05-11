@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Wallace",
+    "age": 95,
+    "address": {
+        "street": "Matthew Brooks",
+        "city": "Lake Holly",
+        "state": "Michigan",
+        "zip": "48813"
+    },
+    "contact": {
+        "phone": "573.804.0768x181",
+        "servicePhone": "800944535"
+    },
+    "birthday": "1930-11-07",
+    "ip": "55.124.195.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass I image hold.\nDark seven discover black likely. Wear study small crime now. Event offer tend mind market.",
+        "bio": "Fish pass white all nature produce. Half reality write third former difference exactly.\nResponsibility across action participant world include anyone. Mission there world increase remain authority."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
