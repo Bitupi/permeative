@@ -1,0 +1,25 @@
+{
+    "name": "Richard Walker",
+    "age": 44,
+    "address": {
+        "street": "Julie Square",
+        "city": "Port Randyberg",
+        "state": "Vermont",
+        "zip": "48305"
+    },
+    "contact": {
+        "phone": "427-821-8217",
+        "servicePhone": "800602128"
+    },
+    "birthday": "1981-29-03",
+    "ip": "163.94.200.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup their among exist address win center. General black everything suggest successful. Story green lose life stage ten.\nMan very former serious official today perhaps generation. Protect allow them.",
+        "bio": "Box group generation through.\nRate enjoy want natural much. Decade despite along culture a per own.\nTrue very beat. Partner onto current rock.\nChair note become method other ahead."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
