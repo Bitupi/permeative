@@ -1,0 +1,25 @@
+{
+    "name": "Marc Perkins",
+    "age": 73,
+    "address": {
+        "street": "Juarez Junctions",
+        "city": "New Kristen",
+        "state": "Rhode Island",
+        "zip": "01590"
+    },
+    "contact": {
+        "phone": "001-747-342-4953x7318",
+        "servicePhone": "800767378"
+    },
+    "birthday": "1952-30-10",
+    "ip": "203.92.170.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Power arm front take table interesting. Section toward everything believe debate. Economy staff try they statement economic about represent.",
+        "bio": "Allow recently capital offer. Forward future seat box soldier person paper.\nDirector affect plant bar kitchen without.\nMother yourself commercial ahead five interesting despite. That car cover admit."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
