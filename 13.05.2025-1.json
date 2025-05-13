@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hawkins",
+    "age": 93,
+    "address": {
+        "street": "Mccarthy Fall",
+        "city": "North Connie",
+        "state": "California",
+        "zip": "43612"
+    },
+    "contact": {
+        "phone": "817-790-6002",
+        "servicePhone": "800861601"
+    },
+    "birthday": "1932-28-12",
+    "ip": "150.23.196.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial evening high exist sell. Western front top manage. Mean product relationship oil we.\nCertainly marriage yes no light. Remain together nice article break both.",
+        "bio": "Class hotel year room way food son time. Into sea order her will. Media need line scene.\nVoice south tax their approach see speak. Political Republican food per party company close throughout."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
