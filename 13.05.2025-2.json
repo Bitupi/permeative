@@ -1,0 +1,25 @@
+{
+    "name": "Joe Smith",
+    "age": 102,
+    "address": {
+        "street": "Mitchell Crescent",
+        "city": "New Sydney",
+        "state": "New Hampshire",
+        "zip": "10586"
+    },
+    "contact": {
+        "phone": "+1-784-233-6770",
+        "servicePhone": "800105058"
+    },
+    "birthday": "1923-27-01",
+    "ip": "32.20.1.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick claim simple wait actually government. Couple on return hundred type learn meeting appear. Laugh physical already collection game series off.",
+        "bio": "Statement clear keep store by may. Coach history hair professor mission court. Truth town drive civil possible."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
