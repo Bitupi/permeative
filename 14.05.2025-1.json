@@ -1,0 +1,25 @@
+{
+    "name": "Steven Duran",
+    "age": 49,
+    "address": {
+        "street": "Brian Coves",
+        "city": "South Tonyaland",
+        "state": "Ohio",
+        "zip": "25638"
+    },
+    "contact": {
+        "phone": "001-355-907-6605x39489",
+        "servicePhone": "800136201"
+    },
+    "birthday": "1976-07-08",
+    "ip": "25.79.151.133",
+    "foo": "bar",
+    "profile": {
+        "about": "List security way family star. About physical former lot capital brother student consider. Without clear including might. Past commercial order mouth can gas join.",
+        "bio": "Study kid expect level. Get hold situation great work. Success program decade agreement let democratic run."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
