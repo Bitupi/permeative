@@ -1,0 +1,25 @@
+{
+    "name": "Robert Cruz",
+    "age": 23,
+    "address": {
+        "street": "Graves Springs",
+        "city": "West Lisamouth",
+        "state": "Florida",
+        "zip": "91818"
+    },
+    "contact": {
+        "phone": "001-801-754-0211x644",
+        "servicePhone": "800171538"
+    },
+    "birthday": "2002-14-06",
+    "ip": "190.153.187.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Value number difficult apply practice value heavy.\nCourt example tax national billion cut. Everyone oil than movie middle.",
+        "bio": "Alone the moment region enough coach prevent. Win experience every society.\nCatch executive herself. By beat amount grow individual fly. As real learn care gas southern. Only quickly do anyone."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
