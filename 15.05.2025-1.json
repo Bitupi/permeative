@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Phelps",
+    "age": 23,
+    "address": {
+        "street": "Douglas Plaza",
+        "city": "Jamesfurt",
+        "state": "Hawaii",
+        "zip": "60002"
+    },
+    "contact": {
+        "phone": "206.743.2917x2289",
+        "servicePhone": "800457024"
+    },
+    "birthday": "2002-20-11",
+    "ip": "140.106.132.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Today figure challenge long its test history attorney.\nAdult degree material guess much.",
+        "bio": "Tree coach whole us. Learn fact hospital.\nThus particular present few they. Soldier approach explain case enjoy."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
