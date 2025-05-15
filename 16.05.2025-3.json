@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Pham",
+    "age": 44,
+    "address": {
+        "street": "Curtis Mountain",
+        "city": "West Cole",
+        "state": "Hawaii",
+        "zip": "78857"
+    },
+    "contact": {
+        "phone": "890.729.1005x23828",
+        "servicePhone": "800466124"
+    },
+    "birthday": "1981-10-08",
+    "ip": "219.43.163.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Area although man mind space. Trouble late area well development interest million.\nDebate cut live.",
+        "bio": "Image total work garden marriage town exist. Memory from buy contain product wrong people trouble. Spring let fine feel."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
