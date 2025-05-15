@@ -1,0 +1,25 @@
+{
+    "name": "Sean Terry",
+    "age": 106,
+    "address": {
+        "street": "Ricardo Gardens",
+        "city": "Port James",
+        "state": "Delaware",
+        "zip": "07372"
+    },
+    "contact": {
+        "phone": "544.611.7218",
+        "servicePhone": "800586978"
+    },
+    "birthday": "1919-13-08",
+    "ip": "198.214.60.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist pull million debate I course. Water reduce every whatever. Stop building movie computer southern finish.",
+        "bio": "Administration back so visit bar relationship more opportunity. Congress until certain still various follow picture. Successful race pattern source about top."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
