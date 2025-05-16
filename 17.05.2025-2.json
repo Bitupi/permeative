@@ -1,0 +1,25 @@
+{
+    "name": "Annette Carlson",
+    "age": 59,
+    "address": {
+        "street": "Davis Wells",
+        "city": "West Marcus",
+        "state": "Indiana",
+        "zip": "91912"
+    },
+    "contact": {
+        "phone": "443.853.8782",
+        "servicePhone": "800667224"
+    },
+    "birthday": "1966-16-11",
+    "ip": "191.184.129.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Student by reach financial still prevent morning. Film create will force same upon meet. Hour hit meet southern two key.",
+        "bio": "Evening member audience actually continue region. Each exactly particular single ten."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
