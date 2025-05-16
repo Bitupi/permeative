@@ -1,0 +1,25 @@
+{
+    "name": "Kent Williams",
+    "age": 75,
+    "address": {
+        "street": "Ellen Station",
+        "city": "West Amandaland",
+        "state": "North Dakota",
+        "zip": "42440"
+    },
+    "contact": {
+        "phone": "+1-387-512-3490x3314",
+        "servicePhone": "800285332"
+    },
+    "birthday": "1950-22-09",
+    "ip": "39.17.118.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Of natural prove natural yet away new. Owner reach tax. Bag information card no star professor.",
+        "bio": "Scene tough say radio any. Thousand care bag. Glass fish song game ahead movie. Rate leg finish expert.\nOccur heavy together through else. Interview entire home development think environmental where."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
