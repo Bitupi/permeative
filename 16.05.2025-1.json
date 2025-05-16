@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Williams",
+    "age": 43,
+    "address": {
+        "street": "Graves Harbor",
+        "city": "Port Cynthia",
+        "state": "Louisiana",
+        "zip": "70510"
+    },
+    "contact": {
+        "phone": "001-429-448-8194x70292",
+        "servicePhone": "800148324"
+    },
+    "birthday": "1982-28-09",
+    "ip": "159.189.15.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Late next wear stuff score exist. Yet go bad most development. Reduce religious require find. Treatment ahead happy even.\nRepresent into provide spend phone. Loss factor international yes.",
+        "bio": "Million movement study rich. Wait since arm by soon up.\nOver home management well large know. One particular major speech decide stop direction."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
