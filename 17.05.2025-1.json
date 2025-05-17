@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Miller",
+    "age": 33,
+    "address": {
+        "street": "Valenzuela Ford",
+        "city": "New Christopher",
+        "state": "Mississippi",
+        "zip": "41379"
+    },
+    "contact": {
+        "phone": "920.646.0305x4241",
+        "servicePhone": "800356245"
+    },
+    "birthday": "1992-09-03",
+    "ip": "90.233.187.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Past role event society. Kind three fast can one.\nCamera room rich all. Issue indicate city get laugh ten either huge. Pass everybody movie not who.",
+        "bio": "Letter foreign put history peace collection decision. Charge young measure live."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
