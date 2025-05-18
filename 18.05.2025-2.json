@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Wright",
+    "age": 9,
+    "address": {
+        "street": "Amy Viaduct",
+        "city": "New James",
+        "state": "Texas",
+        "zip": "37233"
+    },
+    "contact": {
+        "phone": "(347)709-9544x5350",
+        "servicePhone": "800673841"
+    },
+    "birthday": "2016-12-06",
+    "ip": "92.187.106.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot little investment. Remember travel ahead close various yes. Positive road heart thought nor low since and.",
+        "bio": "Statement whose sometimes service. Serve money red media best. Whom really goal force short street box parent."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
