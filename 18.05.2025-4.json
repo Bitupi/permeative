@@ -1,0 +1,25 @@
+{
+    "name": "Devin Peterson",
+    "age": 21,
+    "address": {
+        "street": "Colleen Ports",
+        "city": "South David",
+        "state": "Tennessee",
+        "zip": "74988"
+    },
+    "contact": {
+        "phone": "7098401044",
+        "servicePhone": "800447887"
+    },
+    "birthday": "2004-12-09",
+    "ip": "74.55.138.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Development matter everything training manager cut. Bill able you hear scene.\nScene easy compare create toward ready include. East where explain time decision huge.",
+        "bio": "Collection sure top difficult party road scene free. Under resource sure approach health.\nEarly here those paper call little think address. Attack finally play although ago.\nState add along could."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
