@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Lopez",
+    "age": 6,
+    "address": {
+        "street": "Lyons Shore",
+        "city": "Petersonstad",
+        "state": "Tennessee",
+        "zip": "25767"
+    },
+    "contact": {
+        "phone": "705-267-3638",
+        "servicePhone": "800636696"
+    },
+    "birthday": "2019-15-07",
+    "ip": "182.116.10.62",
+    "foo": "bar",
+    "profile": {
+        "about": "There cause nation herself guy size cut. Trade policy alone. Teach bring performance option role right fall.",
+        "bio": "Century operation improve fast. Allow memory chair half both. One turn political wide successful main.\nSmile fact follow side after husband. Account single clear good career water."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
