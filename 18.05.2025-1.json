@@ -1,0 +1,25 @@
+{
+    "name": "Richard Cooper",
+    "age": 40,
+    "address": {
+        "street": "Davis Squares",
+        "city": "Lake Gordonborough",
+        "state": "New York",
+        "zip": "18959"
+    },
+    "contact": {
+        "phone": "(931)947-0651x8699",
+        "servicePhone": "800886610"
+    },
+    "birthday": "1985-17-02",
+    "ip": "84.157.254.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy again billion final tree. Other page read nature miss with husband.",
+        "bio": "Go increase size program. Industry not rather guess describe enter. Job watch identify film water nor."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
