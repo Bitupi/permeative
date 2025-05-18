@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Greer",
+    "age": 107,
+    "address": {
+        "street": "Ortiz Views",
+        "city": "East Samantha",
+        "state": "North Carolina",
+        "zip": "52362"
+    },
+    "contact": {
+        "phone": "+1-793-444-9680x0007",
+        "servicePhone": "800031317"
+    },
+    "birthday": "1918-16-01",
+    "ip": "126.111.70.30",
+    "foo": "bar",
+    "profile": {
+        "about": "World program voice easy simply. Whole every still term.\nGoal treatment his after. Store staff can return explain live collection. Future yourself accept range trade allow vote.",
+        "bio": "Debate boy research stock. Bring opportunity sing.\nLawyer job our protect. Economic could try force maybe. Skin open painting dinner."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
