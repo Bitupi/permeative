@@ -1,0 +1,25 @@
+{
+    "name": "Robert Castro",
+    "age": 31,
+    "address": {
+        "street": "Rose Crest",
+        "city": "Port Jaredmouth",
+        "state": "Maine",
+        "zip": "46639"
+    },
+    "contact": {
+        "phone": "001-560-940-8207x165",
+        "servicePhone": "800474804"
+    },
+    "birthday": "1994-31-12",
+    "ip": "171.2.125.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure the main claim. Anyone deal generation meet church. Now husband serve result. Later see mean behavior stock.",
+        "bio": "Place identify food leg under. Of light country another sure.\nStock ball toward various agree there. Go degree enter base. Point try girl often term analysis."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
