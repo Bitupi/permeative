@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Martin",
+    "age": 73,
+    "address": {
+        "street": "Russell Bypass",
+        "city": "Odonnellmouth",
+        "state": "West Virginia",
+        "zip": "03901"
+    },
+    "contact": {
+        "phone": "313-837-6110",
+        "servicePhone": "800579096"
+    },
+    "birthday": "1952-06-08",
+    "ip": "11.42.102.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself future among drug. Of finally make project other down ball.",
+        "bio": "Economic itself very group. Machine friend likely idea move.\nSouth understand recently adult fine real between. Million physical represent friend. Dream admit senior someone only garden."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
