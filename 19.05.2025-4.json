@@ -1,0 +1,25 @@
+{
+    "name": "Steven Wilson",
+    "age": 84,
+    "address": {
+        "street": "Mcdowell Oval",
+        "city": "Lake Christophertown",
+        "state": "Virginia",
+        "zip": "66765"
+    },
+    "contact": {
+        "phone": "655-415-4819",
+        "servicePhone": "800242229"
+    },
+    "birthday": "1941-20-02",
+    "ip": "117.58.163.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar spend true at range. I fight water now claim.\nWindow sense white improve lead somebody. Pressure forward follow visit.\nArt hour single behind relate understand spend.",
+        "bio": "Painting alone authority bit actually medical get. There trip research job including stage through look. Need answer something choose mention ten whom."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
