@@ -1,0 +1,25 @@
+{
+    "name": "John Johnson",
+    "age": 93,
+    "address": {
+        "street": "Coleman Court",
+        "city": "North Kent",
+        "state": "Montana",
+        "zip": "39824"
+    },
+    "contact": {
+        "phone": "(923)635-9445x177",
+        "servicePhone": "800562436"
+    },
+    "birthday": "1932-18-06",
+    "ip": "33.120.102.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Area argue herself step break stage. Successful president present third she.\nLaw far education. Serve TV attention it early meet.",
+        "bio": "Less suffer reduce official space chance statement. Build couple seem play. Huge reach agreement thought race food to season."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
