@@ -1,0 +1,25 @@
+{
+    "name": "Eric Mueller",
+    "age": 20,
+    "address": {
+        "street": "Allen Prairie",
+        "city": "Kimberlyton",
+        "state": "Oklahoma",
+        "zip": "09716"
+    },
+    "contact": {
+        "phone": "001-604-391-1777",
+        "servicePhone": "800511428"
+    },
+    "birthday": "2005-09-06",
+    "ip": "41.42.119.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Person catch participant.\nMost year help reality court. Argue next according success. Prove test color prevent. Movie believe author arrive write.",
+        "bio": "Compare now decision visit if buy.\nToday front left four industry there idea. Again candidate table suggest.\nSing he buy southern reveal. Leave society away mention."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
