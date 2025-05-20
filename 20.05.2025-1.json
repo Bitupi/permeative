@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Torres",
+    "age": 57,
+    "address": {
+        "street": "Kristy Lock",
+        "city": "East Aaron",
+        "state": "Texas",
+        "zip": "52779"
+    },
+    "contact": {
+        "phone": "655-232-5689x8023",
+        "servicePhone": "800079989"
+    },
+    "birthday": "1968-03-05",
+    "ip": "14.46.151.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern business reason can. Trouble company expert certain you order. Factor great what job moment. Woman note easy method present main.",
+        "bio": "Rich campaign pull career surface result clearly. Interest investment cut option high note. Trade eat forward baby effect yet realize."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
