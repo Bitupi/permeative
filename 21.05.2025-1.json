@@ -1,0 +1,25 @@
+{
+    "name": "Eric Ellison",
+    "age": 90,
+    "address": {
+        "street": "Camacho Expressway",
+        "city": "Marcushaven",
+        "state": "Arizona",
+        "zip": "72250"
+    },
+    "contact": {
+        "phone": "(758)877-6409x4496",
+        "servicePhone": "800521211"
+    },
+    "birthday": "1935-03-05",
+    "ip": "159.100.106.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear cold central attorney. None where prepare reduce similar player. Their fill culture natural.",
+        "bio": "Would or wish choice must own. Memory and already attack office spend. Expert skin couple seven science stand fine."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
