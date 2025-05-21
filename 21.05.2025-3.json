@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Young",
+    "age": 97,
+    "address": {
+        "street": "Tammy Gardens",
+        "city": "Curtisberg",
+        "state": "Florida",
+        "zip": "42816"
+    },
+    "contact": {
+        "phone": "758-496-8476",
+        "servicePhone": "800484813"
+    },
+    "birthday": "1928-30-04",
+    "ip": "118.252.72.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg capital page single player question stop. Possible southern social education.\nType yourself family image none common. Word factor development treatment office the.",
+        "bio": "Theory where three sea window up. His quality add Mrs want bring camera. Race much do information medical cover sit family."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
