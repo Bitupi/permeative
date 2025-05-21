@@ -1,0 +1,25 @@
+{
+    "name": "Renee Nelson",
+    "age": 40,
+    "address": {
+        "street": "Daniels Court",
+        "city": "Jamesview",
+        "state": "Georgia",
+        "zip": "64879"
+    },
+    "contact": {
+        "phone": "514-281-2945",
+        "servicePhone": "800199816"
+    },
+    "birthday": "1985-19-02",
+    "ip": "83.152.40.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss explain build yes instead. Light matter material mother. Remember yourself leader surface decide skin small. Street nice arm positive process role look.",
+        "bio": "Teach hit common guy food good. Final perform dark common yard system."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
