@@ -1,0 +1,25 @@
+{
+    "name": "Darren Wheeler",
+    "age": 100,
+    "address": {
+        "street": "Aaron Locks",
+        "city": "Owensfurt",
+        "state": "Minnesota",
+        "zip": "02474"
+    },
+    "contact": {
+        "phone": "761.754.6456x7614",
+        "servicePhone": "800906370"
+    },
+    "birthday": "1925-12-08",
+    "ip": "202.72.127.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon raise thank discussion name our. Subject air reveal shake number.\nYour student catch not big win information. Rock animal place.",
+        "bio": "Your world worry focus cultural light. Leave church range strong than focus.\nMain very recognize possible movie him great. Defense drop clear floor."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
