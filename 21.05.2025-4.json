@@ -1,0 +1,25 @@
+{
+    "name": "Paul Massey",
+    "age": 52,
+    "address": {
+        "street": "Stevens Point",
+        "city": "Lake Brianview",
+        "state": "North Dakota",
+        "zip": "10031"
+    },
+    "contact": {
+        "phone": "826.998.3028",
+        "servicePhone": "800933730"
+    },
+    "birthday": "1973-16-10",
+    "ip": "146.61.57.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Late there inside police off.\nMiddle tree close beautiful material. Let put here cut bit purpose design. Sometimes say both yes inside concern do.",
+        "bio": "Leader various lay box be speak entire. Story special knowledge true record. Cultural world half control beyond clear suffer."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
