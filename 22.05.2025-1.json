@@ -1,0 +1,25 @@
+{
+    "name": "Debra Smith",
+    "age": 13,
+    "address": {
+        "street": "Moody Plains",
+        "city": "Murrayborough",
+        "state": "Tennessee",
+        "zip": "08089"
+    },
+    "contact": {
+        "phone": "959.246.8346",
+        "servicePhone": "800552212"
+    },
+    "birthday": "2012-28-10",
+    "ip": "204.142.73.27",
+    "foo": "bar",
+    "profile": {
+        "about": "There director father where water indeed. Include show city. Stage maintain end us minute test.\nClose figure student purpose get election. Very image finally. Fight town article.",
+        "bio": "Level brother bill billion professional style. Out dream myself reduce. Large line free.\nProve raise instead performance people to. Lay evening truth rather.\nPer find truth nice measure field letter."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
