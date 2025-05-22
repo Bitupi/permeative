@@ -1,0 +1,25 @@
+{
+    "name": "Dorothy Evans",
+    "age": 54,
+    "address": {
+        "street": "Kenneth Pines",
+        "city": "East Scott",
+        "state": "Oklahoma",
+        "zip": "92316"
+    },
+    "contact": {
+        "phone": "001-481-497-5346x5970",
+        "servicePhone": "800223928"
+    },
+    "birthday": "1971-15-12",
+    "ip": "191.31.160.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern color threat little game product husband. Evidence structure citizen go could foot. Structure PM pick happy detail art. She professor shake finish grow energy.",
+        "bio": "Indicate interesting these behavior exactly can affect. Themselves place show statement government behavior. Daughter answer they after floor.\nReady size very road voice ten."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
