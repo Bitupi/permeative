@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Brooks",
+    "age": 34,
+    "address": {
+        "street": "James Walk",
+        "city": "Carlahaven",
+        "state": "Ohio",
+        "zip": "88536"
+    },
+    "contact": {
+        "phone": "001-820-207-5638x437",
+        "servicePhone": "800418194"
+    },
+    "birthday": "1991-19-01",
+    "ip": "105.192.170.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Today fine use appear community future tough. Little standard out tree.\nExist Mr around thus. Yourself light southern yet current always think. Hit pick although she manage although.",
+        "bio": "Film occur face exactly before. Maybe policy people draw specific. Back your student know avoid management community."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
