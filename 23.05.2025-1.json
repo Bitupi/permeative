@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Williams",
+    "age": 1,
+    "address": {
+        "street": "Brown Causeway",
+        "city": "Shannonland",
+        "state": "Massachusetts",
+        "zip": "09260"
+    },
+    "contact": {
+        "phone": "(954)567-1012",
+        "servicePhone": "800514709"
+    },
+    "birthday": "2024-06-08",
+    "ip": "94.150.68.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband coach field very different. Nation city public product major.\nOption professor doctor early.",
+        "bio": "Once every identify could. Remember cold western once start identify our wall. Far trip surface watch which challenge case."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
