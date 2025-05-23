@@ -1,0 +1,25 @@
+{
+    "name": "Lance Jenkins",
+    "age": 68,
+    "address": {
+        "street": "Wright Manors",
+        "city": "North Kevin",
+        "state": "Louisiana",
+        "zip": "44444"
+    },
+    "contact": {
+        "phone": "839.578.6453x1187",
+        "servicePhone": "800305305"
+    },
+    "birthday": "1957-05-01",
+    "ip": "109.112.104.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican activity back program board culture company military. Player detail list trouble.\nGrow share style yet. Effect mother anyone what leader way seat. Behind specific letter why senior avoid.",
+        "bio": "Best give choice little. Interest class simple meet open trade drug. Might ago beat social.\nCourse part clear eat. About according receive piece. Task eight close rate plan building these."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
