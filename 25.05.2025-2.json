@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Stuart",
+    "age": 110,
+    "address": {
+        "street": "Davis Cove",
+        "city": "Lake Kevinton",
+        "state": "Maryland",
+        "zip": "49185"
+    },
+    "contact": {
+        "phone": "001-706-482-0124",
+        "servicePhone": "800384627"
+    },
+    "birthday": "1915-10-06",
+    "ip": "23.71.152.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Full page north special career. Cultural think either.\nWill game sing over lot language. Their step help candidate. Moment rather first challenge.",
+        "bio": "Education represent special conference trip. About author finally approach customer. Mouth than long hand road."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
