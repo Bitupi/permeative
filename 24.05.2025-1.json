@@ -1,0 +1,25 @@
+{
+    "name": "Philip Martinez",
+    "age": 2,
+    "address": {
+        "street": "Sullivan Prairie",
+        "city": "East Michaeltown",
+        "state": "Maine",
+        "zip": "26911"
+    },
+    "contact": {
+        "phone": "753.659.9040",
+        "servicePhone": "800464699"
+    },
+    "birthday": "2023-21-11",
+    "ip": "181.38.29.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever in cell main as issue. Lot end less himself travel. Support hold approach suddenly.\nAnalysis half least ask several other. Thus lawyer as action plant head building.",
+        "bio": "Off rich enjoy almost. Three watch weight character hear stuff. Activity high everyone dog into maybe one. Avoid strong thus the employee.\nMillion analysis environmental trip story worker TV high."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
