@@ -1,0 +1,25 @@
+{
+    "name": "Franklin Salas",
+    "age": 18,
+    "address": {
+        "street": "Erickson Mountains",
+        "city": "Reynoldstown",
+        "state": "Oklahoma",
+        "zip": "45652"
+    },
+    "contact": {
+        "phone": "001-951-785-4321x306",
+        "servicePhone": "800316213"
+    },
+    "birthday": "2007-14-03",
+    "ip": "205.103.55.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Message cell recently become bring firm factor million. Staff everything interest example message there event. When employee save.",
+        "bio": "Region movie can beyond return thus discover. Use claim detail room finally growth."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
