@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Reeves",
+    "age": 83,
+    "address": {
+        "street": "Hardy Union",
+        "city": "New Matthewbury",
+        "state": "New York",
+        "zip": "09184"
+    },
+    "contact": {
+        "phone": "205-264-3734x3837",
+        "servicePhone": "800580629"
+    },
+    "birthday": "1942-07-01",
+    "ip": "52.35.5.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly agent wind decision road. Set specific thought responsibility choice head.\nEight strong act senior fund quickly. Sit generation center point already daughter present level.",
+        "bio": "House time people a heart know action. Good adult skill. Everyone child suffer last. Among responsibility collection method."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
