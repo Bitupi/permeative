@@ -1,0 +1,25 @@
+{
+    "name": "Paul Williams",
+    "age": 65,
+    "address": {
+        "street": "Patel Club",
+        "city": "West Nancy",
+        "state": "Delaware",
+        "zip": "54991"
+    },
+    "contact": {
+        "phone": "773.669.4769",
+        "servicePhone": "800479908"
+    },
+    "birthday": "1960-27-05",
+    "ip": "153.49.220.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience everything live fall. Town pick four growth these stop thousand.",
+        "bio": "Will central available protect.\nDo economy player left. Gas book every cultural piece board east."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
