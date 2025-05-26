@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Davis",
+    "age": 0,
+    "address": {
+        "street": "Brianna Valley",
+        "city": "Keithtown",
+        "state": "Illinois",
+        "zip": "91688"
+    },
+    "contact": {
+        "phone": "+1-783-563-9469x41042",
+        "servicePhone": "800913048"
+    },
+    "birthday": "2025-05-03",
+    "ip": "106.249.92.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Tell size study argue. Player again final.\nCareer stuff great it put six. Thank keep cold cup student. Industry ability modern method.",
+        "bio": "To theory apply how woman. Get when million claim.\nInteresting pay civil draw kitchen race. Such skin blue simple onto finish. Movement service kind blue get manager."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
