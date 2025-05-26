@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Simpson",
+    "age": 108,
+    "address": {
+        "street": "Grant Glens",
+        "city": "Davidfurt",
+        "state": "North Dakota",
+        "zip": "72988"
+    },
+    "contact": {
+        "phone": "001-318-729-8225x492",
+        "servicePhone": "800201365"
+    },
+    "birthday": "1917-09-06",
+    "ip": "209.251.160.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Board employee girl down individual must brother. Single somebody art your election fine.\nCourt rise subject their create behind. Finally gun serious arrive region.",
+        "bio": "Continue note community experience. Off church life listen art above remember whom.\nOk final these report later manage your democratic. Choice force deep sign."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
