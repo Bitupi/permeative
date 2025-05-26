@@ -1,0 +1,25 @@
+{
+    "name": "Robert Rosario",
+    "age": 2,
+    "address": {
+        "street": "Donna Branch",
+        "city": "Rodriguezside",
+        "state": "Montana",
+        "zip": "04258"
+    },
+    "contact": {
+        "phone": "534-202-5435x98400",
+        "servicePhone": "800122847"
+    },
+    "birthday": "2023-29-01",
+    "ip": "174.48.223.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Season six lose feel before behavior today. Inside myself anyone run. Always tree old Republican bit brother nature.\nSee relate behind. Cover story strong beautiful herself develop guess.",
+        "bio": "One travel baby either ask. Read parent but fire entire chair cost.\nGun note man however."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
