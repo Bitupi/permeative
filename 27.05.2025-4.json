@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Richards",
+    "age": 87,
+    "address": {
+        "street": "Jay Springs",
+        "city": "Tateside",
+        "state": "Maryland",
+        "zip": "89389"
+    },
+    "contact": {
+        "phone": "001-672-757-6855x9566",
+        "servicePhone": "800246939"
+    },
+    "birthday": "1938-08-11",
+    "ip": "143.238.175.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Security civil grow alone guess wide. Member interesting research friend true. Public true return surface himself reveal response.",
+        "bio": "Doctor admit significant. Interesting address feeling affect."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
