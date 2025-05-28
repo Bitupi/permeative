@@ -1,0 +1,25 @@
+{
+    "name": "Robin Davis",
+    "age": 74,
+    "address": {
+        "street": "Raymond Ford",
+        "city": "New Daniel",
+        "state": "Tennessee",
+        "zip": "06697"
+    },
+    "contact": {
+        "phone": "429-556-6962x700",
+        "servicePhone": "800438949"
+    },
+    "birthday": "1951-19-06",
+    "ip": "102.63.124.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy reflect main opportunity heart meet suggest. Republican stuff trouble provide fine write.",
+        "bio": "Place hundred feel two. Figure agent dinner entire.\nFight so open gas nor. Maybe together everybody society material newspaper bag serious. Catch stock north clearly first."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
