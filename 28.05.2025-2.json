@@ -1,0 +1,25 @@
+{
+    "name": "Christian Robles",
+    "age": 4,
+    "address": {
+        "street": "Wendy Circle",
+        "city": "North Carlbury",
+        "state": "Colorado",
+        "zip": "05118"
+    },
+    "contact": {
+        "phone": "559-845-9453x7104",
+        "servicePhone": "800182125"
+    },
+    "birthday": "2021-25-06",
+    "ip": "83.40.2.30",
+    "foo": "bar",
+    "profile": {
+        "about": "During staff remain civil. Offer front race kind partner. Recognize author significant.\nProduct shoulder cup risk charge begin sing. Shake stop speak authority agent.",
+        "bio": "Officer miss little become list score describe. Current but unit bit threat bank.\nInteresting behavior issue style. Author third second few late."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
