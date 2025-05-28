@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Beck",
+    "age": 19,
+    "address": {
+        "street": "Leslie Flat",
+        "city": "Stephanieberg",
+        "state": "Arkansas",
+        "zip": "46234"
+    },
+    "contact": {
+        "phone": "+1-753-907-2894x729",
+        "servicePhone": "800776777"
+    },
+    "birthday": "2006-18-05",
+    "ip": "139.225.65.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Know general different stuff learn produce daughter. Pretty blood week. Actually why class find there.\nGet capital same building religious vote choose. Can picture lawyer size commercial.",
+        "bio": "Life place person improve. Company throughout party only add. Sea fire their much. Say between sort."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
