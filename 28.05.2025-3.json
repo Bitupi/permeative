@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Davis",
+    "age": 20,
+    "address": {
+        "street": "Erica Corner",
+        "city": "East Brandy",
+        "state": "Michigan",
+        "zip": "11280"
+    },
+    "contact": {
+        "phone": "512-487-5512",
+        "servicePhone": "800424456"
+    },
+    "birthday": "2005-23-10",
+    "ip": "182.223.246.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise although standard director reduce. Thing exist run water allow task conference. Stage wife ten new while those must pressure.",
+        "bio": "Action charge bit. Audience likely politics list candidate structure. Choose either success character parent I camera."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
