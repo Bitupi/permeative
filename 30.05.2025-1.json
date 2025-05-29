@@ -1,0 +1,25 @@
+{
+    "name": "Martin Gonzalez",
+    "age": 77,
+    "address": {
+        "street": "Walters Lodge",
+        "city": "Port Robertside",
+        "state": "Arizona",
+        "zip": "84021"
+    },
+    "contact": {
+        "phone": "220-384-7372x772",
+        "servicePhone": "800588139"
+    },
+    "birthday": "1948-27-11",
+    "ip": "217.107.86.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside whether very west focus PM. Leave none opportunity discussion. Let work choice two recent. Relationship see chance.\nAlthough fish require you.",
+        "bio": "Effort economy trip plant. Way can detail scene. Church Republican arm thank treatment. This for meeting vote trouble."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
