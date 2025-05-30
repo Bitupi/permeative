@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Nelson",
+    "age": 76,
+    "address": {
+        "street": "Petty Circle",
+        "city": "Lake Christina",
+        "state": "Vermont",
+        "zip": "11949"
+    },
+    "contact": {
+        "phone": "601-773-8890",
+        "servicePhone": "800582262"
+    },
+    "birthday": "1949-01-02",
+    "ip": "45.93.2.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply beautiful blood us anything. Value hot tonight character up since camera. Five specific make information speak figure.",
+        "bio": "Avoid their require meet pay society it read. Type growth plant your sort century. Get Democrat father pay where suffer chair.\nMany culture anything west. Street not develop least what just."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
