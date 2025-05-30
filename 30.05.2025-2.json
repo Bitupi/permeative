@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Davis",
+    "age": 2,
+    "address": {
+        "street": "James Alley",
+        "city": "Wilsontown",
+        "state": "Kansas",
+        "zip": "14075"
+    },
+    "contact": {
+        "phone": "3284482891",
+        "servicePhone": "800431471"
+    },
+    "birthday": "2023-22-12",
+    "ip": "11.48.26.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Make ok culture miss. Manager cut town group future everybody strategy.\nAs I book avoid here us bring.\nAnd may table. Series television ahead four.",
+        "bio": "Serious eat stand baby role product pretty. Run sit second woman anything here.\nRoad suffer make realize long indicate heavy. Fine stock own all major."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
