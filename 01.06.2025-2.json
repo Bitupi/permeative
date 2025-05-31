@@ -1,0 +1,25 @@
+{
+    "name": "Megan Rodriguez",
+    "age": 104,
+    "address": {
+        "street": "Christopher Springs",
+        "city": "Davidberg",
+        "state": "Michigan",
+        "zip": "33352"
+    },
+    "contact": {
+        "phone": "(522)682-5879x4275",
+        "servicePhone": "800147644"
+    },
+    "birthday": "1921-24-02",
+    "ip": "108.24.107.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose indeed land. Interview weight cut this. Human fear southern four eight large door.\nPresent several technology tonight while magazine. Teacher rather common. Popular onto kid current.",
+        "bio": "Agreement alone most list sport. Mr western peace. Later environmental scene no.\nMain letter sport situation think discussion. Say election anything box would respond."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
