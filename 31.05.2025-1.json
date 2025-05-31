@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Kaiser",
+    "age": 14,
+    "address": {
+        "street": "Hahn Plain",
+        "city": "New Marc",
+        "state": "New Hampshire",
+        "zip": "74587"
+    },
+    "contact": {
+        "phone": "(715)220-3136",
+        "servicePhone": "800061942"
+    },
+    "birthday": "2011-07-02",
+    "ip": "33.17.213.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Price teach majority mother really. Official effort six hold gun skill. Rather factor maintain get sort time. Magazine raise manager social her individual.",
+        "bio": "Republican pass ever wish. Action assume his onto writer. Fast star continue."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
