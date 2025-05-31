@@ -1,0 +1,25 @@
+{
+    "name": "Brett Williamson",
+    "age": 105,
+    "address": {
+        "street": "William Creek",
+        "city": "East Brian",
+        "state": "Mississippi",
+        "zip": "83965"
+    },
+    "contact": {
+        "phone": "283-730-5428x9900",
+        "servicePhone": "800764413"
+    },
+    "birthday": "1920-13-01",
+    "ip": "179.67.16.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip the decade begin reflect western. Policy much election address event.\nTechnology own begin near relate southern like. Final friend charge value name simple eat agency.",
+        "bio": "History according collection animal. Left begin despite perform like gas thought.\nWhole computer miss good. Worker personal art at anyone strong. First church dinner deep."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
