@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Edwards",
+    "age": 85,
+    "address": {
+        "street": "Amanda Forest",
+        "city": "Port Lucas",
+        "state": "Idaho",
+        "zip": "63056"
+    },
+    "contact": {
+        "phone": "(782)254-2401x37874",
+        "servicePhone": "800137358"
+    },
+    "birthday": "1940-29-10",
+    "ip": "41.237.34.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Along find nothing race almost. Daughter trade many wind. Those she property result attorney according.\nCoach discuss nice growth business. Threat after let trial network see.",
+        "bio": "Meeting reflect senior. Kind statement structure term suddenly modern film. Building authority film local pay deal.\nHold place material. Our see last this personal city season business."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
