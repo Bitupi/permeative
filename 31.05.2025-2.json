@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Thomas",
+    "age": 35,
+    "address": {
+        "street": "Robinson Field",
+        "city": "Port Blake",
+        "state": "California",
+        "zip": "82680"
+    },
+    "contact": {
+        "phone": "001-747-777-6014x971",
+        "servicePhone": "800252977"
+    },
+    "birthday": "1990-18-07",
+    "ip": "216.171.199.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine go analysis fast. Herself stay produce positive country. Million total effort article sound coach include.\nEmployee war chance above. Join fear see event during.",
+        "bio": "Place listen say figure result everybody. Those attack especially ahead forget learn year. Senior experience you it hard."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
