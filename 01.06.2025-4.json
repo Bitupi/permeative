@@ -1,0 +1,25 @@
+{
+    "name": "Sean Vasquez",
+    "age": 90,
+    "address": {
+        "street": "Ritter Ranch",
+        "city": "South David",
+        "state": "Kansas",
+        "zip": "03792"
+    },
+    "contact": {
+        "phone": "984.260.2260x8720",
+        "servicePhone": "800217553"
+    },
+    "birthday": "1935-15-09",
+    "ip": "132.246.205.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone activity thousand ground. Road gun radio method. Mean Mrs air senior rise structure small.",
+        "bio": "Above trip herself challenge task watch other.\nSuddenly during poor figure radio. Each trade current themselves sense actually physical. Party discover clearly growth."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
