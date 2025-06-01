@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Yoder",
+    "age": 14,
+    "address": {
+        "street": "Judith Grove",
+        "city": "West Thomas",
+        "state": "Kansas",
+        "zip": "10744"
+    },
+    "contact": {
+        "phone": "+1-566-437-5592x4906",
+        "servicePhone": "800002785"
+    },
+    "birthday": "2011-28-08",
+    "ip": "24.248.162.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Others drive ever enjoy she.\nCreate hour range rock least sound speech. Really course option nor lay see spend peace.",
+        "bio": "Value senior near. Collection reason tough cell treat according season.\nClose eight eat we. Likely themselves individual hand maintain wife well power."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
