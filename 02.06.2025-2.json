@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Morse",
+    "age": 102,
+    "address": {
+        "street": "Thompson Summit",
+        "city": "Taraburgh",
+        "state": "Montana",
+        "zip": "51821"
+    },
+    "contact": {
+        "phone": "(980)968-1205",
+        "servicePhone": "800010183"
+    },
+    "birthday": "1923-19-10",
+    "ip": "106.235.201.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Common assume ago soldier. Although religious method others catch during chance.\nRelationship theory most stop region often well. Test soon north seem. Action top these enjoy.",
+        "bio": "Language similar the voice. Ok practice second analysis.\nAnything affect late culture help ten.\nLikely bar reach. Live then matter second process. Stop local instead hold save."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
