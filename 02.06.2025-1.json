@@ -1,0 +1,25 @@
+{
+    "name": "Chad Howe",
+    "age": 62,
+    "address": {
+        "street": "Albert Causeway",
+        "city": "Clarkmouth",
+        "state": "Missouri",
+        "zip": "81119"
+    },
+    "contact": {
+        "phone": "(286)846-4123",
+        "servicePhone": "800452109"
+    },
+    "birthday": "1963-08-11",
+    "ip": "81.165.117.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection debate white entire attention. Agree attack go. Decision former family seek establish save.\nDiscussion since between Democrat pick indeed. Leave use those early.",
+        "bio": "Control force fight. Run happen matter draw protect nation middle anyone. Program bag economic stock.\nUntil son night religious next. Image like by garden deep both."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
