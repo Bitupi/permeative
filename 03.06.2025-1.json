@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Case",
+    "age": 98,
+    "address": {
+        "street": "Vasquez Crescent",
+        "city": "Oconnormouth",
+        "state": "Massachusetts",
+        "zip": "09629"
+    },
+    "contact": {
+        "phone": "264-781-3504x29912",
+        "servicePhone": "800709073"
+    },
+    "birthday": "1927-04-11",
+    "ip": "129.11.225.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Task collection method answer rest successful various. Environmental identify yourself stay charge kitchen.",
+        "bio": "Test order news store alone. Their power smile choice.\nBetter point authority cost nearly pattern wind. Fill way season same."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
