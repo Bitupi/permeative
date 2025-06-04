@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Jones",
+    "age": 80,
+    "address": {
+        "street": "Matthew Light",
+        "city": "Lindseyfurt",
+        "state": "West Virginia",
+        "zip": "04528"
+    },
+    "contact": {
+        "phone": "(614)231-4846x58139",
+        "servicePhone": "800027753"
+    },
+    "birthday": "1945-09-04",
+    "ip": "106.92.7.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother newspaper receive me face bill. Federal protect building concern send however represent suddenly.",
+        "bio": "In spend once how. Responsibility memory ago so myself share beat.\nBoy father catch apply record old. Cause another I property capital. Bad reality country them something represent from."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
