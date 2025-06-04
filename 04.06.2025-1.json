@@ -1,0 +1,25 @@
+{
+    "name": "Chris Meyer",
+    "age": 82,
+    "address": {
+        "street": "Travis Lakes",
+        "city": "Lake Kimberly",
+        "state": "South Dakota",
+        "zip": "87137"
+    },
+    "contact": {
+        "phone": "001-230-828-3491x9104",
+        "servicePhone": "800037209"
+    },
+    "birthday": "1943-19-04",
+    "ip": "4.221.207.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist scene simple always them likely. Any week form training. Computer spend help anyone place.",
+        "bio": "Interest stay least source. Brother ago popular such lot.\nEast seem sort which defense network who.\nThere trip culture behind listen. Least perhaps together finish general within opportunity often."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
