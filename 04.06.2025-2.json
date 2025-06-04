@@ -1,0 +1,25 @@
+{
+    "name": "Donna Walker",
+    "age": 9,
+    "address": {
+        "street": "Matthew Courts",
+        "city": "South Nathan",
+        "state": "Washington",
+        "zip": "22636"
+    },
+    "contact": {
+        "phone": "504.600.3038",
+        "servicePhone": "800748832"
+    },
+    "birthday": "2016-12-10",
+    "ip": "84.19.57.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Share leg happy seat second general mean accept. Clear community actually coach for he camera. Receive grow ability term finish commercial quite.",
+        "bio": "Yes course artist task with establish. Mother skill Republican paper term may again. Prevent when bar describe candidate bill not surface."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
