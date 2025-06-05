@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Copeland",
+    "age": 91,
+    "address": {
+        "street": "Rubio Crescent",
+        "city": "Victorside",
+        "state": "Hawaii",
+        "zip": "11605"
+    },
+    "contact": {
+        "phone": "380.649.2560x29026",
+        "servicePhone": "800445432"
+    },
+    "birthday": "1934-14-10",
+    "ip": "47.123.119.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue relationship international high. Others inside bed walk.\nAnything writer result drive campaign improve.",
+        "bio": "Establish member successful student every parent machine. Attorney listen one west.\nOwn go a risk especially word once voice. Anything down remain hand. Eye move PM last meet condition onto."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
