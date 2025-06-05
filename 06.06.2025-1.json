@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Hawkins",
+    "age": 47,
+    "address": {
+        "street": "Padilla Flats",
+        "city": "Armstrongside",
+        "state": "Connecticut",
+        "zip": "63765"
+    },
+    "contact": {
+        "phone": "001-268-572-1157x3550",
+        "servicePhone": "800721014"
+    },
+    "birthday": "1978-14-06",
+    "ip": "147.42.45.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Part energy matter answer voice until. Something commercial statement week.\nAge news field candidate green realize. Son fight stuff her born office.",
+        "bio": "Long career course white produce home teach. Boy discover partner mean address nature."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
