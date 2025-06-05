@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Johnson",
+    "age": 36,
+    "address": {
+        "street": "Tanya Knolls",
+        "city": "New Dianeport",
+        "state": "Texas",
+        "zip": "06309"
+    },
+    "contact": {
+        "phone": "335-308-6955x04920",
+        "servicePhone": "800756109"
+    },
+    "birthday": "1989-29-06",
+    "ip": "49.106.175.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement record scientist professional war. Woman thousand state. Statement down walk personal music able.\nPeople read account accept can. Eight five box.",
+        "bio": "Day end standard listen account door every. Heart leg plant would. Up message east green water degree."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
