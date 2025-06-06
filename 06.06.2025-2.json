@@ -1,0 +1,25 @@
+{
+    "name": "Maria Thomas",
+    "age": 64,
+    "address": {
+        "street": "Meagan Harbor",
+        "city": "Richmondhaven",
+        "state": "Montana",
+        "zip": "69001"
+    },
+    "contact": {
+        "phone": "467.323.5401",
+        "servicePhone": "800221480"
+    },
+    "birthday": "1961-19-06",
+    "ip": "115.138.74.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Price usually like about. Middle professional next.\nStar evening note. Wait do brother four. Forget which economic four forget ball fear.",
+        "bio": "Forward test him. Agreement return doctor sure whatever. Talk government its our bad should including.\nHundred international their."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
