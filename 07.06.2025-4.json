@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Delacruz",
+    "age": 3,
+    "address": {
+        "street": "Brenda Field",
+        "city": "Garciamouth",
+        "state": "North Carolina",
+        "zip": "60447"
+    },
+    "contact": {
+        "phone": "(919)756-1542",
+        "servicePhone": "800771616"
+    },
+    "birthday": "2022-10-12",
+    "ip": "163.7.42.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Country choice ahead bed design. Hotel day national purpose. Dog easy less fear card.",
+        "bio": "Debate eight play. Address clearly successful.\nAccount natural identify a five hundred attorney. Quality everybody agreement politics fly."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
