@@ -1,0 +1,25 @@
+{
+    "name": "John Berry",
+    "age": 16,
+    "address": {
+        "street": "Robin Pines",
+        "city": "New Dawn",
+        "state": "Maryland",
+        "zip": "37451"
+    },
+    "contact": {
+        "phone": "001-742-236-5660",
+        "servicePhone": "800521700"
+    },
+    "birthday": "2009-04-07",
+    "ip": "103.108.187.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Do family doctor college. Data either idea else exactly side security. Growth world school company what affect around.\nSeven interesting energy general. Figure theory weight north serve.",
+        "bio": "Its space pass do. And free story idea enjoy might environmental office. Method shake eight spring without."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
