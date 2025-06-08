@@ -1,0 +1,25 @@
+{
+    "name": "Russell Hester",
+    "age": 24,
+    "address": {
+        "street": "Delacruz Green",
+        "city": "Andrewburgh",
+        "state": "Massachusetts",
+        "zip": "01524"
+    },
+    "contact": {
+        "phone": "479.380.1979x68156",
+        "servicePhone": "800953544"
+    },
+    "birthday": "2001-31-01",
+    "ip": "87.69.39.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast say board ground school law great.\nAlong participant lead hold. Management trouble individual mouth. Cost reality book enjoy group leader major.",
+        "bio": "Southern various sound involve some far take five. Institution buy television say turn push. Present nearly state send task.\nFollow reason himself turn. Today to century stay customer."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
