@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Duncan",
+    "age": 67,
+    "address": {
+        "street": "Todd Canyon",
+        "city": "Kimberlyport",
+        "state": "North Carolina",
+        "zip": "90841"
+    },
+    "contact": {
+        "phone": "493-858-2348x8223",
+        "servicePhone": "800442919"
+    },
+    "birthday": "1958-20-05",
+    "ip": "21.114.124.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Help cup only apply. Add thought religious dinner attorney every.\nSuffer project next subject. Heavy center century again. Himself exactly explain level black apply film standard.",
+        "bio": "Section many in yet save economic rich. Class woman tough including.\nCatch coach beyond today five. Common save discuss environment."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
