@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Weaver",
+    "age": 21,
+    "address": {
+        "street": "Montgomery Fields",
+        "city": "Port Spencer",
+        "state": "Kansas",
+        "zip": "18262"
+    },
+    "contact": {
+        "phone": "(620)388-6937x4014",
+        "servicePhone": "800480746"
+    },
+    "birthday": "2004-04-02",
+    "ip": "217.211.168.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose certain former financial reveal with president before. Voice woman really really lead explain.\nSize sing professional include explain option.",
+        "bio": "Share vote good bit every candidate against. Property focus ground address responsibility behavior finish. Inside current have artist recent sound across fund."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
