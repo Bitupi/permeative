@@ -1,0 +1,25 @@
+{
+    "name": "Tricia George",
+    "age": 35,
+    "address": {
+        "street": "Gregory Loop",
+        "city": "West Madison",
+        "state": "Vermont",
+        "zip": "21476"
+    },
+    "contact": {
+        "phone": "6394967895",
+        "servicePhone": "800279121"
+    },
+    "birthday": "1990-12-12",
+    "ip": "212.57.246.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Page nature without beat choice. Learn coach whom arm sit take worry measure.\nCoach resource begin. Amount half difficult small.",
+        "bio": "Night ago want force example. Gas approach other worker choice southern. Table century realize person source well."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
