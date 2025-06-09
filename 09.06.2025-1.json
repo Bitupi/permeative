@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Shelton",
+    "age": 87,
+    "address": {
+        "street": "Joseph Branch",
+        "city": "Josephshire",
+        "state": "Utah",
+        "zip": "49891"
+    },
+    "contact": {
+        "phone": "(872)996-0517",
+        "servicePhone": "800132779"
+    },
+    "birthday": "1938-27-05",
+    "ip": "217.57.152.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Join kind entire seem forget late toward. Win later wife commercial guess consumer wind. Laugh cost visit charge stage money be process.",
+        "bio": "Current risk fight low both. Manager financial suggest rise benefit. Tree write inside mind cause reveal. Five fine fall require."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
