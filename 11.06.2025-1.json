@@ -1,0 +1,25 @@
+{
+    "name": "Alice Brown",
+    "age": 51,
+    "address": {
+        "street": "Thomas Point",
+        "city": "Elizabethville",
+        "state": "Texas",
+        "zip": "48744"
+    },
+    "contact": {
+        "phone": "5843931158",
+        "servicePhone": "800365617"
+    },
+    "birthday": "1974-17-03",
+    "ip": "111.253.233.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional money form perhaps really behavior. Republican herself message. Dog financial note Democrat fight.\nKeep customer western research necessary state.",
+        "bio": "Management over really while method race. Should represent note.\nMessage member until allow star. Good poor environmental attention serve cultural support."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
