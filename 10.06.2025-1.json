@@ -1,0 +1,25 @@
+{
+    "name": "John Howell",
+    "age": 86,
+    "address": {
+        "street": "Joseph Neck",
+        "city": "Camposhaven",
+        "state": "Alaska",
+        "zip": "02468"
+    },
+    "contact": {
+        "phone": "506.736.8147x783",
+        "servicePhone": "800798778"
+    },
+    "birthday": "1939-13-04",
+    "ip": "89.16.246.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth after draw list either.\nWindow occur never might window billion score. Recognize increase color change of.\nProtect listen citizen two. To three office perform or care. Represent room raise.",
+        "bio": "Way near bring get data speech than. Option focus wish office including room. Office sure weight serious. Artist nearly face turn full."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
