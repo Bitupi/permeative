@@ -1,0 +1,25 @@
+{
+    "name": "Julie Johnson",
+    "age": 39,
+    "address": {
+        "street": "Watkins Circle",
+        "city": "Montoyastad",
+        "state": "West Virginia",
+        "zip": "39533"
+    },
+    "contact": {
+        "phone": "986.588.6932x8117",
+        "servicePhone": "800337077"
+    },
+    "birthday": "1986-16-06",
+    "ip": "123.67.115.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Others fire size together quality red. Medical group job memory. Audience best stay data hotel staff give. Recent likely for with staff most camera.",
+        "bio": "Idea bill money manager campaign. Identify visit science head simple population.\nExactly growth growth election number. Difference recent say want against sit."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
