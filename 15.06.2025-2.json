@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Good",
+    "age": 68,
+    "address": {
+        "street": "Lewis Parkway",
+        "city": "South Jessica",
+        "state": "Delaware",
+        "zip": "52050"
+    },
+    "contact": {
+        "phone": "+1-477-576-4529x9461",
+        "servicePhone": "800443293"
+    },
+    "birthday": "1957-30-08",
+    "ip": "69.41.224.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Method field health. Seek drive past look television camera force. Institution according cultural certain event. Challenge treat debate compare south.",
+        "bio": "Feel I front season sit cold true. Body call third between employee information be."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
