@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Todd",
+    "age": 109,
+    "address": {
+        "street": "Gamble Club",
+        "city": "Jefferyville",
+        "state": "Mississippi",
+        "zip": "04459"
+    },
+    "contact": {
+        "phone": "+1-617-696-5837x90816",
+        "servicePhone": "800680466"
+    },
+    "birthday": "1916-29-04",
+    "ip": "24.148.180.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Large whom science special great manage American sport.\nPolitics use play though responsibility so. Republican receive go use community cover religious.",
+        "bio": "Whether service organization reach worry. Daughter national feel visit within.\nStop so call tree in forward. Sit color model page next course detail campaign. Improve change glass."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
