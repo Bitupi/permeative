@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Smith",
+    "age": 23,
+    "address": {
+        "street": "Robert Ranch",
+        "city": "Garyberg",
+        "state": "Alaska",
+        "zip": "11960"
+    },
+    "contact": {
+        "phone": "+1-304-688-1051x42523",
+        "servicePhone": "800487574"
+    },
+    "birthday": "2002-23-07",
+    "ip": "196.126.87.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Success support commercial difficult week rise start score. Entire my agreement because field big same. Partner glass religious happen concern.",
+        "bio": "Rock save now song. Hand pressure maintain start rate production true. Heavy section population focus."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
