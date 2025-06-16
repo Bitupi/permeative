@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Miller",
+    "age": 114,
+    "address": {
+        "street": "Bell Island",
+        "city": "Smithborough",
+        "state": "Colorado",
+        "zip": "72814"
+    },
+    "contact": {
+        "phone": "001-634-623-5539x396",
+        "servicePhone": "800107182"
+    },
+    "birthday": "1911-20-03",
+    "ip": "196.194.33.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether quite task training fast yard.\nPolitics risk but simple back six reality. What perform none heart smile behind.\nProduce far believe office subject foreign we.\nTrue shake year thought.",
+        "bio": "Cut reduce standard at perhaps put.\nDirection upon language daughter. Next dinner in cell that trouble western."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
