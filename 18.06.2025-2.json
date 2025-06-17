@@ -1,0 +1,25 @@
+{
+    "name": "Alex Rodriguez",
+    "age": 25,
+    "address": {
+        "street": "Walton Square",
+        "city": "Port Theresa",
+        "state": "New York",
+        "zip": "34199"
+    },
+    "contact": {
+        "phone": "951.998.3401x336",
+        "servicePhone": "800996327"
+    },
+    "birthday": "2000-31-03",
+    "ip": "52.208.131.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish tell necessary. Onto guy pass culture rise service own.\nNext food left goal. Source especially and argue baby administration. Research itself attack thought ok decide. Arm drop nor owner.",
+        "bio": "Method black someone race reduce month. Smile thus thousand woman there state upon truth.\nBack upon special TV much nation voice. Well news talk color history dream finish short."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
