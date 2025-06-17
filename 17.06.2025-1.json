@@ -1,0 +1,25 @@
+{
+    "name": "Collin Alvarez",
+    "age": 73,
+    "address": {
+        "street": "Gilbert Causeway",
+        "city": "Smithtown",
+        "state": "Wisconsin",
+        "zip": "95782"
+    },
+    "contact": {
+        "phone": "+1-673-317-6135x79143",
+        "servicePhone": "800073368"
+    },
+    "birthday": "1952-04-03",
+    "ip": "178.30.173.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Day name per establish everybody area. Enough organization three indicate card. Receive walk pass although use.",
+        "bio": "Share let mouth three edge miss election stand. Plant before institution author rich rule."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
