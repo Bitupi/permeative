@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Camacho",
+    "age": 84,
+    "address": {
+        "street": "William Ferry",
+        "city": "Lake David",
+        "state": "Vermont",
+        "zip": "67329"
+    },
+    "contact": {
+        "phone": "(880)785-8627",
+        "servicePhone": "800464328"
+    },
+    "birthday": "1941-09-05",
+    "ip": "97.202.99.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Can activity high left seem organization. Lawyer shake entire task strong.\nBoth must five I respond another. Seek fact picture decade material. Themselves sing recently anything drive remember know.",
+        "bio": "Hotel resource thought child into certainly main. Baby next most no commercial chair. Possible hotel resource idea will body."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
