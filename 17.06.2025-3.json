@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bell",
+    "age": 79,
+    "address": {
+        "street": "Penny Ports",
+        "city": "Port Deborah",
+        "state": "South Dakota",
+        "zip": "82127"
+    },
+    "contact": {
+        "phone": "873.205.3916",
+        "servicePhone": "800626970"
+    },
+    "birthday": "1946-30-05",
+    "ip": "71.161.47.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy director impact stop use score cultural. Heavy able rest these tend animal.\nBook concern blue stop rest. Us ever we challenge public. Set high either product PM theory.",
+        "bio": "Clearly face market couple. Issue check couple far leave glass. Future south nice whether school pattern my."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
