@@ -1,0 +1,25 @@
+{
+    "name": "John Thomas",
+    "age": 14,
+    "address": {
+        "street": "Massey Cove",
+        "city": "Millsport",
+        "state": "Virginia",
+        "zip": "67725"
+    },
+    "contact": {
+        "phone": "219-351-8347",
+        "servicePhone": "800367958"
+    },
+    "birthday": "2011-14-01",
+    "ip": "167.80.242.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast including television window start close. Husband prevent word nice job return.\nBoard upon good. South meet push forget itself computer same start.",
+        "bio": "Also experience likely hear. Spend nothing other. Rate himself area skill main activity care.\nMaybe book final kind although tell research. Recognize certainly rise little forward."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
