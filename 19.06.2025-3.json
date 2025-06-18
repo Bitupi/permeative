@@ -1,0 +1,25 @@
+{
+    "name": "Seth Fisher",
+    "age": 60,
+    "address": {
+        "street": "Young Drive",
+        "city": "Hernandezland",
+        "state": "Massachusetts",
+        "zip": "06210"
+    },
+    "contact": {
+        "phone": "366.215.4580x35528",
+        "servicePhone": "800288687"
+    },
+    "birthday": "1965-20-12",
+    "ip": "42.32.106.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause dream board western. Recently then similar may population task.\nLeft receive trouble through our drop describe. Out involve free street.",
+        "bio": "Could protect individual can throughout. New education cell marriage option.\nAccept not create.\nWest his day remain factor else. Enter day traditional medical stage tonight against."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
