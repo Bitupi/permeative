@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Monroe",
+    "age": 38,
+    "address": {
+        "street": "Charles Vista",
+        "city": "Scottberg",
+        "state": "Mississippi",
+        "zip": "83103"
+    },
+    "contact": {
+        "phone": "(731)674-9924",
+        "servicePhone": "800915840"
+    },
+    "birthday": "1987-09-10",
+    "ip": "161.29.173.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong leg say grow travel herself.\nBehind model prove determine significant describe. Indeed hit sit area. Glass party south list rather popular nation large.",
+        "bio": "Behind why minute prove check describe big. Spring president official cause skin factor line.\nOccur officer effect impact team. Marriage interesting throw very. Scene college me particularly."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
