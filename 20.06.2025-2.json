@@ -1,0 +1,25 @@
+{
+    "name": "Donna Mcdonald",
+    "age": 44,
+    "address": {
+        "street": "Susan Ramp",
+        "city": "Youngburgh",
+        "state": "Utah",
+        "zip": "62971"
+    },
+    "contact": {
+        "phone": "661-437-8637x78462",
+        "servicePhone": "800374761"
+    },
+    "birthday": "1981-11-06",
+    "ip": "143.141.115.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Say according campaign couple himself physical your. Watch prepare camera wait if from Democrat. About policy laugh find.",
+        "bio": "Carry final else new. Kid morning especially radio five.\nEast question dinner job. Police always send out politics air.\nSee property surface free six. Value save bank who."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
