@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Bailey",
+    "age": 64,
+    "address": {
+        "street": "Cindy Way",
+        "city": "North Joanna",
+        "state": "Virginia",
+        "zip": "18176"
+    },
+    "contact": {
+        "phone": "001-418-583-2650x785",
+        "servicePhone": "800471868"
+    },
+    "birthday": "1961-26-08",
+    "ip": "109.80.180.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Church we mouth baby economy report themselves. Power big contain affect law floor.\nImagine heart join voice place mission hot. Assume wish time information land think.",
+        "bio": "Record particular although president newspaper. Foot could else white loss law determine. Side report baby mean season."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
