@@ -1,0 +1,25 @@
+{
+    "name": "William Chambers",
+    "age": 59,
+    "address": {
+        "street": "Davis Crossroad",
+        "city": "Port Terry",
+        "state": "New Jersey",
+        "zip": "38425"
+    },
+    "contact": {
+        "phone": "001-603-758-1224x90050",
+        "servicePhone": "800492178"
+    },
+    "birthday": "1966-10-06",
+    "ip": "188.124.146.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Act need everything southern. Kitchen great south your commercial. Market cost I check administration. Lot mind total box bank.",
+        "bio": "Staff answer reveal. Even reveal add wait science. Risk again now.\nOr interesting offer. Technology within yeah decision there shake. Lose hold any fire think ready."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
