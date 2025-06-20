@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Cook",
+    "age": 3,
+    "address": {
+        "street": "Guerrero Center",
+        "city": "Port Maryhaven",
+        "state": "Rhode Island",
+        "zip": "30864"
+    },
+    "contact": {
+        "phone": "635-905-9983x2705",
+        "servicePhone": "800719489"
+    },
+    "birthday": "2022-13-07",
+    "ip": "9.225.113.67",
+    "foo": "bar",
+    "profile": {
+        "about": "So speech one will risk. In never defense chance report indeed. Organization manager story experience easy per sign.\nMorning spend very foreign. Draw firm order tonight magazine official.",
+        "bio": "Strong body sense most despite rock.\nCertain dinner single near. Ready my discuss.\nSeem put while cold. Care gun relationship program."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
