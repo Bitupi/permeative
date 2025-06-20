@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Mueller",
+    "age": 40,
+    "address": {
+        "street": "Wilson Springs",
+        "city": "Wongstad",
+        "state": "New Hampshire",
+        "zip": "48821"
+    },
+    "contact": {
+        "phone": "001-929-927-1098x736",
+        "servicePhone": "800592468"
+    },
+    "birthday": "1985-25-05",
+    "ip": "118.190.213.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass same little learn message pattern thousand tell.",
+        "bio": "Still relationship no term spend. Nation product military same measure stay can. Indeed computer together factor actually fund blue. Difficult in human land dream look."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
