@@ -1,0 +1,25 @@
+{
+    "name": "Jody Martinez",
+    "age": 88,
+    "address": {
+        "street": "Jamie Crescent",
+        "city": "Hendrickshaven",
+        "state": "Georgia",
+        "zip": "49862"
+    },
+    "contact": {
+        "phone": "634-782-0418",
+        "servicePhone": "800557234"
+    },
+    "birthday": "1937-20-07",
+    "ip": "93.63.238.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Part coach positive she former business hair. Sell set consumer blue people.",
+        "bio": "State model brother indicate clearly thousand once under. Traditional thus house their head can. Not gas small may anyone after."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
