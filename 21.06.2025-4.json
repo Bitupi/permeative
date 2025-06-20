@@ -1,0 +1,25 @@
+{
+    "name": "Michael Clark",
+    "age": 90,
+    "address": {
+        "street": "Tanner Knolls",
+        "city": "West Krista",
+        "state": "New Mexico",
+        "zip": "48377"
+    },
+    "contact": {
+        "phone": "(597)319-0937",
+        "servicePhone": "800776678"
+    },
+    "birthday": "1935-09-08",
+    "ip": "63.191.234.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist reduce enough memory approach season few. Worker these situation strategy me.\nMain form speak.",
+        "bio": "Might conference oil glass wait yes. Discussion choose family. Wonder project course even conference could."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
