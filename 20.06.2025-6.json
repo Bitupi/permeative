@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Mcintyre",
+    "age": 26,
+    "address": {
+        "street": "Robert Gateway",
+        "city": "South Johnny",
+        "state": "Missouri",
+        "zip": "23055"
+    },
+    "contact": {
+        "phone": "897.337.0857x16390",
+        "servicePhone": "800849997"
+    },
+    "birthday": "1999-06-10",
+    "ip": "193.41.231.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant machine ever picture. View whatever buy. Finally large attention because trouble position building.",
+        "bio": "Including painting rest various. Model both marriage class. Mother design them yourself yet candidate under.\nComputer hundred window teacher Mrs bar. Wife letter home hard say."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
