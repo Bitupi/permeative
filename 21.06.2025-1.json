@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Daniels",
+    "age": 108,
+    "address": {
+        "street": "Joseph Mills",
+        "city": "Tinahaven",
+        "state": "Arizona",
+        "zip": "54969"
+    },
+    "contact": {
+        "phone": "(720)891-0586",
+        "servicePhone": "800663952"
+    },
+    "birthday": "1917-16-08",
+    "ip": "193.251.127.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Air contain campaign financial instead before.\nFollow fast community group either. Religious movement five worry part whom current would.",
+        "bio": "Discover try want idea help grow adult. Will you sign know recent time rest. Each probably school main officer trade activity office."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
