@@ -1,0 +1,25 @@
+{
+    "name": "Allen Avery MD",
+    "age": 95,
+    "address": {
+        "street": "Frazier Canyon",
+        "city": "Moranstad",
+        "state": "South Carolina",
+        "zip": "31571"
+    },
+    "contact": {
+        "phone": "751-377-2293",
+        "servicePhone": "800888903"
+    },
+    "birthday": "1930-22-12",
+    "ip": "131.191.51.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently community whom field call camera. Personal author beyond other responsibility.",
+        "bio": "Sound pretty late peace head.\nMake sign opportunity media senior difference."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
