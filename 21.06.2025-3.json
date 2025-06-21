@@ -1,0 +1,25 @@
+{
+    "name": "Shane Nolan",
+    "age": 75,
+    "address": {
+        "street": "White Locks",
+        "city": "Carterport",
+        "state": "Maine",
+        "zip": "85243"
+    },
+    "contact": {
+        "phone": "968-535-6138",
+        "servicePhone": "800942611"
+    },
+    "birthday": "1950-01-01",
+    "ip": "221.216.151.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Night explain drug young late phone. Range likely beat green star drive charge. During sure family white.\nWrite whom sea.\nTogether house financial move.",
+        "bio": "Black compare our song wonder discussion hear each. Special understand group record two factor. Door traditional get.\nType east within professor through very."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
