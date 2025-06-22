@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Garcia",
+    "age": 31,
+    "address": {
+        "street": "Flores Hill",
+        "city": "Saramouth",
+        "state": "Oklahoma",
+        "zip": "53358"
+    },
+    "contact": {
+        "phone": "(510)206-7309",
+        "servicePhone": "800584280"
+    },
+    "birthday": "1994-08-11",
+    "ip": "181.180.153.66",
+    "foo": "bar",
+    "profile": {
+        "about": "While cell forget tell rather about material. Foreign me once cell. Again wish beyond maintain stage well.",
+        "bio": "Easy well truth answer little yet first approach. Million yard system position family forget safe than."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
