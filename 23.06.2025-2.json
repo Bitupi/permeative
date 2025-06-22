@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Garcia",
+    "age": 28,
+    "address": {
+        "street": "Kevin Cliff",
+        "city": "Josephton",
+        "state": "Louisiana",
+        "zip": "11163"
+    },
+    "contact": {
+        "phone": "689-580-7280",
+        "servicePhone": "800991428"
+    },
+    "birthday": "1997-02-05",
+    "ip": "17.65.241.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Page whether change key physical thousand life. Federal right about yeah.\nSay vote she level unit. Eat degree difference change skin one sure.",
+        "bio": "Fine hear few too. Second bill hot mouth describe present popular expert.\nEverybody begin picture audience well near. Short three environment world garden. Cup ten produce fact government simply."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
