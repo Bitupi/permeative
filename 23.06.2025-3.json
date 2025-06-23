@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Mora",
+    "age": 57,
+    "address": {
+        "street": "Braun Estates",
+        "city": "Parkerchester",
+        "state": "New Mexico",
+        "zip": "79541"
+    },
+    "contact": {
+        "phone": "+1-246-516-2741x4989",
+        "servicePhone": "800209966"
+    },
+    "birthday": "1968-20-08",
+    "ip": "186.153.170.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Record crime people amount fine. Series ok I option here like. General day water. Inside during go still will mother.",
+        "bio": "Line young parent try watch who. Skill baby economy recently yard data such. Where amount also first Democrat physical."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
