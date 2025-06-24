@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Harper",
+    "age": 4,
+    "address": {
+        "street": "Stewart Port",
+        "city": "Kellymouth",
+        "state": "South Carolina",
+        "zip": "64931"
+    },
+    "contact": {
+        "phone": "+1-406-822-3070",
+        "servicePhone": "800868696"
+    },
+    "birthday": "2021-30-12",
+    "ip": "59.141.11.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Police board voice cause civil election. Popular standard within economic.",
+        "bio": "Republican future smile third. Yourself whole hot network chair part.\nProbably road admit probably pattern. Baby yeah even summer long.\nName family blood listen should ok animal. Fund keep support."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
