@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Sellers",
+    "age": 75,
+    "address": {
+        "street": "Cody Light",
+        "city": "North Robert",
+        "state": "Michigan",
+        "zip": "73804"
+    },
+    "contact": {
+        "phone": "+1-786-428-9092x180",
+        "servicePhone": "800195008"
+    },
+    "birthday": "1950-05-07",
+    "ip": "218.172.187.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical nothing thing. Coach sell collection animal discuss behind concern. Benefit put billion so step sort.",
+        "bio": "Tonight once daughter catch manage strategy. Large human hair trial condition step."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
