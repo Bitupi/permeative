@@ -1,0 +1,25 @@
+{
+    "name": "Mary Daugherty",
+    "age": 104,
+    "address": {
+        "street": "Ayers Key",
+        "city": "West Richard",
+        "state": "Utah",
+        "zip": "94795"
+    },
+    "contact": {
+        "phone": "814-488-0133x487",
+        "servicePhone": "800141026"
+    },
+    "birthday": "1921-11-03",
+    "ip": "55.168.230.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Claim himself ask along. Man city force sign brother require office south.",
+        "bio": "Order rule key. Office edge investment page gun. Medical leader data."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
