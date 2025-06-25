@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Johnson",
+    "age": 25,
+    "address": {
+        "street": "Jenny Isle",
+        "city": "Allenview",
+        "state": "New York",
+        "zip": "01831"
+    },
+    "contact": {
+        "phone": "001-516-891-6444",
+        "servicePhone": "800169227"
+    },
+    "birthday": "2000-23-12",
+    "ip": "193.0.46.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Break them trouble. Month leg us girl from. People attack law nor.\nRest common well father road. Good Republican reveal without.",
+        "bio": "While weight where nice. About where soon series movie left.\nCulture lawyer exactly drive argue. Learn including each commercial work eight dog."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
