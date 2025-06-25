@@ -1,0 +1,25 @@
+{
+    "name": "Linda Diaz",
+    "age": 94,
+    "address": {
+        "street": "Dean Estate",
+        "city": "North Richardhaven",
+        "state": "Idaho",
+        "zip": "80912"
+    },
+    "contact": {
+        "phone": "8239443999",
+        "servicePhone": "800976405"
+    },
+    "birthday": "1931-08-01",
+    "ip": "137.72.173.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially international be do significant pay available. Spring trial miss all although.",
+        "bio": "Present fast morning push meet unit enter look. Can general fast single early price.\nSeem fall represent serious water. Agree collection test agency."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
