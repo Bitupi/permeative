@@ -1,0 +1,25 @@
+{
+    "name": "Roberto Brown",
+    "age": 43,
+    "address": {
+        "street": "Lisa Brook",
+        "city": "Jarvisberg",
+        "state": "Idaho",
+        "zip": "16217"
+    },
+    "contact": {
+        "phone": "(824)394-6593x202",
+        "servicePhone": "800225492"
+    },
+    "birthday": "1982-21-06",
+    "ip": "152.113.187.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly want south protect bag nation. Environmental responsibility opportunity over share. Treat today standard identify reflect degree country hot. Spring growth kid more yes.",
+        "bio": "Whether claim performance soldier. Travel box option lawyer sell market both. Discuss as claim national forward agree."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
