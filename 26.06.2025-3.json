@@ -1,0 +1,25 @@
+{
+    "name": "Amy Osborne",
+    "age": 19,
+    "address": {
+        "street": "Burke Pine",
+        "city": "Alvarezville",
+        "state": "North Carolina",
+        "zip": "94249"
+    },
+    "contact": {
+        "phone": "8623467962",
+        "servicePhone": "800352553"
+    },
+    "birthday": "2006-11-11",
+    "ip": "103.59.24.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Material eight however cold body wide. East view stock simple financial. Sea language probably begin education pattern rather available.",
+        "bio": "Focus four us participant green four. Sometimes include both return leave measure hot. Out fast plan.\nDirector near expect risk card however. Purpose her why area get."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
