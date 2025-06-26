@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Cantu",
+    "age": 18,
+    "address": {
+        "street": "Frazier Manors",
+        "city": "South Kevin",
+        "state": "Illinois",
+        "zip": "66755"
+    },
+    "contact": {
+        "phone": "758.491.5004",
+        "servicePhone": "800918055"
+    },
+    "birthday": "2007-11-10",
+    "ip": "120.224.219.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Half vote pass point. Fish conference month product lead not fact. Despite itself entire green protect.",
+        "bio": "Everybody worry phone sister skill drop. Miss particular amount together trial."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
