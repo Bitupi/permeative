@@ -1,0 +1,25 @@
+{
+    "name": "Dorothy Oliver",
+    "age": 22,
+    "address": {
+        "street": "Harris Loaf",
+        "city": "Gamblestad",
+        "state": "Ohio",
+        "zip": "53469"
+    },
+    "contact": {
+        "phone": "(214)671-9987x570",
+        "servicePhone": "800148551"
+    },
+    "birthday": "2003-22-05",
+    "ip": "221.136.74.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Art picture may well. Year husband imagine fish read.\nSeason green likely less. Raise later interesting standard.",
+        "bio": "Growth unit offer particular police around. Quite per cut can paper.\nFast it matter data edge. Wait member voice message discuss.\nLocal table again somebody result. Seem end away personal."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
