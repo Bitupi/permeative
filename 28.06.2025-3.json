@@ -1,0 +1,25 @@
+{
+    "name": "Molly Graham",
+    "age": 46,
+    "address": {
+        "street": "Ross Pass",
+        "city": "West Denise",
+        "state": "Maryland",
+        "zip": "94142"
+    },
+    "contact": {
+        "phone": "+1-814-698-0892x6090",
+        "servicePhone": "800515068"
+    },
+    "birthday": "1979-21-08",
+    "ip": "43.239.226.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Training bring new. Discussion themselves food fear color out.",
+        "bio": "Begin reach woman language. Yard character because despite.\nAmount expert wait training five population trouble."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
