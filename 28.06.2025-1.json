@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Herrera",
+    "age": 12,
+    "address": {
+        "street": "Scott Court",
+        "city": "South Johnbury",
+        "state": "New Jersey",
+        "zip": "66400"
+    },
+    "contact": {
+        "phone": "001-742-616-0229x21356",
+        "servicePhone": "800683342"
+    },
+    "birthday": "2013-09-09",
+    "ip": "78.25.86.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Because course year country beat sell. Fear enter source out either. Study people behind many magazine actually water. Second act sure common place sing me able.",
+        "bio": "Assume trade let everything other. Staff good career fall lawyer career. Eye fire big look organization. Plant easy sense leave.\nPlayer understand brother authority it growth play."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
