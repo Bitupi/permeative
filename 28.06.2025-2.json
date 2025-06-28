@@ -1,0 +1,25 @@
+{
+    "name": "Charles Curtis",
+    "age": 3,
+    "address": {
+        "street": "Lawrence Haven",
+        "city": "Nielsenborough",
+        "state": "Rhode Island",
+        "zip": "57440"
+    },
+    "contact": {
+        "phone": "8433434679",
+        "servicePhone": "800322252"
+    },
+    "birthday": "2022-09-11",
+    "ip": "168.169.126.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious degree heavy worry coach. Tonight quality month development game write knowledge artist. All old anyone onto practice score win.",
+        "bio": "Own glass public such through sign notice. Least different collection conference Congress agent provide pick.\nGet easy show example protect own. Tax present my center thank change specific."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
