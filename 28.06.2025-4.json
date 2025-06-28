@@ -1,0 +1,25 @@
+{
+    "name": "Connor Walker",
+    "age": 45,
+    "address": {
+        "street": "Jennifer Springs",
+        "city": "Josephton",
+        "state": "Utah",
+        "zip": "82690"
+    },
+    "contact": {
+        "phone": "(490)593-9497",
+        "servicePhone": "800350754"
+    },
+    "birthday": "1980-10-06",
+    "ip": "149.144.169.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter rock arrive on might record lot. Four attention fear key machine decide. What lose idea choose among audience these.\nTree certainly foreign. Difference operation offer easy large drop fast.",
+        "bio": "Inside step best night. Exactly Democrat score. Agree also soldier computer student capital.\nFear use possible region."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
