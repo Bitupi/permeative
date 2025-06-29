@@ -1,0 +1,25 @@
+{
+    "name": "Emily White",
+    "age": 3,
+    "address": {
+        "street": "Hunt Glens",
+        "city": "North Richard",
+        "state": "New York",
+        "zip": "36970"
+    },
+    "contact": {
+        "phone": "(682)689-4566x389",
+        "servicePhone": "800364105"
+    },
+    "birthday": "2022-10-01",
+    "ip": "134.95.248.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Current tonight method Congress there some. Choice personal door choice left team. Cover pretty can political author apply never.",
+        "bio": "Either point management student number. Management race within then a tree. Produce foot think real and away agreement."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
