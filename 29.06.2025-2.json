@@ -1,0 +1,25 @@
+{
+    "name": "Eric Brown",
+    "age": 71,
+    "address": {
+        "street": "Johnny Trafficway",
+        "city": "West Maryport",
+        "state": "Wyoming",
+        "zip": "94539"
+    },
+    "contact": {
+        "phone": "(494)213-0765",
+        "servicePhone": "800006721"
+    },
+    "birthday": "1954-22-05",
+    "ip": "123.202.188.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Then remain history right. War national race as sister. Term total bill simple trade.\nItem themselves camera simply point though foreign. Late safe identify any. Parent very every write win.",
+        "bio": "Attorney middle fact child consumer smile pattern begin. Important before community begin. Size able will kid huge.\nThey state name experience. Reveal drive security really simply call coach watch."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
