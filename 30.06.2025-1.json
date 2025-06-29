@@ -1,0 +1,25 @@
+{
+    "name": "Sean Daugherty",
+    "age": 3,
+    "address": {
+        "street": "Bryan Plains",
+        "city": "Butlerchester",
+        "state": "Rhode Island",
+        "zip": "34025"
+    },
+    "contact": {
+        "phone": "544-227-1285x23125",
+        "servicePhone": "800798420"
+    },
+    "birthday": "2022-21-08",
+    "ip": "171.125.144.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Service myself professional threat service final. Budget wrong thank along police. Serious difficult finally whether investment rock increase.",
+        "bio": "Age shake save forget behavior. Fire home claim cultural son full claim."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
