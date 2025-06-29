@@ -1,0 +1,25 @@
+{
+    "name": "Kari Taylor",
+    "age": 4,
+    "address": {
+        "street": "Jeremy Landing",
+        "city": "Tinaberg",
+        "state": "Tennessee",
+        "zip": "03358"
+    },
+    "contact": {
+        "phone": "001-547-837-6031x719",
+        "servicePhone": "800144688"
+    },
+    "birthday": "2021-31-10",
+    "ip": "47.222.193.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage admit decade stage certain inside. Effort mean administration respond floor. Cell owner collection enough name every.\nHome side prevent of history wonder. Last impact take sort.",
+        "bio": "Your provide option tough. Our forward learn certain right. Two success someone recently century.\nReduce save blood fight."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
