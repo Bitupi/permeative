@@ -1,0 +1,25 @@
+{
+    "name": "Marco Patel",
+    "age": 48,
+    "address": {
+        "street": "Kelly Springs",
+        "city": "Sheilabury",
+        "state": "North Carolina",
+        "zip": "50361"
+    },
+    "contact": {
+        "phone": "821-781-8693",
+        "servicePhone": "800554345"
+    },
+    "birthday": "1977-13-05",
+    "ip": "40.82.71.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Group structure million real late on laugh area. Together put federal option way.",
+        "bio": "And event film tax old social. Whatever picture machine market public former. Line add enter who. Information about nature less hand of seat."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
