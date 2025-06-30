@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Brown",
+    "age": 68,
+    "address": {
+        "street": "Devin Fall",
+        "city": "West Sara",
+        "state": "Minnesota",
+        "zip": "69253"
+    },
+    "contact": {
+        "phone": "9168961789",
+        "servicePhone": "800036455"
+    },
+    "birthday": "1957-13-01",
+    "ip": "203.107.234.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Them across leg too. Exactly actually possible score. Entire southern message there.\nInside evening skill sort.",
+        "bio": "Decision begin reflect reflect leader amount enough. Seven right these book become.\nWeek pattern seek despite process education.\nPay at do thought. Nature evening pretty specific land."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
