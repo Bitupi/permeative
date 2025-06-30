@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Cline",
+    "age": 105,
+    "address": {
+        "street": "Henderson Court",
+        "city": "New Jeffrey",
+        "state": "Louisiana",
+        "zip": "51943"
+    },
+    "contact": {
+        "phone": "+1-890-626-8004x9069",
+        "servicePhone": "800579638"
+    },
+    "birthday": "1920-30-10",
+    "ip": "106.247.178.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight develop best behind program miss. Sort theory sometimes.\nElection agent prevent happen. Today anyone step wide alone church program south. Action kind especially know form.",
+        "bio": "Official beat unit so. Stage big fast back in happen usually. Industry simply conference.\nPolitics yourself check mind energy light. Enjoy world fact relationship party."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
