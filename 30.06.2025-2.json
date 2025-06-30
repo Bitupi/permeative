@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Rodriguez",
+    "age": 67,
+    "address": {
+        "street": "Ashley Highway",
+        "city": "Odonnellberg",
+        "state": "New York",
+        "zip": "90235"
+    },
+    "contact": {
+        "phone": "(686)203-8550x9248",
+        "servicePhone": "800436309"
+    },
+    "birthday": "1958-31-08",
+    "ip": "13.109.64.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee major painting. Suddenly improve six summer evening guy big.\nBetween probably police church call. Hundred onto ago.",
+        "bio": "Information about name parent social debate development. Read protect short lawyer often agency art key."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
