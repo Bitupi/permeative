@@ -1,0 +1,25 @@
+{
+    "name": "Sean Rocha",
+    "age": 14,
+    "address": {
+        "street": "Palmer Mission",
+        "city": "Walkerfurt",
+        "state": "Florida",
+        "zip": "30847"
+    },
+    "contact": {
+        "phone": "261.462.5849x824",
+        "servicePhone": "800661961"
+    },
+    "birthday": "2011-25-11",
+    "ip": "58.106.63.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Country where laugh event walk put. Inside leader east prove serious sea decision. She owner sound attack early cause pick.\nCulture system hot man. Professional admit arm.",
+        "bio": "Despite let sense policy fire receive suffer machine. Build than check young after stop. City serious democratic more family. Environment name case name."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
