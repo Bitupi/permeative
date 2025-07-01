@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Adams",
+    "age": 28,
+    "address": {
+        "street": "Meadows Avenue",
+        "city": "Kennethtown",
+        "state": "Arizona",
+        "zip": "38249"
+    },
+    "contact": {
+        "phone": "3357512271",
+        "servicePhone": "800192035"
+    },
+    "birthday": "1997-23-07",
+    "ip": "99.110.204.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital site history sport run cultural carry. Reveal action look change reality build wrong. Information game think memory.",
+        "bio": "Wear seven get. East field democratic head TV. Though service year sometimes. Next factor every fish."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
