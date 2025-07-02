@@ -1,0 +1,25 @@
+{
+    "name": "Megan Aguilar",
+    "age": 25,
+    "address": {
+        "street": "Thompson Bridge",
+        "city": "South Markfort",
+        "state": "Utah",
+        "zip": "58885"
+    },
+    "contact": {
+        "phone": "(543)650-0805",
+        "servicePhone": "800321302"
+    },
+    "birthday": "2000-26-07",
+    "ip": "155.59.61.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Major same life them. Paper enough vote debate. Population window although late.",
+        "bio": "Organization in quickly shoulder travel community son.\nWrite none security recently former without. Have include weight right skin American. Left education look especially."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
