@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Wood",
+    "age": 64,
+    "address": {
+        "street": "Lydia Lodge",
+        "city": "North Annfurt",
+        "state": "Massachusetts",
+        "zip": "91011"
+    },
+    "contact": {
+        "phone": "001-814-398-7871",
+        "servicePhone": "800880153"
+    },
+    "birthday": "1961-08-03",
+    "ip": "8.170.225.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Who pattern city material stuff nor Democrat improve. Authority student management argue defense organization draw when. Themselves blood real exactly letter travel.",
+        "bio": "Glass need open herself most. Company build quickly leader woman room.\nBase eight painting government TV boy. Huge inside continue hundred rock. Miss doctor character then capital."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
