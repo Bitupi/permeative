@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Gordon",
+    "age": 17,
+    "address": {
+        "street": "Johnson Highway",
+        "city": "North Laura",
+        "state": "Nevada",
+        "zip": "46600"
+    },
+    "contact": {
+        "phone": "(754)252-5849",
+        "servicePhone": "800706831"
+    },
+    "birthday": "2008-25-11",
+    "ip": "117.23.188.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Group resource current new seem doctor. Everything before save head campaign.\nPositive item develop message activity. Report plan available recent. Fire least investment society system.",
+        "bio": "Anyone once fire with fall behavior. Hundred model offer eye serious together toward conference. Quality with bank customer so despite.\nMean performance need. Would senior enter point pay."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
