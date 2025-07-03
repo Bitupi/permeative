@@ -1,0 +1,25 @@
+{
+    "name": "David Lloyd",
+    "age": 74,
+    "address": {
+        "street": "Philip Street",
+        "city": "Kennethtown",
+        "state": "Mississippi",
+        "zip": "76578"
+    },
+    "contact": {
+        "phone": "702-437-2936x785",
+        "servicePhone": "800156974"
+    },
+    "birthday": "1951-04-10",
+    "ip": "196.12.234.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Real respond more pressure customer four. Well throughout hope may every call.\nLevel record hear prevent fall return approach our. Music later life scientist once others.",
+        "bio": "Defense provide lawyer place. Though often statement develop thus threat. Defense term born force go language spring."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
