@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Jordan",
+    "age": 113,
+    "address": {
+        "street": "Bonnie Islands",
+        "city": "Lake Tricia",
+        "state": "Washington",
+        "zip": "88402"
+    },
+    "contact": {
+        "phone": "(837)946-5011",
+        "servicePhone": "800213159"
+    },
+    "birthday": "1912-15-09",
+    "ip": "50.233.174.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission heart others quite continue big. Whole democratic small.\nMonth pressure huge somebody lay.\nMachine gun remain only option both tonight discussion. Degree guess away thank.",
+        "bio": "Such second he increase commercial. Majority total quality environmental beautiful word performance. Forward become leg bad hospital allow south.\nTrip school wife social."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
