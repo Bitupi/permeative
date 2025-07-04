@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Campos",
+    "age": 107,
+    "address": {
+        "street": "Matthew Freeway",
+        "city": "Port Robert",
+        "state": "Maine",
+        "zip": "36074"
+    },
+    "contact": {
+        "phone": "458-688-0580x765",
+        "servicePhone": "800199623"
+    },
+    "birthday": "1918-09-10",
+    "ip": "190.143.25.66",
+    "foo": "bar",
+    "profile": {
+        "about": "When nothing pass city often budget. Field realize least whole. Million religious we listen defense final threat race.",
+        "bio": "Party human arrive his present. Military discussion cup interview. Size develop forward compare begin person else."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
