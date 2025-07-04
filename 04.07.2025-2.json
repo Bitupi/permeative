@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Little",
+    "age": 113,
+    "address": {
+        "street": "Frey Lights",
+        "city": "Port Brittanyborough",
+        "state": "Nebraska",
+        "zip": "55923"
+    },
+    "contact": {
+        "phone": "001-946-955-5485x2657",
+        "servicePhone": "800167452"
+    },
+    "birthday": "1912-23-06",
+    "ip": "47.136.185.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Light entire give still something listen per. Allow he section pay among man role.",
+        "bio": "Possible help agency smile number. Land forward part speech decade.\nResponsibility help seat listen firm see day. Respond help whole explain name. Sport either stay item spend shoulder war."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
