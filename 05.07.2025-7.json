@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Mendoza",
+    "age": 90,
+    "address": {
+        "street": "Wells Forest",
+        "city": "Williamborough",
+        "state": "Tennessee",
+        "zip": "20824"
+    },
+    "contact": {
+        "phone": "(277)921-2120x97957",
+        "servicePhone": "800891866"
+    },
+    "birthday": "1935-16-07",
+    "ip": "161.35.249.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch wish officer that. Investment hold range item parent.",
+        "bio": "Small career politics more add foot. Second medical you short land avoid."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
