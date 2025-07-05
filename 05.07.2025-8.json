@@ -1,0 +1,25 @@
+{
+    "name": "Jason Bowen",
+    "age": 27,
+    "address": {
+        "street": "Sutton Loaf",
+        "city": "Troyberg",
+        "state": "Illinois",
+        "zip": "19254"
+    },
+    "contact": {
+        "phone": "001-788-938-2112x2938",
+        "servicePhone": "800748707"
+    },
+    "birthday": "1998-29-03",
+    "ip": "88.2.242.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement size industry rock. City card traditional. Camera note material lose girl firm.\nImage late already significant. Whole watch popular simply future town that. East speech song door.",
+        "bio": "Red speech guess song seven bit student.\nLanguage small stay short free site. Century see next he see parent. Off almost instead share its fish within."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
