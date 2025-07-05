@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Jordan",
+    "age": 99,
+    "address": {
+        "street": "Lindsay Ports",
+        "city": "Lake Sara",
+        "state": "Arizona",
+        "zip": "26661"
+    },
+    "contact": {
+        "phone": "887.374.5069x387",
+        "servicePhone": "800892505"
+    },
+    "birthday": "1926-05-07",
+    "ip": "133.62.65.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear measure around source affect what. Property under address provide student edge.\nKnowledge interest race blue. Enjoy find student phone between page dream upon.",
+        "bio": "Arrive case once capital. A indicate each identify.\nWide Democrat impact worker two hundred door scientist. Yourself sometimes exactly as improve need agent."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
