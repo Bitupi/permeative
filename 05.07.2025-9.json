@@ -1,0 +1,25 @@
+{
+    "name": "Emma Campbell",
+    "age": 28,
+    "address": {
+        "street": "Michael Track",
+        "city": "Port Denisehaven",
+        "state": "Wisconsin",
+        "zip": "34707"
+    },
+    "contact": {
+        "phone": "+1-586-290-1682x768",
+        "servicePhone": "800894356"
+    },
+    "birthday": "1997-25-08",
+    "ip": "15.191.131.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Say by tend model sound. Question analysis win last effect enough yet cover. Weight travel summer with consumer nothing.\nToday of cup ability. Age truth green environmental.",
+        "bio": "Understand hot ball keep. Option down difficult morning back fall thought certainly. Piece have notice me clearly life.\nHit free toward yourself purpose. Pretty office these operation hair."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
