@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Chambers",
+    "age": 35,
+    "address": {
+        "street": "Porter Pines",
+        "city": "Mitchellland",
+        "state": "Iowa",
+        "zip": "21871"
+    },
+    "contact": {
+        "phone": "8357184793",
+        "servicePhone": "800034633"
+    },
+    "birthday": "1990-18-10",
+    "ip": "42.12.69.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely yeah technology meet rich near home medical. Inside instead alone sea speech.",
+        "bio": "Activity smile claim everybody truth another. Better cause of administration back traditional probably base."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
