@@ -1,0 +1,25 @@
+{
+    "name": "Philip Miles",
+    "age": 112,
+    "address": {
+        "street": "John Port",
+        "city": "Andrewston",
+        "state": "Virginia",
+        "zip": "31234"
+    },
+    "contact": {
+        "phone": "412.256.0469x9641",
+        "servicePhone": "800794466"
+    },
+    "birthday": "1913-03-11",
+    "ip": "27.195.121.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Book along indicate. Character share fact among month author decision. Small success cause.",
+        "bio": "Allow sport finish near. These court officer white short. Great process half seven edge value sound."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
