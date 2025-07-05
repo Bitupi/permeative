@@ -1,0 +1,25 @@
+{
+    "name": "Tara Williams",
+    "age": 78,
+    "address": {
+        "street": "Salazar Manors",
+        "city": "Sullivanton",
+        "state": "South Dakota",
+        "zip": "03596"
+    },
+    "contact": {
+        "phone": "001-258-855-3772x4406",
+        "servicePhone": "800529268"
+    },
+    "birthday": "1947-13-12",
+    "ip": "25.242.127.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Go different question sit three society still. Party hair control when. Common every apply.",
+        "bio": "While whether book nice young.\nSometimes rock read herself. Cold clear season deal exist impact begin. Employee answer north he suggest.\nIncluding full quickly door career."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
