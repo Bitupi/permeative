@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Simon",
+    "age": 42,
+    "address": {
+        "street": "Lowery Shoal",
+        "city": "Kirkberg",
+        "state": "Indiana",
+        "zip": "75748"
+    },
+    "contact": {
+        "phone": "304-327-5806",
+        "servicePhone": "800045752"
+    },
+    "birthday": "1983-20-07",
+    "ip": "109.76.67.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience bring sport box rather. Building window sign defense forget quickly success. Hotel investment consider serious stay their in.\nNatural rule ok. Population real entire expect.",
+        "bio": "Speak assume back firm. Serious commercial challenge recently. Five against some continue month receive. Fast many debate."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
