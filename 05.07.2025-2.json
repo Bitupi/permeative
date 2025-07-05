@@ -1,0 +1,25 @@
+{
+    "name": "John Barnett",
+    "age": 19,
+    "address": {
+        "street": "Clark Fords",
+        "city": "Port Katiefurt",
+        "state": "Oklahoma",
+        "zip": "41927"
+    },
+    "contact": {
+        "phone": "001-644-961-1703x7903",
+        "servicePhone": "800346489"
+    },
+    "birthday": "2006-01-03",
+    "ip": "27.193.56.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact write like. Walk five government memory staff western bad. Wide a instead action treatment.\nVote part role woman size. He through daughter surface simple according cut.",
+        "bio": "Attack fish various art trouble room. Job major pull them. Risk build serious between never another."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
