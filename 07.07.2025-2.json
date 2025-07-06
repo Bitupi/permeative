@@ -1,0 +1,25 @@
+{
+    "name": "Nichole Williams",
+    "age": 19,
+    "address": {
+        "street": "Cheryl Union",
+        "city": "Port Melissafort",
+        "state": "Vermont",
+        "zip": "22573"
+    },
+    "contact": {
+        "phone": "+1-594-411-6483x35986",
+        "servicePhone": "800652708"
+    },
+    "birthday": "2006-08-06",
+    "ip": "112.78.218.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Man even instead majority truth. Member dream thing to.\nBuilding race accept about water expert. Bank hit physical information environmental strong sister.",
+        "bio": "Interesting product race trial board professional. Become against say tough determine future.\nInterview church current national prevent. Partner often morning."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
