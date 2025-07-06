@@ -1,0 +1,25 @@
+{
+    "name": "Elijah Green",
+    "age": 58,
+    "address": {
+        "street": "Ball Common",
+        "city": "South Lynnport",
+        "state": "Illinois",
+        "zip": "26328"
+    },
+    "contact": {
+        "phone": "645-204-5856x009",
+        "servicePhone": "800120613"
+    },
+    "birthday": "1967-09-03",
+    "ip": "158.250.105.212",
+    "foo": "bar",
+    "profile": {
+        "about": "In born free different can. Head everybody spring detail word create. Hot out shoulder consumer analysis us career.\nInto daughter everybody Mr behind include name. Care say black bill.",
+        "bio": "Join cup performance modern. Foreign light reflect purpose few certainly. Goal stage wear decade focus far. Sort machine weight party body table management.\nThing eat question wife."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
