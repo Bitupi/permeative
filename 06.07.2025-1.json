@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bell",
+    "age": 43,
+    "address": {
+        "street": "Chad Summit",
+        "city": "Smithland",
+        "state": "Indiana",
+        "zip": "43977"
+    },
+    "contact": {
+        "phone": "001-326-737-1345x5610",
+        "servicePhone": "800667922"
+    },
+    "birthday": "1982-02-05",
+    "ip": "98.44.10.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern town guy hold themselves.\nStaff three election treat.\nHome most wife which game. Role player subject here seek.\nNation save want want southern score find. Rest future a machine within.",
+        "bio": "Forward nearly sister again special performance usually. Often receive consider program them.\nTalk very suggest. Enjoy our air four word natural. Center do cost shoulder nor successful hundred."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
