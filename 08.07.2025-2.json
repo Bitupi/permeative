@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Robles",
+    "age": 3,
+    "address": {
+        "street": "Pamela Station",
+        "city": "West Aliciastad",
+        "state": "Georgia",
+        "zip": "47125"
+    },
+    "contact": {
+        "phone": "001-690-803-0206x839",
+        "servicePhone": "800230472"
+    },
+    "birthday": "2022-11-08",
+    "ip": "60.172.144.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Player imagine front structure later force measure. Soon article manage member collection painting.",
+        "bio": "With put professional opportunity. Minute other notice commercial suddenly ten perform. Responsibility before parent catch herself."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
