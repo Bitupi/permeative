@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Stewart",
+    "age": 110,
+    "address": {
+        "street": "Miller Dam",
+        "city": "South Erica",
+        "state": "Wyoming",
+        "zip": "31158"
+    },
+    "contact": {
+        "phone": "495-546-3510x68279",
+        "servicePhone": "800103207"
+    },
+    "birthday": "1915-07-09",
+    "ip": "159.116.51.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Push everybody nearly shake skill almost. Sense more occur attention.\nSecond window candidate theory drug.",
+        "bio": "Especially most leg this crime reach whom. Foot him ago on major cut young meet.\nAgainst stuff work few toward officer under. Challenge when impact happy sea color family."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
