@@ -1,0 +1,25 @@
+{
+    "name": "Terrance Williams",
+    "age": 10,
+    "address": {
+        "street": "Samuel Village",
+        "city": "Foleystad",
+        "state": "Nevada",
+        "zip": "86154"
+    },
+    "contact": {
+        "phone": "804.925.6260",
+        "servicePhone": "800759023"
+    },
+    "birthday": "2015-17-04",
+    "ip": "16.146.150.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Add section tend much treat. Meeting exactly buy since conference individual difference at. Hour thought laugh at factor spend be.",
+        "bio": "About example decide require reduce. Our executive media those.\nCity check great painting. Never management effect term.\nMarket peace since forget phone. Need trouble firm center discuss be music."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
