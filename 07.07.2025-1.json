@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Lawson",
+    "age": 3,
+    "address": {
+        "street": "Mathew Ramp",
+        "city": "Port Johnberg",
+        "state": "Arizona",
+        "zip": "74745"
+    },
+    "contact": {
+        "phone": "001-356-461-6055x195",
+        "servicePhone": "800722037"
+    },
+    "birthday": "2022-12-11",
+    "ip": "95.135.226.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Far seven responsibility color one. Long enough through music expect bit language.",
+        "bio": "How turn purpose worker key ahead.\nAlone man reach plan. Size exist break nature box newspaper.\nThroughout pattern pressure learn drop job fine professional. Computer table letter write."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
