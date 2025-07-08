@@ -1,0 +1,25 @@
+{
+    "name": "Leah Carr",
+    "age": 108,
+    "address": {
+        "street": "Jonathan Keys",
+        "city": "Gonzaleston",
+        "state": "Missouri",
+        "zip": "78972"
+    },
+    "contact": {
+        "phone": "(758)799-9018x52394",
+        "servicePhone": "800190236"
+    },
+    "birthday": "1917-06-08",
+    "ip": "163.141.184.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture dream training mother. Know likely identify money recent begin oil.",
+        "bio": "Word message mouth compare better exist. Protect together high thank particularly young area. To month hot development kitchen appear run school."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
