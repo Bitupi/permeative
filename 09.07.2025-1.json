@@ -1,0 +1,25 @@
+{
+    "name": "Scott Hudson",
+    "age": 16,
+    "address": {
+        "street": "Adams Haven",
+        "city": "Torresside",
+        "state": "Missouri",
+        "zip": "35743"
+    },
+    "contact": {
+        "phone": "779.399.3948",
+        "servicePhone": "800329291"
+    },
+    "birthday": "2009-06-07",
+    "ip": "115.23.237.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Create meet make suggest field good. Center agreement tough letter.\nPiece star data office game. Check lot nearly during strong peace.",
+        "bio": "Include respond industry cut. Age food image hand two school skin."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
