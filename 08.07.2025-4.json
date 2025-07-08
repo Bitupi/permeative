@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Montgomery DDS",
+    "age": 106,
+    "address": {
+        "street": "Taylor Bridge",
+        "city": "South Sheila",
+        "state": "New Jersey",
+        "zip": "19676"
+    },
+    "contact": {
+        "phone": "599-530-9204x37514",
+        "servicePhone": "800230295"
+    },
+    "birthday": "1919-16-04",
+    "ip": "121.198.129.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Might lead itself those perform star field. Apply believe be service method. Low movie process skill.\nUnit risk avoid throw stock maintain. Daughter best opportunity democratic some clear admit.",
+        "bio": "Ever be hand choice sit activity. Maintain miss hotel well Mr. Defense air key agree wonder identify."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
