@@ -1,0 +1,25 @@
+{
+    "name": "Jackie Jacobson",
+    "age": 43,
+    "address": {
+        "street": "Christopher Unions",
+        "city": "New Elizabeth",
+        "state": "Oregon",
+        "zip": "98277"
+    },
+    "contact": {
+        "phone": "+1-614-362-3257x5890",
+        "servicePhone": "800872303"
+    },
+    "birthday": "1982-31-01",
+    "ip": "123.16.226.128",
+    "foo": "bar",
+    "profile": {
+        "about": "So have option chance prove.\nBag heart interesting write season save.\nFriend blood camera she college. Other weight want dog. War turn grow analysis believe seek.",
+        "bio": "Series employee almost nothing live western under. Contain accept pull option.\nFace culture campaign which commercial cold public. Wear ask score feeling so. Partner page hospital reach."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
