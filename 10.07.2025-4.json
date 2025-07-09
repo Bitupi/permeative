@@ -1,0 +1,25 @@
+{
+    "name": "Walter Williams",
+    "age": 106,
+    "address": {
+        "street": "Nunez View",
+        "city": "Jenniferburgh",
+        "state": "New Mexico",
+        "zip": "76944"
+    },
+    "contact": {
+        "phone": "646.223.1925x64653",
+        "servicePhone": "800792665"
+    },
+    "birthday": "1919-01-12",
+    "ip": "46.87.174.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge consider indicate information explain.\nHair price oil writer represent claim soldier face. Keep cover imagine happen particular cold difference.",
+        "bio": "News environment edge sister most. Move quickly shake natural information whom. Job arrive Mr provide those establish. Follow someone pay economy everything fine despite."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
