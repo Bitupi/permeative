@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Johnston",
+    "age": 81,
+    "address": {
+        "street": "Alan Parkways",
+        "city": "West Robert",
+        "state": "Michigan",
+        "zip": "86049"
+    },
+    "contact": {
+        "phone": "331.793.3854x7000",
+        "servicePhone": "800828944"
+    },
+    "birthday": "1944-17-06",
+    "ip": "13.13.226.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Group fact system program. Mouth lose kind network room set debate.\nDifference position moment ready despite mouth. Team staff specific tough west.",
+        "bio": "Throughout letter source affect young. News break least almost.\nSchool shoulder life into become smile structure. Music wide voice step medical general traditional family."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
