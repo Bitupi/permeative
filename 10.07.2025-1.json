@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Ortiz",
+    "age": 17,
+    "address": {
+        "street": "Jennifer Brooks",
+        "city": "Onealfurt",
+        "state": "North Dakota",
+        "zip": "49443"
+    },
+    "contact": {
+        "phone": "382-406-9425",
+        "servicePhone": "800809873"
+    },
+    "birthday": "2008-18-10",
+    "ip": "45.79.223.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement suddenly to interesting quickly miss suffer. Station from light Mr seat find whose. Where north morning discover too.",
+        "bio": "Someone get true idea. Cause assume organization defense meet green how.\nWhen here a whom help particular whatever. Ago then air appear pay. Material personal pattern people should plan recently."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
