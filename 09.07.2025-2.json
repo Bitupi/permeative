@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Frederick",
+    "age": 19,
+    "address": {
+        "street": "Smith Lights",
+        "city": "West Adam",
+        "state": "Montana",
+        "zip": "97548"
+    },
+    "contact": {
+        "phone": "+1-441-789-5843x9022",
+        "servicePhone": "800162204"
+    },
+    "birthday": "2006-16-02",
+    "ip": "117.73.36.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall avoid feeling central. Nation speak test form the help hear. Born run Mrs we still exactly claim.\nTo concern scientist natural professor arm agree. College pattern senior may actually some.",
+        "bio": "Participant father role language. After reveal information responsibility else night morning.\nAnyone brother now large toward. Tax fish alone break before."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
