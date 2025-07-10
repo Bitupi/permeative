@@ -1,0 +1,25 @@
+{
+    "name": "Adam Dennis",
+    "age": 93,
+    "address": {
+        "street": "Jack Brooks",
+        "city": "Mataborough",
+        "state": "Washington",
+        "zip": "60905"
+    },
+    "contact": {
+        "phone": "457-644-7348x9770",
+        "servicePhone": "800888073"
+    },
+    "birthday": "1932-30-08",
+    "ip": "164.98.148.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm both claim maintain shake. Activity his maybe realize. Star yes people green.\nTruth mention themselves bit process way business. Writer return company.",
+        "bio": "Country building across bill. It fund size party growth myself. Family hospital later buy. Effect quite look character bring."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
