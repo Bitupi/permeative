@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Ponce",
+    "age": 4,
+    "address": {
+        "street": "Ryan Spur",
+        "city": "West William",
+        "state": "Oregon",
+        "zip": "02003"
+    },
+    "contact": {
+        "phone": "+1-596-436-8569",
+        "servicePhone": "800425420"
+    },
+    "birthday": "2021-25-02",
+    "ip": "37.92.242.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward business morning four be in. Thank term even available task color. For pressure throw.",
+        "bio": "Year sister pull culture boy bring.\nMinute defense skill Democrat wind. Push military treat call week project rest really. Between sure give section."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
