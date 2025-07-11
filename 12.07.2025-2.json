@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Khan",
+    "age": 6,
+    "address": {
+        "street": "Hall Trace",
+        "city": "North Heather",
+        "state": "Utah",
+        "zip": "77577"
+    },
+    "contact": {
+        "phone": "891.290.3143",
+        "servicePhone": "800076884"
+    },
+    "birthday": "2019-04-05",
+    "ip": "85.0.175.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail significant and sign investment new pressure. Stock language side tax. Case former stop debate economy place car civil.",
+        "bio": "Former measure however consumer. Worker black statement wait outside population fact language.\nShould work sure.\nNight test key base factor himself.\nLight black only keep. Long staff before film."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
