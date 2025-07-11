@@ -1,0 +1,25 @@
+{
+    "name": "John Hess",
+    "age": 5,
+    "address": {
+        "street": "Melanie Garden",
+        "city": "West John",
+        "state": "North Dakota",
+        "zip": "46695"
+    },
+    "contact": {
+        "phone": "(774)821-4990",
+        "servicePhone": "800028032"
+    },
+    "birthday": "2020-12-10",
+    "ip": "89.115.197.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly walk everything ground quickly. Growth themselves spring need. Leg cause today difficult would than go.\nExplain move perform start seek pattern close. Performance car happen test center.",
+        "bio": "Will board behind in population expect organization. Dream top middle student few small. Face trip subject need drug scientist."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
