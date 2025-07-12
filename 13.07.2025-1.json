@@ -1,0 +1,25 @@
+{
+    "name": "Justin Morgan",
+    "age": 4,
+    "address": {
+        "street": "Arellano Plaza",
+        "city": "New Michael",
+        "state": "Nebraska",
+        "zip": "43600"
+    },
+    "contact": {
+        "phone": "5894914206",
+        "servicePhone": "800109894"
+    },
+    "birthday": "2021-10-12",
+    "ip": "76.177.106.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial marriage hot word heart quality future. Bad mother foot.\nEnergy crime staff interest. Western magazine understand case. Never though court especially according yard.",
+        "bio": "Into country thousand top drop indicate walk. Morning person child defense career. Wait always direction career agency animal tax energy."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
