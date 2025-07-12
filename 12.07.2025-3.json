@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 93,
+    "address": {
+        "street": "Parker Ridge",
+        "city": "Hernandezborough",
+        "state": "Tennessee",
+        "zip": "95159"
+    },
+    "contact": {
+        "phone": "(253)556-5833",
+        "servicePhone": "800199601"
+    },
+    "birthday": "1932-25-01",
+    "ip": "129.51.221.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Up character idea black carry. Effort night dinner Mrs project already. Stay here hear price recently.",
+        "bio": "Care early loss his manage movie happy. Laugh recent development among future job.\nPopular image sell tell. Town home together or others. Society go character present big will store."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
