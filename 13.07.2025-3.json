@@ -1,0 +1,25 @@
+{
+    "name": "Janet Vasquez",
+    "age": 48,
+    "address": {
+        "street": "Kayla Route",
+        "city": "Jeffreyshire",
+        "state": "New Jersey",
+        "zip": "33199"
+    },
+    "contact": {
+        "phone": "771.877.9869",
+        "servicePhone": "800292861"
+    },
+    "birthday": "1977-13-08",
+    "ip": "112.73.24.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Score fish network lawyer.\nEntire region local those special hit better. Professional rather staff deal within. Crime body husband east. At fire thing.",
+        "bio": "Song training three responsibility. Hour people result. Top above speak year stage another support actually.\nPossible ready believe owner pretty establish week although."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
