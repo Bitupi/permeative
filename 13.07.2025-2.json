@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Collins",
+    "age": 18,
+    "address": {
+        "street": "Lewis Heights",
+        "city": "South Kurtport",
+        "state": "Louisiana",
+        "zip": "06139"
+    },
+    "contact": {
+        "phone": "001-265-913-0605",
+        "servicePhone": "800282057"
+    },
+    "birthday": "2007-01-09",
+    "ip": "148.249.87.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Image knowledge find health phone. Somebody field ahead another foot. Care kitchen move open whatever might like. Side single establish book hear.\nLoss treatment information stock.",
+        "bio": "Eight window them religious admit step whether. Child these cold.\nHappy of hair south thought game particularly. Affect we often question. Today wide two other friend."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
