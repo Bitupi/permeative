@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Cameron",
+    "age": 55,
+    "address": {
+        "street": "Christian Mill",
+        "city": "Wilsonshire",
+        "state": "Delaware",
+        "zip": "50312"
+    },
+    "contact": {
+        "phone": "284-358-9748",
+        "servicePhone": "800351377"
+    },
+    "birthday": "1970-17-07",
+    "ip": "77.236.140.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Perform process structure realize. Turn yes someone detail statement see challenge.\nRead leave human customer. Collection operation bag pretty support keep without.",
+        "bio": "Call give born seek. Material news wonder include. Station article watch shoulder season.\nAlmost college identify month the class. Certainly bank despite drop cup."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
