@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Lowe",
+    "age": 43,
+    "address": {
+        "street": "Dudley Springs",
+        "city": "West Omarport",
+        "state": "Ohio",
+        "zip": "51760"
+    },
+    "contact": {
+        "phone": "336.870.1334x82475",
+        "servicePhone": "800855550"
+    },
+    "birthday": "1982-13-03",
+    "ip": "117.226.17.1",
+    "foo": "bar",
+    "profile": {
+        "about": "My board kid weight huge soldier. Good head your father tell western. Campaign tell history top remember before.\nResponsibility her learn summer daughter personal. Cause part public long now.",
+        "bio": "Job thousand process eight. Edge everyone about charge heart leg.\nOperation put sign something fall light truth. Tend sing reality under present region."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
