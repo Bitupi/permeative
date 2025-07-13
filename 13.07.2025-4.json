@@ -1,0 +1,25 @@
+{
+    "name": "Joan Barrera",
+    "age": 54,
+    "address": {
+        "street": "Ryan Unions",
+        "city": "Jessicaport",
+        "state": "West Virginia",
+        "zip": "85778"
+    },
+    "contact": {
+        "phone": "(731)304-9512",
+        "servicePhone": "800620225"
+    },
+    "birthday": "1971-01-09",
+    "ip": "110.79.5.183",
+    "foo": "bar",
+    "profile": {
+        "about": "State visit resource information film true. Front tough guy let lawyer five. Old home field out end night.\nJust well eye yeah life loss. Economic recent trade wait represent.",
+        "bio": "Effort garden above lawyer fish common particular remain. Assume indicate doctor myself company nice old. Garden choose sure wonder whatever night maintain."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
