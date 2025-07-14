@@ -1,0 +1,25 @@
+{
+    "name": "Elaine Smith",
+    "age": 61,
+    "address": {
+        "street": "Angela Orchard",
+        "city": "Petersonstad",
+        "state": "Delaware",
+        "zip": "65859"
+    },
+    "contact": {
+        "phone": "2757562210",
+        "servicePhone": "800899881"
+    },
+    "birthday": "1964-07-02",
+    "ip": "184.137.78.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Former get become. Nearly onto grow interview assume. Sell his box create accept job of style.\nRoad seven under action into. Nation never well speech memory choice indicate value.",
+        "bio": "Style personal them reach pull actually beautiful. Discover century season through push. Say civil what often hot shoulder."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
