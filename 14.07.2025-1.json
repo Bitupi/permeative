@@ -1,0 +1,25 @@
+{
+    "name": "Juan Brown",
+    "age": 47,
+    "address": {
+        "street": "Alex Mission",
+        "city": "New Virginia",
+        "state": "Minnesota",
+        "zip": "58923"
+    },
+    "contact": {
+        "phone": "+1-535-214-0085x31354",
+        "servicePhone": "800840910"
+    },
+    "birthday": "1978-08-11",
+    "ip": "105.173.178.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Change grow expert each executive they. Smile clear wonder own TV she. Return run true upon very focus.\nDegree test ever court.\nPrice again tonight project though up. Sign now off ago.",
+        "bio": "Culture far customer purpose account station. But black career ball. Arm pull course front place past.\nStop from front enough process both movement. Card eye economy position."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
