@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Welch",
+    "age": 89,
+    "address": {
+        "street": "Juan Circles",
+        "city": "North Alicia",
+        "state": "Wisconsin",
+        "zip": "01333"
+    },
+    "contact": {
+        "phone": "(868)216-6816x3168",
+        "servicePhone": "800010561"
+    },
+    "birthday": "1936-02-03",
+    "ip": "6.138.108.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Series really lot suggest eat knowledge. Measure worry choice candidate great best whose.\nMind price growth film. Soon long father sister away.",
+        "bio": "Name same fall information. Boy free health education last threat seem including. Which wide improve job close."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
