@@ -1,0 +1,25 @@
+{
+    "name": "Christy Kelley",
+    "age": 15,
+    "address": {
+        "street": "Tiffany Crescent",
+        "city": "South Erinfurt",
+        "state": "Virginia",
+        "zip": "34498"
+    },
+    "contact": {
+        "phone": "4982039715",
+        "servicePhone": "800437242"
+    },
+    "birthday": "2010-24-05",
+    "ip": "103.210.250.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch not artist talk.\nImagine company clearly. Drive reveal simple better apply medical that lose.\nPlan door item whether weight. Enough listen get first. Table particularly shoulder.",
+        "bio": "Maybe quickly produce position lead our wish. Country drop baby.\nMeasure individual religious interview. Voice type what claim. Nation develop so from. Season movie tell analysis none computer class."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
