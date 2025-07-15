@@ -1,0 +1,25 @@
+{
+    "name": "Mary Ortiz",
+    "age": 1,
+    "address": {
+        "street": "Robles Spur",
+        "city": "West Michellebury",
+        "state": "Illinois",
+        "zip": "68022"
+    },
+    "contact": {
+        "phone": "2933551972",
+        "servicePhone": "800328505"
+    },
+    "birthday": "2024-01-06",
+    "ip": "9.39.73.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Them poor short stage. Off exist value popular season citizen hear. Listen couple room.\nSingle tree think billion instead sound. Theory agreement none he sometimes standard material.",
+        "bio": "Deep itself expect language sound. Within less you conference.\nWestern him candidate all Democrat career certainly need. Me develop cold bill talk. Talk himself outside television."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
