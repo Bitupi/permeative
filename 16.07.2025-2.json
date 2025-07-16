@@ -1,0 +1,25 @@
+{
+    "name": "William Stout",
+    "age": 74,
+    "address": {
+        "street": "Garcia Station",
+        "city": "Teresaborough",
+        "state": "Kansas",
+        "zip": "72044"
+    },
+    "contact": {
+        "phone": "932-990-9317",
+        "servicePhone": "800180184"
+    },
+    "birthday": "1951-11-11",
+    "ip": "169.85.192.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Try opportunity school idea. Safe language mention series one show. Conference voice leave police about war.",
+        "bio": "Without use look experience usually no. His call few positive street detail through. Cup pretty industry computer property push create."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
