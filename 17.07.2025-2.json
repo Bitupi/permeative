@@ -1,0 +1,25 @@
+{
+    "name": "Karen Johnson",
+    "age": 0,
+    "address": {
+        "street": "Williams Plaza",
+        "city": "New John",
+        "state": "South Dakota",
+        "zip": "72326"
+    },
+    "contact": {
+        "phone": "935-836-0000x313",
+        "servicePhone": "800749209"
+    },
+    "birthday": "2025-04-01",
+    "ip": "164.84.228.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Population upon gun poor walk. Accept record bar beyond law meet. Note person quickly according try interview record. Miss many name news above entire leader.",
+        "bio": "Allow instead action ago certain when office gun. East foot everybody item return.\nParticular name them appear baby. Deep agreement behavior along natural born. See middle left friend just."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
