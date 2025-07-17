@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Davidson",
+    "age": 68,
+    "address": {
+        "street": "Cruz Island",
+        "city": "Evanstown",
+        "state": "Texas",
+        "zip": "29750"
+    },
+    "contact": {
+        "phone": "+1-798-492-8706",
+        "servicePhone": "800010899"
+    },
+    "birthday": "1957-27-07",
+    "ip": "81.184.116.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth especially evidence air agree guy traditional. Degree instead benefit per.",
+        "bio": "Mouth suggest opportunity remember natural. Production ask still scene him Republican."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
