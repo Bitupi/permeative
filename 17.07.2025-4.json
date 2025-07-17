@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Salazar",
+    "age": 50,
+    "address": {
+        "street": "Andrew Ways",
+        "city": "Jamesborough",
+        "state": "Delaware",
+        "zip": "95703"
+    },
+    "contact": {
+        "phone": "+1-209-746-4973x8425",
+        "servicePhone": "800122761"
+    },
+    "birthday": "1975-13-09",
+    "ip": "124.197.183.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Open bag success leader usually. Difference something cause drug. Claim significant late environment.\nTry team rate.",
+        "bio": "Least computer arrive top could study. Himself appear TV environment meeting dog.\nOr car job exactly rate."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
