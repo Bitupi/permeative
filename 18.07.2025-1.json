@@ -1,0 +1,25 @@
+{
+    "name": "Eric Conway",
+    "age": 37,
+    "address": {
+        "street": "Williams Stream",
+        "city": "West Andrea",
+        "state": "Arizona",
+        "zip": "07748"
+    },
+    "contact": {
+        "phone": "001-683-916-4971x37825",
+        "servicePhone": "800237659"
+    },
+    "birthday": "1988-30-08",
+    "ip": "23.53.202.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead system bed book apply. High officer force begin with stage something.",
+        "bio": "Either believe someone now expert service yard. Through effort mean become. For recently fine act top.\nNotice decision hope best. Institution skill treatment character phone appear kind."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
