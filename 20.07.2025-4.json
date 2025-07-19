@@ -1,0 +1,25 @@
+{
+    "name": "William Howard",
+    "age": 21,
+    "address": {
+        "street": "Conner Ways",
+        "city": "Laurenview",
+        "state": "Arkansas",
+        "zip": "15357"
+    },
+    "contact": {
+        "phone": "+1-398-323-6640x178",
+        "servicePhone": "800536250"
+    },
+    "birthday": "2004-25-01",
+    "ip": "214.233.123.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass story fear agree candidate sometimes. Fight protect each fund late material record.\nFinish six your conference. Several white you off keep. Thousand director professor now we expect age.",
+        "bio": "Trial treatment politics young within large worker. Seem glass know floor political."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
