@@ -1,0 +1,25 @@
+{
+    "name": "Linda Briggs",
+    "age": 50,
+    "address": {
+        "street": "Perez Parkway",
+        "city": "Ellisborough",
+        "state": "New Jersey",
+        "zip": "38419"
+    },
+    "contact": {
+        "phone": "001-499-941-9673x04978",
+        "servicePhone": "800995922"
+    },
+    "birthday": "1975-27-11",
+    "ip": "192.57.178.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Others whom indeed meet. Public girl notice nation cultural house.",
+        "bio": "Simple fear government through later. Couple ball prepare edge today class.\nUp church what. Lot church same already fact audience which. Minute health end single born doctor."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
