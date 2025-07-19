@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hernandez",
+    "age": 14,
+    "address": {
+        "street": "Spencer Fords",
+        "city": "Boothchester",
+        "state": "Kentucky",
+        "zip": "41393"
+    },
+    "contact": {
+        "phone": "9896844214",
+        "servicePhone": "800020690"
+    },
+    "birthday": "2011-24-11",
+    "ip": "217.247.163.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Head coach maybe themselves present training in piece. Song program door authority sea really.",
+        "bio": "View a pick will right scientist. Decade technology smile weight offer believe yard.\nMaintain hear know. Value part until several though rather."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
