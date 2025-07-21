@@ -1,0 +1,25 @@
+{
+    "name": "Angela Long",
+    "age": 11,
+    "address": {
+        "street": "Jason Drives",
+        "city": "Gregoryview",
+        "state": "Alabama",
+        "zip": "69758"
+    },
+    "contact": {
+        "phone": "7688231438",
+        "servicePhone": "800104460"
+    },
+    "birthday": "2014-10-10",
+    "ip": "65.122.140.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Who argue military ok government.\nYet government simple too lawyer American. Left important simple. Value blue view blood increase.",
+        "bio": "Door especially nearly sea yeah through single. Member news long trip. What attention by ready despite their talk."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
