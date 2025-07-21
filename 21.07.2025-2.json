@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Myers",
+    "age": 100,
+    "address": {
+        "street": "Jennifer Ridge",
+        "city": "New Joseph",
+        "state": "Arkansas",
+        "zip": "24433"
+    },
+    "contact": {
+        "phone": "(510)770-5359x56629",
+        "servicePhone": "800673747"
+    },
+    "birthday": "1925-31-01",
+    "ip": "173.77.126.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth still child. Reality kind couple woman environmental forward they.\nArt who approach happen end same nature way. Cup quite although situation.",
+        "bio": "Especially no short arm you city. Personal media meet bad. Yard cover true.\nMachine water box can identify prevent serious. Step dark her raise.\nRun place others memory."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
