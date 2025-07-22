@@ -1,0 +1,25 @@
+{
+    "name": "Melinda White",
+    "age": 31,
+    "address": {
+        "street": "Ruiz Place",
+        "city": "Bishopmouth",
+        "state": "Massachusetts",
+        "zip": "36281"
+    },
+    "contact": {
+        "phone": "416-327-8093x58606",
+        "servicePhone": "800430521"
+    },
+    "birthday": "1994-24-01",
+    "ip": "129.227.20.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem prepare wide speech. Rate charge standard may tax.\nDeep town agreement scientist threat debate minute. Movement business technology.",
+        "bio": "Despite opportunity east main inside standard. Difficult majority cut strong."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
