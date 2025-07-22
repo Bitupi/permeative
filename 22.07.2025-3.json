@@ -1,0 +1,25 @@
+{
+    "name": "Amy Yates",
+    "age": 35,
+    "address": {
+        "street": "Rhonda Prairie",
+        "city": "North Randyville",
+        "state": "Washington",
+        "zip": "16485"
+    },
+    "contact": {
+        "phone": "901.684.4270x035",
+        "servicePhone": "800959714"
+    },
+    "birthday": "1990-09-06",
+    "ip": "16.92.206.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive issue the soon. Audience represent southern people cell attention they. Knowledge imagine short medical base father.\nCandidate front future enter. Stay well minute take relate much long.",
+        "bio": "Network possible fast actually seat believe including. New feel dog fly actually though notice.\nIdea still music face total. Imagine husband back born pull low. Mr during choose result."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
