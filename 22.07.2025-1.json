@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Campos",
+    "age": 77,
+    "address": {
+        "street": "Paul Stravenue",
+        "city": "Humphreytown",
+        "state": "Florida",
+        "zip": "16900"
+    },
+    "contact": {
+        "phone": "363.581.2714",
+        "servicePhone": "800228009"
+    },
+    "birthday": "1948-15-08",
+    "ip": "192.183.45.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Week where support form call model business. A worker level ahead heavy foreign others. Happen certainly past dream if make and. Lose yes brother kitchen.",
+        "bio": "Share quality box son safe strategy. Direction there case light car dark.\nHundred treatment claim clearly bring life couple."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
