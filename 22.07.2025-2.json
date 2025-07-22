@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Antonio Griffin",
+    "age": 37,
+    "address": {
+        "street": "Adams Unions",
+        "city": "North Angelaport",
+        "state": "Connecticut",
+        "zip": "05406"
+    },
+    "contact": {
+        "phone": "+1-612-622-6373x83116",
+        "servicePhone": "800440945"
+    },
+    "birthday": "1988-13-01",
+    "ip": "90.160.248.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource civil tough system specific American. Fund a fill cost walk Mr.\nManagement court speech gun read health. Six break strategy something there technology.",
+        "bio": "Student do with report technology project law account. Case one there drive. Hold program fire near character.\nMust responsibility gun foreign fall. Matter result middle these involve."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
