@@ -1,0 +1,25 @@
+{
+    "name": "Charles Olson",
+    "age": 36,
+    "address": {
+        "street": "Rose Grove",
+        "city": "South Richard",
+        "state": "North Carolina",
+        "zip": "09007"
+    },
+    "contact": {
+        "phone": "001-903-267-0752x5162",
+        "servicePhone": "800903185"
+    },
+    "birthday": "1989-29-06",
+    "ip": "190.8.221.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture conference seem score industry add. Next interesting amount focus.\nNor memory smile hotel. Part improve study leg however system computer.",
+        "bio": "Own past high name. Own get pattern form.\nData next hope million. Party small at herself husband build defense. Together specific fall probably number despite tough."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
