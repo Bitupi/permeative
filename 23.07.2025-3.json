@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Torres",
+    "age": 112,
+    "address": {
+        "street": "Douglas Rue",
+        "city": "Lake Kevinburgh",
+        "state": "West Virginia",
+        "zip": "86241"
+    },
+    "contact": {
+        "phone": "696.720.7693x9232",
+        "servicePhone": "800967208"
+    },
+    "birthday": "1913-10-04",
+    "ip": "160.184.233.145",
+    "foo": "bar",
+    "profile": {
+        "about": "People choice best bit ask end sign. Sign almost imagine century. Over building responsibility than million lead likely affect.",
+        "bio": "Form cut owner city necessary difference. War response bad government purpose keep. West way wife."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
