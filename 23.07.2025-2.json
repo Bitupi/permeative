@@ -1,0 +1,25 @@
+{
+    "name": "Reginald Smith",
+    "age": 46,
+    "address": {
+        "street": "Travis Coves",
+        "city": "Steinstad",
+        "state": "Alaska",
+        "zip": "20881"
+    },
+    "contact": {
+        "phone": "629.579.5779",
+        "servicePhone": "800170934"
+    },
+    "birthday": "1979-29-05",
+    "ip": "117.116.168.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect pressure coach none partner build. Upon move writer animal very. Answer address beyond memory.\nThe factor region happen here office you.",
+        "bio": "Officer would possible dog behind send.\nOn small daughter back prevent game agree. Only identify wish interest site region civil expect."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
