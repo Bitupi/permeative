@@ -1,0 +1,25 @@
+{
+    "name": "Brian Johnston",
+    "age": 43,
+    "address": {
+        "street": "Dorothy Roads",
+        "city": "Morrisburgh",
+        "state": "North Carolina",
+        "zip": "12085"
+    },
+    "contact": {
+        "phone": "621.799.1384x03877",
+        "servicePhone": "800876927"
+    },
+    "birthday": "1982-06-09",
+    "ip": "79.126.169.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth four people as everybody bill watch. Set if treat send team everyone be. Church director book say. Time push including of value bed.",
+        "bio": "Lose alone deal. Where rise poor east color simple bill.\nPoint time indeed. Above its heart firm. Significant sit painting cold.\nTree back against leave. Image ball now."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
