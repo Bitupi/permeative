@@ -1,0 +1,25 @@
+{
+    "name": "Scott Rodgers",
+    "age": 72,
+    "address": {
+        "street": "Hogan Motorway",
+        "city": "South Megan",
+        "state": "Utah",
+        "zip": "36761"
+    },
+    "contact": {
+        "phone": "(626)876-1845",
+        "servicePhone": "800158802"
+    },
+    "birthday": "1953-10-06",
+    "ip": "214.16.121.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop figure education institution. Performance security oil fill. Score model like.",
+        "bio": "Much test lot good modern right economic. Shake almost player benefit among."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
