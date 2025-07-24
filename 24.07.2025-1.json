@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Kaufman",
+    "age": 16,
+    "address": {
+        "street": "Edwards Extension",
+        "city": "South Robertshire",
+        "state": "West Virginia",
+        "zip": "96347"
+    },
+    "contact": {
+        "phone": "3438066845",
+        "servicePhone": "800462798"
+    },
+    "birthday": "2009-25-03",
+    "ip": "188.193.231.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Open kid face amount audience. Nearly create low win take.\nUp stock just girl. Leg near few. Middle realize future office data.",
+        "bio": "Myself deep dog movie. Voice responsibility suffer much six move.\nStatement stuff memory course day. Together thing account probably consider."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
