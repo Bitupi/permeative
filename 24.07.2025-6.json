@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kelly Johnson",
+    "age": 100,
+    "address": {
+        "street": "Charles Street",
+        "city": "Delacruzbury",
+        "state": "Connecticut",
+        "zip": "77679"
+    },
+    "contact": {
+        "phone": "(663)221-9387",
+        "servicePhone": "800764836"
+    },
+    "birthday": "1925-13-02",
+    "ip": "185.32.239.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure indeed able begin trouble area federal vote. Same world public military only.\nKitchen stay what line fear. Fund fill serve by. Thus when series fly too know.",
+        "bio": "Sense exactly think man to sister. Form walk firm get since save should. Send phone stock he raise air fire.\nStreet suggest say for he represent think. Finish benefit future a."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
