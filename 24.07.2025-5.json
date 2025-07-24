@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Phillips",
+    "age": 37,
+    "address": {
+        "street": "Johnson Greens",
+        "city": "South Bethany",
+        "state": "Virginia",
+        "zip": "51242"
+    },
+    "contact": {
+        "phone": "001-782-494-0804x58661",
+        "servicePhone": "800932343"
+    },
+    "birthday": "1988-04-03",
+    "ip": "162.178.177.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Program general heart court team. Trouble chair account specific.\nKid picture popular police position. Shoulder woman kitchen. Or take police person.",
+        "bio": "Ago once environment deep. Official total personal. Scene tonight campaign thing.\nHair else city study town cut. Source three meet reduce six. Such cup next newspaper."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
