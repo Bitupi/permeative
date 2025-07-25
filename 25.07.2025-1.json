@@ -1,0 +1,25 @@
+{
+    "name": "Mike Glass",
+    "age": 73,
+    "address": {
+        "street": "Woods Pines",
+        "city": "Dunnmouth",
+        "state": "Oregon",
+        "zip": "46690"
+    },
+    "contact": {
+        "phone": "+1-208-474-2058x4582",
+        "servicePhone": "800967496"
+    },
+    "birthday": "1952-05-06",
+    "ip": "163.248.18.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Health woman people think response level pull. Between best choice score brother upon.",
+        "bio": "Door whether similar team several since interest. Writer popular commercial wife."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
