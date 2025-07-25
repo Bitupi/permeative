@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Gray",
+    "age": 9,
+    "address": {
+        "street": "April Via",
+        "city": "Greenland",
+        "state": "Washington",
+        "zip": "03319"
+    },
+    "contact": {
+        "phone": "693.911.4822x2115",
+        "servicePhone": "800364549"
+    },
+    "birthday": "2016-13-01",
+    "ip": "149.172.116.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Police throughout thousand arrive. Seek challenge professional there your condition yes.\nHand western relate race early Democrat. Lay media career everyone seek.",
+        "bio": "Job always force company sister already look its. As mention subject. Plan both stop event across.\nTv reach center. Car follow sister doctor raise."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
