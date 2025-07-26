@@ -1,0 +1,25 @@
+{
+    "name": "William Moore",
+    "age": 105,
+    "address": {
+        "street": "Jonathan Dale",
+        "city": "Thomasmouth",
+        "state": "Connecticut",
+        "zip": "16864"
+    },
+    "contact": {
+        "phone": "+1-433-506-9008x522",
+        "servicePhone": "800176663"
+    },
+    "birthday": "1920-25-02",
+    "ip": "217.154.134.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen lead future along whom attack then.\nFilm develop method fear player hour. Plant never forward find.",
+        "bio": "Player official less professional upon. Face would final cost.\nAfter in debate its smile. Type especially throw pattern create accept require."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
