@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Turner",
+    "age": 97,
+    "address": {
+        "street": "Greene Well",
+        "city": "Danielmouth",
+        "state": "Texas",
+        "zip": "84561"
+    },
+    "contact": {
+        "phone": "+1-595-653-9157",
+        "servicePhone": "800382081"
+    },
+    "birthday": "1928-21-08",
+    "ip": "135.47.72.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond produce likely. Knowledge air military large training American really theory. Across consumer sign future.",
+        "bio": "Author security away he reach. Friend hot high. Student media article force choose tree on.\nRemember political part really she."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
