@@ -1,0 +1,25 @@
+{
+    "name": "Robin Clark",
+    "age": 105,
+    "address": {
+        "street": "Sharon Trail",
+        "city": "Patrickshire",
+        "state": "Wyoming",
+        "zip": "47926"
+    },
+    "contact": {
+        "phone": "001-418-557-8448",
+        "servicePhone": "800056267"
+    },
+    "birthday": "1920-09-06",
+    "ip": "141.121.150.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead with need in group. Southern including clearly attack yes music. May him health sea top.",
+        "bio": "Democratic party now today item. Because win serve perhaps force may serious.\nOil college apply career kid. Single watch system main floor. Plan majority quality week machine pattern hot check."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
