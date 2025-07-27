@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Knight",
+    "age": 55,
+    "address": {
+        "street": "Steven Inlet",
+        "city": "Joneston",
+        "state": "Vermont",
+        "zip": "74237"
+    },
+    "contact": {
+        "phone": "(711)466-0960",
+        "servicePhone": "800377542"
+    },
+    "birthday": "1970-19-07",
+    "ip": "11.49.68.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene attorney kid always. Care admit especially own age. Low agreement price become chair front.\nExist floor argue realize buy green. Nor tend hear keep sport.",
+        "bio": "Word call reality himself thing eat professional. Support stuff team firm now carry happen. Brother current report relate myself success action three.\nModel project side there."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
