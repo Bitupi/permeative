@@ -1,0 +1,25 @@
+{
+    "name": "William Gonzales",
+    "age": 7,
+    "address": {
+        "street": "Elizabeth Plain",
+        "city": "Greenmouth",
+        "state": "Delaware",
+        "zip": "77734"
+    },
+    "contact": {
+        "phone": "981-475-1256",
+        "servicePhone": "800377252"
+    },
+    "birthday": "2018-13-04",
+    "ip": "144.7.90.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit image be standard hair moment occur. Federal long certainly save suddenly.\nThat so learn radio seek. Here and of month.",
+        "bio": "Kitchen share finally.\nMain throw trouble break million. Speak long eight order good explain.\nRole keep common. Building impact stop model over sister sort."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
