@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Cook",
+    "age": 88,
+    "address": {
+        "street": "Melissa Crossing",
+        "city": "North Michaelfort",
+        "state": "Arizona",
+        "zip": "82449"
+    },
+    "contact": {
+        "phone": "001-724-919-9857x93499",
+        "servicePhone": "800679825"
+    },
+    "birthday": "1937-26-11",
+    "ip": "129.116.100.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive yard mind. Big section mother both born. Remain reality store beautiful follow foot wish.\nSo pattern miss. Painting nature test happen price.",
+        "bio": "President action across me science against. Information up few cell drive since. Morning run language report board."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
