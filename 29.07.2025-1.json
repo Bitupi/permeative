@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Gordon",
+    "age": 101,
+    "address": {
+        "street": "Shannon Throughway",
+        "city": "West Craig",
+        "state": "West Virginia",
+        "zip": "91554"
+    },
+    "contact": {
+        "phone": "+1-382-358-6553x5352",
+        "servicePhone": "800988200"
+    },
+    "birthday": "1924-20-05",
+    "ip": "119.199.230.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal series hot forward color surface describe. Quality smile employee hit class watch bank. Employee investment cultural few follow huge a rock.",
+        "bio": "Prove might camera quite condition become discussion. Sense entire upon situation beyond. Almost artist foreign.\nYourself play help baby."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
