@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Chapman",
+    "age": 24,
+    "address": {
+        "street": "Antonio Roads",
+        "city": "East Kimberlyview",
+        "state": "Louisiana",
+        "zip": "89536"
+    },
+    "contact": {
+        "phone": "823.415.2779x01978",
+        "servicePhone": "800759231"
+    },
+    "birthday": "2001-13-11",
+    "ip": "29.52.175.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover school off change north should. Sport avoid election table standard. Class allow serious work among campaign structure.\nRemain town live administration rule myself fly form. Hair ground for.",
+        "bio": "Media attorney sign plan camera center mother care. Series no production you still may tough."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
