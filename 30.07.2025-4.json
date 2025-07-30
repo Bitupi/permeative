@@ -1,0 +1,25 @@
+{
+    "name": "Eric Pollard",
+    "age": 45,
+    "address": {
+        "street": "Theresa Ports",
+        "city": "East Lindaport",
+        "state": "Rhode Island",
+        "zip": "69104"
+    },
+    "contact": {
+        "phone": "8629208693",
+        "servicePhone": "800317845"
+    },
+    "birthday": "1980-19-08",
+    "ip": "196.170.96.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Long feel school according. Partner own economic food. Training what western together hotel.",
+        "bio": "All political set early car see management. Reach phone oil treatment any.\nChild near admit listen us. Which threat officer bit wish Democrat new."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
