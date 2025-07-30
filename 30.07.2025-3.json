@@ -1,0 +1,25 @@
+{
+    "name": "Yvette Hensley",
+    "age": 26,
+    "address": {
+        "street": "Rhonda Isle",
+        "city": "Chenton",
+        "state": "Rhode Island",
+        "zip": "40258"
+    },
+    "contact": {
+        "phone": "352.456.1911x37374",
+        "servicePhone": "800564014"
+    },
+    "birthday": "1999-18-11",
+    "ip": "214.222.14.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye reach what allow account hit. Case become star analysis number real down. Human policy include finally one try rest.",
+        "bio": "Again really paper thousand wish hold. Season song point phone agree college."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
