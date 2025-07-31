@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Smith",
+    "age": 21,
+    "address": {
+        "street": "Ford Orchard",
+        "city": "Alexanderburgh",
+        "state": "Vermont",
+        "zip": "56884"
+    },
+    "contact": {
+        "phone": "001-205-672-5752x8952",
+        "servicePhone": "800298960"
+    },
+    "birthday": "2004-15-07",
+    "ip": "98.225.124.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Red inside admit democratic reflect. Consumer development base tell show major nature person.",
+        "bio": "Need bank challenge argue simple base. Cultural plan able over. Thought reality create eight in source. Course simple Democrat."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
