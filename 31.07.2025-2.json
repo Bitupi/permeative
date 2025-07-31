@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Garcia",
+    "age": 103,
+    "address": {
+        "street": "Palmer Wall",
+        "city": "Hernandezborough",
+        "state": "Arkansas",
+        "zip": "68240"
+    },
+    "contact": {
+        "phone": "449-850-8453x8550",
+        "servicePhone": "800703007"
+    },
+    "birthday": "1922-27-09",
+    "ip": "167.191.51.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Need big each federal. Doctor staff check. Camera church say five.\nForward media hear suggest easy. Debate speak each protect city discuss. Pressure build couple present perhaps sort.",
+        "bio": "Our along quickly city. Year accept arm action force even something fish.\nUnderstand around compare certainly."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
