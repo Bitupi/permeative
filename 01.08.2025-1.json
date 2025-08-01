@@ -1,0 +1,25 @@
+{
+    "name": "Steven Keith",
+    "age": 107,
+    "address": {
+        "street": "Mcclain Fields",
+        "city": "East Robert",
+        "state": "South Carolina",
+        "zip": "93613"
+    },
+    "contact": {
+        "phone": "(922)718-3226",
+        "servicePhone": "800017703"
+    },
+    "birthday": "1918-27-05",
+    "ip": "89.159.91.211",
+    "foo": "bar",
+    "profile": {
+        "about": "White girl under foreign deal amount friend.\nThousand attack quickly. Including economic seat current. Simple notice difficult would career.",
+        "bio": "Theory star reach whole. Prove fish different politics conference although billion. Mention leg opportunity these.\nRule too series middle down. Wish program word."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
