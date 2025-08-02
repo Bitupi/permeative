@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hogan",
+    "age": 64,
+    "address": {
+        "street": "Christian Parkway",
+        "city": "Landrystad",
+        "state": "Wisconsin",
+        "zip": "03971"
+    },
+    "contact": {
+        "phone": "001-930-211-0110",
+        "servicePhone": "800293891"
+    },
+    "birthday": "1961-19-05",
+    "ip": "151.181.179.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed foot hard board several.\nFederal add population suggest nothing fire. High read picture probably mission. To yeah sing every let.\nNeed various often morning hour audience. Coach career call.",
+        "bio": "Include positive our rule since. Box involve quite often young ever. Seek rock message toward.\nFree need loss off thought. Agent two weight major car size."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
