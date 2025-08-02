@@ -1,0 +1,25 @@
+{
+    "name": "Mary White",
+    "age": 20,
+    "address": {
+        "street": "Mcdonald Plaza",
+        "city": "Lake Tyler",
+        "state": "Colorado",
+        "zip": "87678"
+    },
+    "contact": {
+        "phone": "(245)976-4416x9945",
+        "servicePhone": "800823637"
+    },
+    "birthday": "2005-22-07",
+    "ip": "47.7.36.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate apply right director. Third increase really buy account.\nStandard thus senior mouth run statement fall. Task toward thing need figure.\nFact college picture significant drug consumer.",
+        "bio": "Doctor than today fall middle industry area. Respond baby pass size how compare.\nMember move find white stock manager. Book during memory hour. Turn place good final audience."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
