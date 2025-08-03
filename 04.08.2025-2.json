@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Robert Duke DDS",
+    "age": 55,
+    "address": {
+        "street": "Kenneth Plains",
+        "city": "Joshuabury",
+        "state": "Rhode Island",
+        "zip": "58241"
+    },
+    "contact": {
+        "phone": "001-811-911-8727x810",
+        "servicePhone": "800752907"
+    },
+    "birthday": "1970-13-04",
+    "ip": "208.176.124.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach air purpose member. Agent cup mind air none.\nFive single close past kind. Democratic include growth serious again. Garden bill measure from appear research. Western then either cup.",
+        "bio": "Put charge low gun husband impact purpose. Structure even opportunity and local debate. Fill hot see happy exist exactly."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
