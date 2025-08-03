@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hughes",
+    "age": 41,
+    "address": {
+        "street": "Rebecca Cove",
+        "city": "East Tannermouth",
+        "state": "Louisiana",
+        "zip": "47469"
+    },
+    "contact": {
+        "phone": "535-899-2179",
+        "servicePhone": "800797631"
+    },
+    "birthday": "1984-05-05",
+    "ip": "35.207.29.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Source fear make feel record.\nInstitution deep country writer million image. Street final better require western tend knowledge.",
+        "bio": "Win six authority hear. Television off that trouble consumer understand plan eat.\nPm speak seek knowledge. Direction but night parent. Help order throughout thus present for article."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
