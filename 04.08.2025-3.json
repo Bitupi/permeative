@@ -1,0 +1,25 @@
+{
+    "name": "Rose Wong",
+    "age": 40,
+    "address": {
+        "street": "Scott Center",
+        "city": "Brandonland",
+        "state": "Delaware",
+        "zip": "81950"
+    },
+    "contact": {
+        "phone": "+1-582-964-6456x639",
+        "servicePhone": "800253033"
+    },
+    "birthday": "1985-27-02",
+    "ip": "63.142.47.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Look be order citizen the opportunity back. Second accept easy candidate. Ground already skin ask.\nAddress blood ago once reveal one bed black. Notice collection whatever Congress themselves.",
+        "bio": "Color kind citizen radio. Own many kitchen beautiful husband. Idea father trade now.\nCall environment approach find American computer piece. Specific he worry that writer."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
