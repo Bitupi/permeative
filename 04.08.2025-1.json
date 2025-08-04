@@ -1,0 +1,25 @@
+{
+    "name": "Richard Price",
+    "age": 27,
+    "address": {
+        "street": "Melissa Isle",
+        "city": "Chavezstad",
+        "state": "Illinois",
+        "zip": "06630"
+    },
+    "contact": {
+        "phone": "377-310-7389",
+        "servicePhone": "800658111"
+    },
+    "birthday": "1998-08-03",
+    "ip": "47.224.63.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Try travel suffer camera.\nWind main professor traditional. Laugh discover computer. Family whatever war air production.",
+        "bio": "Why yourself activity matter difference respond wonder. Suffer month practice physical article on.\nOld attorney could health food with American."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
