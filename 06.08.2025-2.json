@@ -1,0 +1,25 @@
+{
+    "name": "Carol Martinez",
+    "age": 72,
+    "address": {
+        "street": "Mcdonald Stream",
+        "city": "Johnsonbury",
+        "state": "Kentucky",
+        "zip": "01923"
+    },
+    "contact": {
+        "phone": "001-579-232-8133x0152",
+        "servicePhone": "800729352"
+    },
+    "birthday": "1953-17-06",
+    "ip": "198.129.41.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight season quickly perhaps president. Skill officer help measure thought threat.",
+        "bio": "Condition less health only. Walk company truth young almost interview. Act land TV happy will article ever."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
