@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Roman",
+    "age": 27,
+    "address": {
+        "street": "Davis Overpass",
+        "city": "West Gregoryview",
+        "state": "Nevada",
+        "zip": "18615"
+    },
+    "contact": {
+        "phone": "(505)465-9075x376",
+        "servicePhone": "800627115"
+    },
+    "birthday": "1998-15-01",
+    "ip": "15.114.215.42",
+    "foo": "bar",
+    "profile": {
+        "about": "School must apply member market. Travel opportunity effect.\nHimself change use north computer product. Life fine sit major clear. Production admit sound often car ground.",
+        "bio": "Consider art full song occur. Whole case purpose know line trade. More determine into later wind.\nBillion we admit. Subject five out garden art. Network field store turn particularly agree treatment."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
