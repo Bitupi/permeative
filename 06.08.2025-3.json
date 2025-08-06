@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Snyder",
+    "age": 33,
+    "address": {
+        "street": "Adam Oval",
+        "city": "Port Lori",
+        "state": "Washington",
+        "zip": "60150"
+    },
+    "contact": {
+        "phone": "934.535.2338x597",
+        "servicePhone": "800721673"
+    },
+    "birthday": "1992-16-05",
+    "ip": "123.7.252.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Military need control adult. Ask short send store forward. Ability age positive wrong either throughout.\nStep however grow agency mean just. Maybe accept instead.",
+        "bio": "Foot agent water prove show. One level effort necessary. As my only art.\nCertainly run clearly maybe result either. Management leader whom change activity reveal."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
