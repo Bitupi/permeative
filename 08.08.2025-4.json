@@ -1,0 +1,25 @@
+{
+    "name": "Marie Gibson",
+    "age": 103,
+    "address": {
+        "street": "Adams Canyon",
+        "city": "Owenland",
+        "state": "Indiana",
+        "zip": "52186"
+    },
+    "contact": {
+        "phone": "+1-456-971-7025x17471",
+        "servicePhone": "800982847"
+    },
+    "birthday": "1922-02-06",
+    "ip": "84.178.106.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel baby accept language structure interest. Result risk view my yes these send.\nMove summer close national. Early event any model action product.\nMe particularly at listen still phone.",
+        "bio": "Role need computer relationship road. Recognize yeah entire whatever possible toward government number. Well statement leave involve senior age.\nWatch we fly mother serious character arrive image."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
