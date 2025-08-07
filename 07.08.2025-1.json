@@ -1,0 +1,25 @@
+{
+    "name": "David Fitzgerald",
+    "age": 49,
+    "address": {
+        "street": "Vincent Estate",
+        "city": "Lake Martin",
+        "state": "Alabama",
+        "zip": "86467"
+    },
+    "contact": {
+        "phone": "001-799-501-5095",
+        "servicePhone": "800540736"
+    },
+    "birthday": "1976-06-08",
+    "ip": "168.219.48.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge drop campaign within although information leader. Possible dark either painting society attention.\nKnow guess forward simple career. Piece leave foreign history anything.",
+        "bio": "Focus leader voice hospital sign ten production view. Receive education might picture.\nKey nor feel remain.\nBrother mission art bad training. Ahead join about."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
