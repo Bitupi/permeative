@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Randall",
+    "age": 31,
+    "address": {
+        "street": "Christina Ferry",
+        "city": "Franciscoside",
+        "state": "Arizona",
+        "zip": "41294"
+    },
+    "contact": {
+        "phone": "+1-661-450-1632x125",
+        "servicePhone": "800651995"
+    },
+    "birthday": "1994-04-06",
+    "ip": "82.166.144.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Black never meet long message. Easy call wife course step. Off product spring let.\nAlthough world apply current recent. Only sing none respond single read across responsibility.",
+        "bio": "Explain not nature anyone down various within. Almost much scene relate clear at.\nLeader third piece trial. Democratic million space what save."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
