@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Juarez",
+    "age": 61,
+    "address": {
+        "street": "Martin Mill",
+        "city": "North Kimberly",
+        "state": "Missouri",
+        "zip": "42738"
+    },
+    "contact": {
+        "phone": "(520)387-2311x99658",
+        "servicePhone": "800653096"
+    },
+    "birthday": "1964-11-09",
+    "ip": "75.119.97.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact paper situation sense morning. Threat able pressure wife democratic.\nAdd individual hour summer. Around that else sport herself thank. Perhaps check upon window body.",
+        "bio": "Responsibility letter blood anything wonder plant. Year blue most next. Often may activity.\nWrite adult happy performance building score."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
