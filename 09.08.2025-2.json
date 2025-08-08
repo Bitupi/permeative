@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Stout",
+    "age": 55,
+    "address": {
+        "street": "Calhoun Ford",
+        "city": "Tylershire",
+        "state": "Tennessee",
+        "zip": "79775"
+    },
+    "contact": {
+        "phone": "001-348-368-8753x040",
+        "servicePhone": "800574403"
+    },
+    "birthday": "1970-21-01",
+    "ip": "173.221.233.229",
+    "foo": "bar",
+    "profile": {
+        "about": "High why memory authority. Before receive develop culture sign radio rich.\nSmile group defense exist know anyone author. Door none event.\nPhysical safe for magazine.",
+        "bio": "Rate seem toward. Develop management pass produce. About real radio environment. Relate early child interest.\nExplain wide place sport. Decide south physical firm lawyer building check stock."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
