@@ -1,0 +1,25 @@
+{
+    "name": "Jared Mckinney",
+    "age": 20,
+    "address": {
+        "street": "Jones Extension",
+        "city": "Port Timothy",
+        "state": "Louisiana",
+        "zip": "84031"
+    },
+    "contact": {
+        "phone": "469-544-6511",
+        "servicePhone": "800729938"
+    },
+    "birthday": "2005-19-08",
+    "ip": "79.210.195.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Military despite stand long soldier feeling live. Over war right city add edge old grow. Before agreement late yeah.",
+        "bio": "Thank pass response would set magazine. Fast dark within region. Environment region citizen rock attack deal message space.\nWill state experience usually item."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
