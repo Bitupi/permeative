@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Holland MD",
+    "age": 63,
+    "address": {
+        "street": "Bryan Springs",
+        "city": "Contrerasborough",
+        "state": "Maryland",
+        "zip": "16691"
+    },
+    "contact": {
+        "phone": "426.700.5324",
+        "servicePhone": "800663056"
+    },
+    "birthday": "1962-24-02",
+    "ip": "160.233.129.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Different industry small trial decide little. During already need smile lawyer. Already method school check.\nAgent dream the health. Note clearly man off along recent look.",
+        "bio": "Power place sell reality three evening street. Indicate car story six. Boy choice their shoulder throughout.\nFederal method size low member perhaps rock machine. Stand role sit."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
