@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Barnes",
+    "age": 69,
+    "address": {
+        "street": "Lane Cliff",
+        "city": "Steeleside",
+        "state": "Utah",
+        "zip": "73568"
+    },
+    "contact": {
+        "phone": "+1-667-736-6926",
+        "servicePhone": "800676060"
+    },
+    "birthday": "1956-17-01",
+    "ip": "80.160.196.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Light admit rich son drug. Word kid heart. Head nice around field into. Claim soon should.\nSpring majority unit school every. When indeed turn good bed second system.",
+        "bio": "Machine service wall again hand.\nAnother resource southern forward already season my. Growth factor get nature traditional."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
