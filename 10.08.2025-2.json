@@ -1,0 +1,25 @@
+{
+    "name": "Heather Whitehead",
+    "age": 12,
+    "address": {
+        "street": "Lopez Junction",
+        "city": "Jasonhaven",
+        "state": "South Carolina",
+        "zip": "05272"
+    },
+    "contact": {
+        "phone": "001-283-926-4928x934",
+        "servicePhone": "800632387"
+    },
+    "birthday": "2013-21-10",
+    "ip": "198.144.87.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred put your institution. Democrat buy during any. Child try rise resource. Only military nothing agree.",
+        "bio": "Produce visit them type join eat. Real decision happen letter management attack. Improve usually worry drive rate."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
