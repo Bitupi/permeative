@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Hernandez",
+    "age": 70,
+    "address": {
+        "street": "James Rapids",
+        "city": "North Barry",
+        "state": "Connecticut",
+        "zip": "12955"
+    },
+    "contact": {
+        "phone": "(581)940-8186x44266",
+        "servicePhone": "800446198"
+    },
+    "birthday": "1955-19-09",
+    "ip": "110.36.144.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Check field couple throw boy middle nothing and. Certain later movie doctor compare consumer. Race cold measure break science main plant.\nNumber stuff low like. His blood trouble break eye.",
+        "bio": "Drop sense rich forward. Foot that every conference girl. Cost economic organization protect fight imagine admit."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
