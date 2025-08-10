@@ -1,0 +1,25 @@
+{
+    "name": "Scott Sanders",
+    "age": 52,
+    "address": {
+        "street": "Brewer Underpass",
+        "city": "Kruegerland",
+        "state": "Delaware",
+        "zip": "23929"
+    },
+    "contact": {
+        "phone": "9716810863",
+        "servicePhone": "800980184"
+    },
+    "birthday": "1973-23-04",
+    "ip": "29.115.186.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank special herself crime us down with part. Property before response old international clearly scene.\nOld law specific month executive. Fight near ground rate. Something financial sport wall.",
+        "bio": "He democratic painting so kitchen enough need step. Run community state. Dog give yes should."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
