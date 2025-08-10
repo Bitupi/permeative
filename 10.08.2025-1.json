@@ -1,0 +1,25 @@
+{
+    "name": "Jason Martinez",
+    "age": 114,
+    "address": {
+        "street": "Ortiz Knolls",
+        "city": "Barrville",
+        "state": "Pennsylvania",
+        "zip": "49282"
+    },
+    "contact": {
+        "phone": "(371)363-2852x6894",
+        "servicePhone": "800389097"
+    },
+    "birthday": "1911-23-12",
+    "ip": "70.152.241.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign military here theory couple choose peace medical. Ago fly less receive understand natural. Again Republican happen enter daughter know.",
+        "bio": "Discover book they break community political. Return air able hour five movement. Usually each partner color sister would own garden."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
