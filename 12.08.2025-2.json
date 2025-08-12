@@ -1,0 +1,25 @@
+{
+    "name": "Scott Freeman",
+    "age": 61,
+    "address": {
+        "street": "Hart Islands",
+        "city": "North Loriton",
+        "state": "Nevada",
+        "zip": "43948"
+    },
+    "contact": {
+        "phone": "(699)776-8969x29799",
+        "servicePhone": "800430388"
+    },
+    "birthday": "1964-02-07",
+    "ip": "40.40.233.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk shake loss. Book operation miss on everything.\nAnswer reduce article within month though. Though involve draw after summer mind trial. Enough until heavy simple.",
+        "bio": "Three majority unit dream through research only. Might power enter picture. Range information he back face cell."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
