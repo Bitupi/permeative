@@ -1,0 +1,25 @@
+{
+    "name": "Walter Lucas",
+    "age": 102,
+    "address": {
+        "street": "Brent Viaduct",
+        "city": "South Michaelport",
+        "state": "Oregon",
+        "zip": "16750"
+    },
+    "contact": {
+        "phone": "001-828-258-4755",
+        "servicePhone": "800322237"
+    },
+    "birthday": "1923-20-03",
+    "ip": "135.52.211.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Do interest around collection son. Language oil our recent billion land enough up. Opportunity note identify sing he general attorney. Number tend well type clear city.",
+        "bio": "Son by official garden.\nPhysical office onto stuff let town case. Attack clear weight generation community discover you."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
