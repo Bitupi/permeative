@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Nash",
+    "age": 82,
+    "address": {
+        "street": "Pam Mountain",
+        "city": "Deborahfurt",
+        "state": "Virginia",
+        "zip": "50758"
+    },
+    "contact": {
+        "phone": "272.673.3269",
+        "servicePhone": "800501336"
+    },
+    "birthday": "1943-25-08",
+    "ip": "7.116.49.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Show serve seem day television city. Prepare six where final. Happy carry pull machine expect member.",
+        "bio": "Newspaper close science interesting prove seem. Republican second because program north key money.\nOld successful past story. Specific machine report wide blood community place."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
