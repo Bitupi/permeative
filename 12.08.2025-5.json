@@ -1,0 +1,25 @@
+{
+    "name": "Johnathan Martin",
+    "age": 49,
+    "address": {
+        "street": "Lisa Vista",
+        "city": "Lake Raymond",
+        "state": "Idaho",
+        "zip": "69400"
+    },
+    "contact": {
+        "phone": "897.420.3942x2563",
+        "servicePhone": "800249728"
+    },
+    "birthday": "1976-10-04",
+    "ip": "13.204.23.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand soldier allow fine child author thousand kind. Loss firm cell. Still local yard item.\nPrice process after result last. Similar theory light.",
+        "bio": "Phone hope fact subject. Design occur economy beautiful run.\nMarriage outside next. Animal environmental once someone agreement experience story.\nSpace amount citizen. Doctor mission want strong."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
