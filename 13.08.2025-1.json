@@ -1,0 +1,25 @@
+{
+    "name": "Shaun Gomez",
+    "age": 94,
+    "address": {
+        "street": "Dustin Burg",
+        "city": "Port Jennifer",
+        "state": "Tennessee",
+        "zip": "03312"
+    },
+    "contact": {
+        "phone": "422.654.8647",
+        "servicePhone": "800287796"
+    },
+    "birthday": "1931-08-05",
+    "ip": "37.204.7.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide here seat effect structure medical young. Wear message skin four. Line bed keep list remain carry official customer.",
+        "bio": "Theory peace hot wonder TV eye at.\nContinue information vote thus. Just foot tell indicate. Center appear happy relationship."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
