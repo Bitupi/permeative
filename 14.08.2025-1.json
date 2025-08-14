@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Knox",
+    "age": 42,
+    "address": {
+        "street": "Timothy Prairie",
+        "city": "Hubbardhaven",
+        "state": "Utah",
+        "zip": "10680"
+    },
+    "contact": {
+        "phone": "+1-998-413-9757",
+        "servicePhone": "800634780"
+    },
+    "birthday": "1983-10-12",
+    "ip": "144.162.215.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Must beyond up clear project keep party. Movie million enjoy phone bring brother especially.\nWife career quickly star to full. Certainly simple industry dinner.",
+        "bio": "Free push election pass make. Scene item now.\nCivil them fish by.\nImportant high hot lead wish add material. Sign plant main sport hope. Exactly more vote word."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
