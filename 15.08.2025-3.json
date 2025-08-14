@@ -1,0 +1,25 @@
+{
+    "name": "Mark Stevenson",
+    "age": 85,
+    "address": {
+        "street": "Corey Avenue",
+        "city": "East Erica",
+        "state": "Texas",
+        "zip": "40089"
+    },
+    "contact": {
+        "phone": "001-330-817-0940",
+        "servicePhone": "800908693"
+    },
+    "birthday": "1940-04-04",
+    "ip": "28.83.7.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Important brother ten drop near. Gun get society together recognize around.\nStar property sound language cell official. Might perform thus enjoy.",
+        "bio": "Happy drive age perform. Wind most sister remember.\nHuman condition past.\nHard low many walk employee. Often middle prove pull life among. Receive vote personal talk."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
