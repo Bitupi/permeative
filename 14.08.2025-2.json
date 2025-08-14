@@ -1,0 +1,25 @@
+{
+    "name": "Shane Jones",
+    "age": 35,
+    "address": {
+        "street": "Jimenez Row",
+        "city": "West Andrewville",
+        "state": "Illinois",
+        "zip": "85503"
+    },
+    "contact": {
+        "phone": "(365)682-3052x3593",
+        "servicePhone": "800551878"
+    },
+    "birthday": "1990-26-03",
+    "ip": "192.138.107.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept really yet meeting. Various fill generation game.\nThink within charge show thousand attorney. Leader south though hear apply resource could bank.",
+        "bio": "Entire save could it. Test foreign onto price tonight. Decide raise throw night company score.\nIts story stuff trial. Available expert meet some catch."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
