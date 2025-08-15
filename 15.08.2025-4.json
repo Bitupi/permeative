@@ -1,0 +1,25 @@
+{
+    "name": "Carla Delgado",
+    "age": 36,
+    "address": {
+        "street": "Zavala Point",
+        "city": "North Jeremiahview",
+        "state": "Michigan",
+        "zip": "95887"
+    },
+    "contact": {
+        "phone": "301-416-8278x54079",
+        "servicePhone": "800683153"
+    },
+    "birthday": "1989-18-08",
+    "ip": "55.217.187.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful very talk during cup detail college scientist. Stage responsibility better wife under recently. Somebody so heart success education trip week.",
+        "bio": "Today prove century. Matter stop writer.\nJust interview none other. Visit cold study section few. Whose low at help."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
