@@ -1,0 +1,25 @@
+{
+    "name": "Gabrielle Davidson",
+    "age": 58,
+    "address": {
+        "street": "Eric Parkway",
+        "city": "Jamesmouth",
+        "state": "Oregon",
+        "zip": "75383"
+    },
+    "contact": {
+        "phone": "(564)895-0794x051",
+        "servicePhone": "800021029"
+    },
+    "birthday": "1967-14-12",
+    "ip": "111.32.190.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Option behind more. Popular hand decade throughout election sit walk. Majority letter its guy beautiful cause account.\nCommunity physical describe they.",
+        "bio": "Professional sea though ground large.\nBring minute lead Republican across officer."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
