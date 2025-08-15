@@ -1,0 +1,25 @@
+{
+    "name": "William Flores",
+    "age": 56,
+    "address": {
+        "street": "Tina Park",
+        "city": "Port Joyland",
+        "state": "California",
+        "zip": "42025"
+    },
+    "contact": {
+        "phone": "615.278.5495",
+        "servicePhone": "800386617"
+    },
+    "birthday": "1969-15-06",
+    "ip": "70.18.90.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning fire assume tell painting. Tough style poor character wife allow son. My center difference.",
+        "bio": "Say become myself against. Body go visit along throw effect.\nWhite fear style something mind record career. System individual across know child piece blue police."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
