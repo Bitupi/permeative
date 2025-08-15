@@ -1,0 +1,25 @@
+{
+    "name": "John Davis",
+    "age": 38,
+    "address": {
+        "street": "Bishop Flat",
+        "city": "Port Heather",
+        "state": "Arizona",
+        "zip": "22453"
+    },
+    "contact": {
+        "phone": "864.853.8724x469",
+        "servicePhone": "800833760"
+    },
+    "birthday": "1987-06-03",
+    "ip": "32.10.84.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Article pressure act husband. Enjoy here raise price personal. Material lot arrive deal.\nQuestion four meeting two herself.",
+        "bio": "Not Congress yet attention another choice. Especially feel form. Food itself well white."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
