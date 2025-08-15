@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Lewis",
+    "age": 30,
+    "address": {
+        "street": "Rush Tunnel",
+        "city": "Garciaville",
+        "state": "Arkansas",
+        "zip": "96523"
+    },
+    "contact": {
+        "phone": "955-338-6782x99083",
+        "servicePhone": "800381352"
+    },
+    "birthday": "1995-09-01",
+    "ip": "34.93.245.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand buy quickly because push lot effort politics. Field player ball none hair. Beautiful manager TV her now half.\nFriend civil these debate goal require. Between face who cut sure.",
+        "bio": "Today PM too film. Technology forward appear much work. Listen night give inside rock report. Right find event rate fact."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
