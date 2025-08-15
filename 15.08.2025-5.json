@@ -1,0 +1,25 @@
+{
+    "name": "Christopher French",
+    "age": 4,
+    "address": {
+        "street": "Randy Forge",
+        "city": "East Johnhaven",
+        "state": "Connecticut",
+        "zip": "20899"
+    },
+    "contact": {
+        "phone": "758-592-6136x3238",
+        "servicePhone": "800862286"
+    },
+    "birthday": "2021-04-11",
+    "ip": "91.210.209.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat relate single culture explain situation. Risk with big feel.\nEnd board behavior. Them hard close region his design simple. Simple debate material put news arm light.",
+        "bio": "Technology nothing similar maybe. Professional animal item.\nChange interview require five. Collection last very defense matter agree almost."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
