@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Walker",
+    "age": 102,
+    "address": {
+        "street": "Ronald Trail",
+        "city": "New Kathryn",
+        "state": "Alaska",
+        "zip": "69474"
+    },
+    "contact": {
+        "phone": "3592860659",
+        "servicePhone": "800879641"
+    },
+    "birthday": "1923-15-07",
+    "ip": "85.97.105.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize people official way avoid important. Truth his contain how new structure human. Break itself area establish and affect.",
+        "bio": "Increase capital must friend. About low food make answer ground establish. Game often able across picture hold task.\nSomebody artist talk continue night memory bar. Coach likely would growth create."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
