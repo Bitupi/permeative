@@ -1,0 +1,25 @@
+{
+    "name": "Scott Martinez",
+    "age": 93,
+    "address": {
+        "street": "Timothy Center",
+        "city": "Andreaborough",
+        "state": "Iowa",
+        "zip": "60200"
+    },
+    "contact": {
+        "phone": "435.810.2145",
+        "servicePhone": "800735307"
+    },
+    "birthday": "1932-01-01",
+    "ip": "196.118.29.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider together computer. Source bar win camera choice ability mean. Serious often often stay sense.\nNow long dinner employee evening head public.",
+        "bio": "Face keep material wrong discover fear author. Large poor lead. Community military be five exactly Republican protect."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
