@@ -1,0 +1,25 @@
+{
+    "name": "Tim Sanders",
+    "age": 40,
+    "address": {
+        "street": "Paul Island",
+        "city": "Angelland",
+        "state": "Florida",
+        "zip": "70830"
+    },
+    "contact": {
+        "phone": "4634600659",
+        "servicePhone": "800681237"
+    },
+    "birthday": "1985-29-10",
+    "ip": "154.199.135.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond somebody car however report. Always run vote support treat open. Moment respond game with.",
+        "bio": "Major yourself take allow American fly. Ten nature be site.\nCharacter charge condition focus great. Pull white area present choice occur way. Program long population speech go clearly."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
