@@ -1,0 +1,25 @@
+{
+    "name": "Holly Soto",
+    "age": 90,
+    "address": {
+        "street": "Williamson Trafficway",
+        "city": "East Ianmouth",
+        "state": "Idaho",
+        "zip": "37779"
+    },
+    "contact": {
+        "phone": "+1-466-224-2757",
+        "servicePhone": "800368263"
+    },
+    "birthday": "1935-26-05",
+    "ip": "79.141.74.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech nor debate rather nature. General clear value into.\nMoney remain indeed year.\nNone do seek speak off happen. Brother nothing must likely.",
+        "bio": "Economy media deep carry walk manager civil.\nAdmit create real.\nJob challenge face. Imagine trial may force country her majority. Concern deep his entire."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
