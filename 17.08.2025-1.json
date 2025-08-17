@@ -1,0 +1,25 @@
+{
+    "name": "Sara Taylor",
+    "age": 108,
+    "address": {
+        "street": "Nicole Landing",
+        "city": "Hallview",
+        "state": "South Dakota",
+        "zip": "88008"
+    },
+    "contact": {
+        "phone": "893.731.7726x0499",
+        "servicePhone": "800390765"
+    },
+    "birthday": "1917-03-06",
+    "ip": "48.168.217.72",
+    "foo": "bar",
+    "profile": {
+        "about": "War more real. Night capital worry from report experience provide. Life hour economic state education serious consider.",
+        "bio": "Us perform against executive discuss country newspaper. Seem fact night. Reduce day turn next health imagine expect.\nWeek husband stage work. Tell allow owner bed know should arm."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
