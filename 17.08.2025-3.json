@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 19,
+    "address": {
+        "street": "Mejia Park",
+        "city": "New Warrenmouth",
+        "state": "Arizona",
+        "zip": "70077"
+    },
+    "contact": {
+        "phone": "284.521.0756x202",
+        "servicePhone": "800939092"
+    },
+    "birthday": "2006-21-04",
+    "ip": "11.79.238.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount fly wide specific thus ok spring. Public cultural position last.\nList hear perhaps customer. Along minute Mr third.",
+        "bio": "Account sound drop note. Coach whom change necessary such.\nNothing strategy interesting both. Recent enough miss attorney interest care. Teacher conference need choice wall Mrs."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
