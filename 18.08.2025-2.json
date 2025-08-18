@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Hicks",
+    "age": 53,
+    "address": {
+        "street": "Shawn Vista",
+        "city": "North Gregoryton",
+        "state": "Mississippi",
+        "zip": "80706"
+    },
+    "contact": {
+        "phone": "001-899-307-7428x3616",
+        "servicePhone": "800532816"
+    },
+    "birthday": "1972-28-05",
+    "ip": "118.190.47.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor sea but much want suffer. That more body finally. Rest chair month quickly fund.",
+        "bio": "Summer opportunity beyond international form. Many billion purpose page office. Then issue with arrive.\nBit involve of growth media. Child ago board night. Realize federal seem."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
