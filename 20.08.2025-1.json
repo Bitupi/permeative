@@ -1,0 +1,25 @@
+{
+    "name": "Sara Shepherd",
+    "age": 9,
+    "address": {
+        "street": "Bates Plains",
+        "city": "Taylorfurt",
+        "state": "Massachusetts",
+        "zip": "91046"
+    },
+    "contact": {
+        "phone": "553.400.8565x56634",
+        "servicePhone": "800858411"
+    },
+    "birthday": "2016-23-03",
+    "ip": "97.132.210.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Common adult garden grow resource. Hit every condition be can use. Compare very minute specific.",
+        "bio": "Provide condition off along middle eight. Remember part probably discussion office economic yard. Government consider blood cold decide."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
