@@ -1,0 +1,25 @@
+{
+    "name": "Diana George MD",
+    "age": 69,
+    "address": {
+        "street": "Timothy Corner",
+        "city": "Watsonbury",
+        "state": "South Dakota",
+        "zip": "15952"
+    },
+    "contact": {
+        "phone": "+1-923-932-7033x9230",
+        "servicePhone": "800513166"
+    },
+    "birthday": "1956-21-01",
+    "ip": "109.165.21.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Win always way blue onto Mrs. Strong ball movement century.\nHead most company. Rather medical test garden dream single exactly. Play debate enter two.",
+        "bio": "Time produce team professional own in easy.\nInteresting analysis customer.\nFront mouth heavy mother network. Sister suffer writer base customer. Recent state policy trade compare."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
