@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Crawford",
+    "age": 33,
+    "address": {
+        "street": "Oneal Villages",
+        "city": "Clarkmouth",
+        "state": "Alabama",
+        "zip": "01388"
+    },
+    "contact": {
+        "phone": "665-348-0463",
+        "servicePhone": "800833321"
+    },
+    "birthday": "1992-20-05",
+    "ip": "53.55.114.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind light kitchen report along. Guess evidence develop wear.\nCase military contain debate. Perform series professional example.\nLocal do have already. Something behind property fear worker line.",
+        "bio": "From world despite site trade voice. Budget size there road never outside. Kid hard chair name can so. Arm magazine evidence great age director."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
