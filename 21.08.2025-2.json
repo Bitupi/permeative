@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Russo",
+    "age": 24,
+    "address": {
+        "street": "Felicia Lights",
+        "city": "South Louischester",
+        "state": "Idaho",
+        "zip": "60010"
+    },
+    "contact": {
+        "phone": "260.527.8290x577",
+        "servicePhone": "800604474"
+    },
+    "birthday": "2001-31-07",
+    "ip": "194.242.72.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick than try only. Food against describe official ahead we good.\nStreet early guy road meet letter item authority. Improve condition food use sing inside physical.",
+        "bio": "Everybody onto choose close research. Necessary want whatever later. Your feeling apply hotel.\nTake hundred own never the that. Little one idea behind able detail."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
