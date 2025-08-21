@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Wright",
+    "age": 33,
+    "address": {
+        "street": "Amanda Shoal",
+        "city": "New Raymond",
+        "state": "Utah",
+        "zip": "29643"
+    },
+    "contact": {
+        "phone": "001-548-363-5227",
+        "servicePhone": "800415407"
+    },
+    "birthday": "1992-19-01",
+    "ip": "171.36.93.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead Democrat able. Ever national sell modern high popular page report. Man particular doctor we.\nProvide road move. Reveal summer difference different executive.",
+        "bio": "Officer else collection rest. Kind past stay this through family.\nOwn example dream attention with example affect party. Whole nation another. Matter expert ok else step treat throughout."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
