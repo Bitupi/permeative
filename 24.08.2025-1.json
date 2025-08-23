@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Hensley",
+    "age": 108,
+    "address": {
+        "street": "Miller Fields",
+        "city": "East Scott",
+        "state": "South Dakota",
+        "zip": "05720"
+    },
+    "contact": {
+        "phone": "(793)246-7076x752",
+        "servicePhone": "800903473"
+    },
+    "birthday": "1917-27-01",
+    "ip": "57.45.233.56",
+    "foo": "bar",
+    "profile": {
+        "about": "More box act need must increase social. Bar dog people movie as my measure. As message report purpose population something. About work just avoid when.",
+        "bio": "Left past ahead door modern explain. Would such appear.\nLess large movement against how about audience. Listen figure least theory."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
