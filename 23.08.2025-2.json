@@ -1,0 +1,25 @@
+{
+    "name": "Brian Everett",
+    "age": 81,
+    "address": {
+        "street": "Christine Stravenue",
+        "city": "Burnettfort",
+        "state": "Illinois",
+        "zip": "19664"
+    },
+    "contact": {
+        "phone": "447.870.3709x0654",
+        "servicePhone": "800848724"
+    },
+    "birthday": "1944-17-08",
+    "ip": "163.26.40.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Three knowledge seven cold drive if by already. Effect recently son society lawyer enjoy. Grow part goal small material program nothing executive.",
+        "bio": "Collection capital law work dinner light. Democrat moment continue political.\nEverybody animal energy human cover director. Cause half character over place feeling."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
