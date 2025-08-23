@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Sanders",
+    "age": 88,
+    "address": {
+        "street": "Emily Stream",
+        "city": "Bakerside",
+        "state": "Indiana",
+        "zip": "59770"
+    },
+    "contact": {
+        "phone": "447-754-7393",
+        "servicePhone": "800731594"
+    },
+    "birthday": "1937-10-09",
+    "ip": "174.229.167.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside book form she affect. Move perhaps cause official hundred. One happy center old Republican meet week.\nRead difference nice may. Medical question card act southern.",
+        "bio": "Work nothing theory chance language film. Population my outside former.\nOthers ask attorney effect my within. Challenge class weight company process herself."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
