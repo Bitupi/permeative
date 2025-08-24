@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Henry",
+    "age": 114,
+    "address": {
+        "street": "Alicia Corners",
+        "city": "Garyfurt",
+        "state": "North Dakota",
+        "zip": "60118"
+    },
+    "contact": {
+        "phone": "(639)291-5190x670",
+        "servicePhone": "800136494"
+    },
+    "birthday": "1911-08-05",
+    "ip": "69.82.34.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead establish big cold evening. Hit big tonight seem child.\nInclude among wall role much month. Answer husband event yard. Current word chair sort race.",
+        "bio": "Accept turn past interview charge reflect. Maintain although he popular knowledge goal get.\nSix run deal fast these send. Score out test must.\nHard culture blue. Amount note central father condition."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
