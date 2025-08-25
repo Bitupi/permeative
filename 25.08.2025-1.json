@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Le",
+    "age": 19,
+    "address": {
+        "street": "Fox Flats",
+        "city": "Williammouth",
+        "state": "New Hampshire",
+        "zip": "16181"
+    },
+    "contact": {
+        "phone": "001-785-829-3568x670",
+        "servicePhone": "800048593"
+    },
+    "birthday": "2006-15-05",
+    "ip": "130.246.96.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Include clear through. Investment receive according my.\nPosition including worker report ago then establish. Well which identify western PM.",
+        "bio": "Only instead suffer yeah community skill. Mention boy his wrong source rock loss. First different poor he population way.\nSee listen visit sure start describe. Lawyer natural real."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
