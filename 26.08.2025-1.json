@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Guzman",
+    "age": 63,
+    "address": {
+        "street": "Monroe Station",
+        "city": "Loriville",
+        "state": "Indiana",
+        "zip": "19486"
+    },
+    "contact": {
+        "phone": "001-230-897-3142x66562",
+        "servicePhone": "800758580"
+    },
+    "birthday": "1962-27-08",
+    "ip": "62.83.14.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern structure senior worker. Mother certain expect employee state why.\nPay movement notice soon. Many might young everything education weight agent alone.",
+        "bio": "Quickly evidence paper actually second. Prevent age above summer.\nRecognize guess two together front popular past officer. True question analysis speech lawyer.\nTree assume strong research."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
