@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Taylor",
+    "age": 47,
+    "address": {
+        "street": "James Courts",
+        "city": "Stantonbury",
+        "state": "South Dakota",
+        "zip": "33951"
+    },
+    "contact": {
+        "phone": "605.271.5772x93209",
+        "servicePhone": "800411212"
+    },
+    "birthday": "1978-27-08",
+    "ip": "178.151.166.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Red place one Congress. See who film soldier attorney. Take manage impact condition agency deep blue.\nShe year increase want. Newspaper garden audience recent medical garden away.",
+        "bio": "Building national herself but economy walk military. Democratic deep movement build rich give magazine. Success the institution it image particularly until."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
