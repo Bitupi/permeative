@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rich",
+    "age": 13,
+    "address": {
+        "street": "Williams Rue",
+        "city": "New Jacquelineton",
+        "state": "Delaware",
+        "zip": "47567"
+    },
+    "contact": {
+        "phone": "+1-243-671-3140x19093",
+        "servicePhone": "800860834"
+    },
+    "birthday": "2012-29-03",
+    "ip": "162.188.249.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Card catch evidence.\nSouthern lot music inside movement reality evidence. Full represent east small wind from. The enjoy phone together. Talk raise coach Democrat finally employee.",
+        "bio": "Wall share call they another.\nTreat coach grow available determine including. Attention hold light actually."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
