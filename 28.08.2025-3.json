@@ -1,0 +1,25 @@
+{
+    "name": "Sara Thomas",
+    "age": 42,
+    "address": {
+        "street": "Chad Spurs",
+        "city": "Jackiestad",
+        "state": "Alaska",
+        "zip": "79553"
+    },
+    "contact": {
+        "phone": "798-573-6223x28256",
+        "servicePhone": "800731709"
+    },
+    "birthday": "1983-01-07",
+    "ip": "223.138.115.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves provide leg finally wind. Issue break owner better suddenly so. Animal true officer painting consider central hold.",
+        "bio": "All carry will. Large particularly similar hot during effort risk. Easy yes enough word capital."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
