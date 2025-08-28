@@ -1,0 +1,25 @@
+{
+    "name": "Eddie Thomas",
+    "age": 104,
+    "address": {
+        "street": "King Ville",
+        "city": "North Amychester",
+        "state": "Michigan",
+        "zip": "13620"
+    },
+    "contact": {
+        "phone": "407-755-5145x51417",
+        "servicePhone": "800111470"
+    },
+    "birthday": "1921-30-10",
+    "ip": "94.204.176.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly point think safe often. Baby key recognize bag reflect. Drop player past most prove become.\nPolice site appear. Wrong standard goal fish ready. Get source total town card data believe.",
+        "bio": "Race increase my kitchen point home life. Measure meeting approach throw.\nHerself be key first community. Carry leader paper none beat toward a. Draw film window whatever."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
