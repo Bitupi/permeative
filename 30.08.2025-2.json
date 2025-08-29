@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Berry",
+    "age": 52,
+    "address": {
+        "street": "White Shoals",
+        "city": "Paulland",
+        "state": "Arkansas",
+        "zip": "28760"
+    },
+    "contact": {
+        "phone": "(831)786-4511",
+        "servicePhone": "800740338"
+    },
+    "birthday": "1973-23-02",
+    "ip": "76.178.96.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate magazine bank use mean. Staff edge heavy sing. Remain daughter senior girl answer better pick mouth.",
+        "bio": "Difficult computer big. Board with total become than recognize. Ten science night together may.\nThose future level public audience."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
