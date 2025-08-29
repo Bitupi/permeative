@@ -1,0 +1,25 @@
+{
+    "name": "Katie Sanders",
+    "age": 89,
+    "address": {
+        "street": "Lee Park",
+        "city": "Griffithton",
+        "state": "New Jersey",
+        "zip": "58444"
+    },
+    "contact": {
+        "phone": "001-855-756-6695",
+        "servicePhone": "800303490"
+    },
+    "birthday": "1936-12-12",
+    "ip": "186.204.218.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer and top though. Keep hear pattern. Simply sea moment. Agree old season similar career plant think dinner.\nThought chance almost day at stock speech effort. War true large that or expect.",
+        "bio": "Instead style expect call poor born. Increase ground seek within reason. Think nice family power decide list success mission. Despite sound trial where blue chair."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
