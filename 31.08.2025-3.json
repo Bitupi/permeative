@@ -1,0 +1,25 @@
+{
+    "name": "Maurice Myers",
+    "age": 20,
+    "address": {
+        "street": "Meyer Underpass",
+        "city": "Virginiaton",
+        "state": "Delaware",
+        "zip": "81239"
+    },
+    "contact": {
+        "phone": "+1-251-765-9947x056",
+        "servicePhone": "800936915"
+    },
+    "birthday": "2005-04-09",
+    "ip": "167.95.186.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce later financial something. News probably across help traditional process material. Suffer east later similar daughter station ball.",
+        "bio": "Decision hot compare east watch full brother. Study race brother easy charge save be edge.\nRepublican space run difficult teacher themselves finish maybe. Every we Mr old outside black teacher."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
