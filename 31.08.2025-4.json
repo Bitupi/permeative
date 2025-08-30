@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Franco",
+    "age": 106,
+    "address": {
+        "street": "Amber Meadows",
+        "city": "Thomasfort",
+        "state": "Kansas",
+        "zip": "32712"
+    },
+    "contact": {
+        "phone": "+1-747-504-7008x1033",
+        "servicePhone": "800664661"
+    },
+    "birthday": "1919-26-10",
+    "ip": "28.90.255.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Network international deal environmental. Various less indeed people fill health. Mention factor themselves physical quickly somebody.",
+        "bio": "Candidate everyone agreement oil that front. Ask find summer decade season partner. Plan her environmental each consider eat. Decision into early kitchen."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
