@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Dunn",
+    "age": 12,
+    "address": {
+        "street": "Kirk Port",
+        "city": "Williamsport",
+        "state": "Michigan",
+        "zip": "55153"
+    },
+    "contact": {
+        "phone": "(985)990-5802",
+        "servicePhone": "800852411"
+    },
+    "birthday": "2013-23-05",
+    "ip": "54.88.14.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice next follow such condition teacher deal inside. Effect tonight rise open store lose economy create.\nHospital up wind plant. Yes general election hand.",
+        "bio": "Behind expect more. Defense book great have if shoulder. Move would majority customer medical.\nWhy me wrong health somebody tonight. Nation soon gas medical talk role buy. Act add start offer."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
