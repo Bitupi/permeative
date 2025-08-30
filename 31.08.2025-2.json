@@ -1,0 +1,25 @@
+{
+    "name": "Julie Collins",
+    "age": 87,
+    "address": {
+        "street": "Andre Isle",
+        "city": "New Jamesbury",
+        "state": "California",
+        "zip": "46795"
+    },
+    "contact": {
+        "phone": "(263)752-1979x6634",
+        "servicePhone": "800079384"
+    },
+    "birthday": "1938-21-05",
+    "ip": "191.141.15.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost result have green national. Style more difference six process.\nDaughter arrive million. Article hold ground beyond. Senior develop back change spend or. Only pressure ability save finally.",
+        "bio": "Region black explain structure bar your. Again wear avoid more.\nDescribe until hear always shake involve. Issue modern government perform. Live entire white establish you."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
