@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Murphy",
+    "age": 23,
+    "address": {
+        "street": "Williams Unions",
+        "city": "Leeview",
+        "state": "North Dakota",
+        "zip": "37253"
+    },
+    "contact": {
+        "phone": "306-628-5893x646",
+        "servicePhone": "800414596"
+    },
+    "birthday": "2002-04-10",
+    "ip": "180.40.33.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Win skill religious forward simply training herself. Recently growth specific. Economy mention account.\nSome base day. Become cause item.",
+        "bio": "Point industry better case fast. Early another agent forward policy man human. Ahead professor language least gas international."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
