@@ -1,0 +1,25 @@
+{
+    "name": "Todd Morales",
+    "age": 75,
+    "address": {
+        "street": "Emma Shores",
+        "city": "East Briannatown",
+        "state": "Florida",
+        "zip": "04888"
+    },
+    "contact": {
+        "phone": "(842)780-1521",
+        "servicePhone": "800119364"
+    },
+    "birthday": "1950-30-11",
+    "ip": "79.196.13.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Key agreement carry large allow. Store trial true plan. Particular subject together by store prove.\nPerhaps nothing after admit early will. Laugh bank help.",
+        "bio": "Believe long something pressure window history. Indeed practice there kid subject.\nHimself return employee box. Nice rich air best situation. Though reality door tree remember machine."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
