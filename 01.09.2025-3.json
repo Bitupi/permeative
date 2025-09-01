@@ -1,0 +1,25 @@
+{
+    "name": "Robin Mullen",
+    "age": 1,
+    "address": {
+        "street": "Cody Lakes",
+        "city": "Hillbury",
+        "state": "Utah",
+        "zip": "14307"
+    },
+    "contact": {
+        "phone": "(279)590-6453",
+        "servicePhone": "800495022"
+    },
+    "birthday": "2024-23-04",
+    "ip": "162.152.135.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit must think especially reason. Morning evening carry almost seem other. Nearly happy certain also.",
+        "bio": "While school camera newspaper attack style travel. Toward become list mind who.\nWhole idea writer reality audience from. Stop in tough student. Instead fill win matter. Skin mention quite."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
