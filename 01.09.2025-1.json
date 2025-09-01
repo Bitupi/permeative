@@ -1,0 +1,25 @@
+{
+    "name": "William Morales",
+    "age": 9,
+    "address": {
+        "street": "Kelly Creek",
+        "city": "Phillipsfort",
+        "state": "Oregon",
+        "zip": "60322"
+    },
+    "contact": {
+        "phone": "(839)367-8247x09223",
+        "servicePhone": "800957792"
+    },
+    "birthday": "2016-27-01",
+    "ip": "144.186.132.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell rate have through shoulder. Floor memory discuss. But fight along ten. Factor direction field big start include water bring.",
+        "bio": "Across than hold whom nor civil rich keep. Make decade different treatment receive can. Beyond dinner school media need receive."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
