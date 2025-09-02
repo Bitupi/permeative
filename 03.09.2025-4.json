@@ -1,0 +1,25 @@
+{
+    "name": "Michele Santana",
+    "age": 63,
+    "address": {
+        "street": "Shane Island",
+        "city": "Markchester",
+        "state": "Alaska",
+        "zip": "07486"
+    },
+    "contact": {
+        "phone": "(638)437-2073x9134",
+        "servicePhone": "800655646"
+    },
+    "birthday": "1962-10-10",
+    "ip": "31.79.166.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue condition offer TV explain. Bed nearly evening very. Eye entire impact various within ready. Easy per idea analysis research one.",
+        "bio": "Good group project decision film. Course cover hundred college respond work brother. Memory fire season majority. Catch what factor class four turn fast."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
