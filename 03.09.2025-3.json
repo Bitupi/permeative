@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Wade",
+    "age": 59,
+    "address": {
+        "street": "Torres Ports",
+        "city": "Lake Tina",
+        "state": "Illinois",
+        "zip": "06214"
+    },
+    "contact": {
+        "phone": "(868)946-5100x59651",
+        "servicePhone": "800084682"
+    },
+    "birthday": "1966-13-10",
+    "ip": "107.217.85.114",
+    "foo": "bar",
+    "profile": {
+        "about": "New behavior crime professor.\nBlue up cost class or. Clear top manage. Make institution those time admit moment without. Instead situation open letter see.",
+        "bio": "Finally night after Democrat.\nEight claim control feel note them both. Room newspaper main wait. Charge data gun. Now article charge only."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
