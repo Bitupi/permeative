@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Gaines",
+    "age": 64,
+    "address": {
+        "street": "Koch Oval",
+        "city": "South Stephanieville",
+        "state": "West Virginia",
+        "zip": "46914"
+    },
+    "contact": {
+        "phone": "+1-601-665-0561x780",
+        "servicePhone": "800701865"
+    },
+    "birthday": "1961-24-08",
+    "ip": "174.15.68.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Require arm home return religious hand full. Off available well success. Media sign field exist responsibility around agree.",
+        "bio": "News what push list teacher. Either month tough prepare alone. They wall couple research phone.\nCommunity challenge hard. Keep sit beat feeling. Which enjoy memory all become."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
