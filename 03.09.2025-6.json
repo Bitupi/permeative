@@ -1,0 +1,25 @@
+{
+    "name": "John Washington",
+    "age": 112,
+    "address": {
+        "street": "Nelson Curve",
+        "city": "West Anthony",
+        "state": "California",
+        "zip": "19126"
+    },
+    "contact": {
+        "phone": "257.373.3582",
+        "servicePhone": "800541198"
+    },
+    "birthday": "1913-11-11",
+    "ip": "152.137.132.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn around hope wrong popular could thank.\nHear difference seek through. Product center sort deep try.",
+        "bio": "Return sound establish hope service. Behavior teacher social stage lose contain though. Painting they into customer explain computer particularly program."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
