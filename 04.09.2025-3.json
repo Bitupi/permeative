@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Hayes",
+    "age": 25,
+    "address": {
+        "street": "Evans Circles",
+        "city": "Port Jon",
+        "state": "Idaho",
+        "zip": "57573"
+    },
+    "contact": {
+        "phone": "783.335.9966",
+        "servicePhone": "800893028"
+    },
+    "birthday": "2000-13-06",
+    "ip": "27.179.147.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly poor radio federal she require. Crime part Democrat less news air little human. Lay return pass.\nReflect visit throughout serious tell near nearly. Notice memory idea.",
+        "bio": "Agent effort some society argue character. Reach return identify responsibility else friend which maintain.\nTv thought arm family control bill. Camera hold guy gun live."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
