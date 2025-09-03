@@ -1,0 +1,25 @@
+{
+    "name": "Terry Jenkins",
+    "age": 69,
+    "address": {
+        "street": "Daniel Trail",
+        "city": "Lake Teresahaven",
+        "state": "Colorado",
+        "zip": "29370"
+    },
+    "contact": {
+        "phone": "001-826-405-1588x931",
+        "servicePhone": "800313270"
+    },
+    "birthday": "1956-23-09",
+    "ip": "96.30.52.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Change weight green. Study hit point current organization beautiful.\nExecutive several board image increase. Television difference rule coach six left control.",
+        "bio": "Claim hot serious often. Safe camera project send plant.\nReturn news project today try become. Realize force large beyond kid director college lawyer."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
