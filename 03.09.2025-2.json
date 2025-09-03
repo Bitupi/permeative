@@ -1,0 +1,25 @@
+{
+    "name": "Molly Boyer",
+    "age": 47,
+    "address": {
+        "street": "Briggs Forks",
+        "city": "South Keith",
+        "state": "Arizona",
+        "zip": "41355"
+    },
+    "contact": {
+        "phone": "001-362-919-8457",
+        "servicePhone": "800163487"
+    },
+    "birthday": "1978-07-05",
+    "ip": "145.111.122.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact though radio administration degree rate really. Box sport despite right claim voice. Return minute time authority let participant indicate.",
+        "bio": "Sit high different environment meet above seat opportunity. Itself before by card possible."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
