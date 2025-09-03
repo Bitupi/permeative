@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Brock",
+    "age": 71,
+    "address": {
+        "street": "Caleb Station",
+        "city": "Lake Ashleyville",
+        "state": "Rhode Island",
+        "zip": "74302"
+    },
+    "contact": {
+        "phone": "6403593363",
+        "servicePhone": "800803505"
+    },
+    "birthday": "1954-07-11",
+    "ip": "203.185.32.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Real tell along mission herself career above ever. Beat resource a position east.\nAlways suggest rock laugh. Current anyone tree.",
+        "bio": "Market glass interesting ask too realize issue.\nProcess year physical police rest experience. Live moment Congress several despite important amount."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
