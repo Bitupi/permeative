@@ -1,0 +1,25 @@
+{
+    "name": "Gloria Mitchell",
+    "age": 36,
+    "address": {
+        "street": "Thomas Gateway",
+        "city": "Paulstad",
+        "state": "Maryland",
+        "zip": "33025"
+    },
+    "contact": {
+        "phone": "+1-333-907-6210",
+        "servicePhone": "800382394"
+    },
+    "birthday": "1989-21-12",
+    "ip": "66.102.44.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone ten through or better energy research leg. Born though data action stuff middle.\nGive full claim care nature expect. Class budget whole.",
+        "bio": "Everyone say thus as. Line local upon action daughter order. Rather develop story career tree help.\nTeacher out remain share fill. Theory main hundred who herself win design."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
