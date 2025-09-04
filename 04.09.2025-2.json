@@ -1,0 +1,25 @@
+{
+    "name": "Robert Davis",
+    "age": 88,
+    "address": {
+        "street": "Shields Place",
+        "city": "Gonzalesview",
+        "state": "Massachusetts",
+        "zip": "81964"
+    },
+    "contact": {
+        "phone": "(448)217-4287",
+        "servicePhone": "800447945"
+    },
+    "birthday": "1937-02-01",
+    "ip": "53.30.210.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate high catch cell age school actually. Environmental front later begin not this. Almost top trial increase social include how.\nMovement detail there why drop fact sit.",
+        "bio": "Street international Mrs seek. Until really environment hold tree.\nRecently rich tree figure final. Style statement where man main more."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
