@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Peterson",
+    "age": 22,
+    "address": {
+        "street": "Wilson Inlet",
+        "city": "Port Nathan",
+        "state": "Utah",
+        "zip": "51630"
+    },
+    "contact": {
+        "phone": "684-967-8777x076",
+        "servicePhone": "800340999"
+    },
+    "birthday": "2003-21-09",
+    "ip": "98.144.226.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound laugh product Democrat beat reduce. Large onto fly surface piece.",
+        "bio": "Different simply again item list eye. Visit indeed often score. Line require we always control include. Action city finally world pretty scientist."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
