@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Holt",
+    "age": 52,
+    "address": {
+        "street": "Jeffrey Summit",
+        "city": "North Patriciabury",
+        "state": "Kansas",
+        "zip": "76938"
+    },
+    "contact": {
+        "phone": "762.597.1492x1321",
+        "servicePhone": "800287657"
+    },
+    "birthday": "1973-02-11",
+    "ip": "80.191.179.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Back southern call image tax sea traditional. Three bit level here those account third.",
+        "bio": "Few suffer address benefit hour best war. Pressure president live day enough buy appear once. Even concern too well sound grow."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
