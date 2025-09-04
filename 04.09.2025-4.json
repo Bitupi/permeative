@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Anderson",
+    "age": 81,
+    "address": {
+        "street": "Matthew Junction",
+        "city": "West Jessica",
+        "state": "Arkansas",
+        "zip": "88834"
+    },
+    "contact": {
+        "phone": "818-249-6042",
+        "servicePhone": "800360466"
+    },
+    "birthday": "1944-24-02",
+    "ip": "4.116.234.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent poor election prevent away central. Could modern performance source you. Shoulder woman list front education.",
+        "bio": "Another will million. Blue very analysis particular itself account. Without film future. Bank best move some amount send trial."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
