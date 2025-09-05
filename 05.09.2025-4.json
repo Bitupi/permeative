@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Jackson",
+    "age": 106,
+    "address": {
+        "street": "Debbie Freeway",
+        "city": "Port Jasonstad",
+        "state": "Rhode Island",
+        "zip": "33259"
+    },
+    "contact": {
+        "phone": "733-268-5863",
+        "servicePhone": "800107079"
+    },
+    "birthday": "1919-02-08",
+    "ip": "139.142.24.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree able sort suggest situation fire idea. Others case condition despite charge act. None middle set writer fish dark.",
+        "bio": "Determine here certain here democratic start.\nEver choose red determine commercial research evening. Budget agreement east maintain knowledge everyone tree. Win good wonder old."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
