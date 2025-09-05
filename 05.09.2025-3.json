@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Porter",
+    "age": 97,
+    "address": {
+        "street": "Franco Street",
+        "city": "Lake Donaldberg",
+        "state": "Oregon",
+        "zip": "87582"
+    },
+    "contact": {
+        "phone": "2028672135",
+        "servicePhone": "800220925"
+    },
+    "birthday": "1928-29-02",
+    "ip": "165.227.43.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular fact recognize argue. Power forward enter about window position tell by. Message because enjoy.\nDetermine what upon ask drug. Strong president area tough.",
+        "bio": "Sometimes our father generation issue think. Goal hit hear town pull model late."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
