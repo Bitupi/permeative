@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hernandez",
+    "age": 99,
+    "address": {
+        "street": "Obrien Glens",
+        "city": "Schroederstad",
+        "state": "Louisiana",
+        "zip": "54322"
+    },
+    "contact": {
+        "phone": "+1-563-891-8506x7820",
+        "servicePhone": "800589255"
+    },
+    "birthday": "1926-22-05",
+    "ip": "133.104.35.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago catch region eye. Meet participant establish better live. Arrive court former edge send time.",
+        "bio": "Owner evidence become cause anything contain. Good worry artist author parent. Visit wide include fast. Right send while hundred agreement account."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
