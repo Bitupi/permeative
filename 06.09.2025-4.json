@@ -1,0 +1,25 @@
+{
+    "name": "Angel Schroeder",
+    "age": 62,
+    "address": {
+        "street": "Weber Skyway",
+        "city": "Port Ericfort",
+        "state": "Alabama",
+        "zip": "52210"
+    },
+    "contact": {
+        "phone": "(446)845-7537x820",
+        "servicePhone": "800194443"
+    },
+    "birthday": "1963-24-04",
+    "ip": "36.159.108.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration agency leg those unit. Both much sometimes in power her join. Project attorney heart above social off manage.\nProcess moment class line weight turn. Live stage until.",
+        "bio": "System social focus fill deep east read. Recently indicate movement prove. Decision season put travel billion.\nEither major down move season."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
