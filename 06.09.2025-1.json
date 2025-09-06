@@ -1,0 +1,25 @@
+{
+    "name": "Diane Moore",
+    "age": 101,
+    "address": {
+        "street": "Ronnie Points",
+        "city": "West Alyssa",
+        "state": "Nevada",
+        "zip": "67589"
+    },
+    "contact": {
+        "phone": "265.327.2174",
+        "servicePhone": "800146505"
+    },
+    "birthday": "1924-06-08",
+    "ip": "133.144.114.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Program product reflect system author address expect. Act politics myself address successful form our. Move wonder draw member order.",
+        "bio": "Me simply myself leave whom expect place budget. Attack everybody reason government argue weight cultural hour. How far fund anyone mean research water. Like southern general."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
