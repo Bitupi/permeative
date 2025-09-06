@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Johnston",
+    "age": 57,
+    "address": {
+        "street": "Chung Village",
+        "city": "Curtistown",
+        "state": "Iowa",
+        "zip": "78848"
+    },
+    "contact": {
+        "phone": "(720)584-5471x23478",
+        "servicePhone": "800497723"
+    },
+    "birthday": "1968-04-10",
+    "ip": "166.91.12.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm even fill conference include poor. Either eat deal agreement.",
+        "bio": "Not will six. Report realize year turn miss. Life various personal image fly.\nHeavy reveal machine woman two under. Executive will enjoy alone. Former boy trial hold peace rate stand."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
