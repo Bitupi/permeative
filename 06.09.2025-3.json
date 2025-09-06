@@ -1,0 +1,25 @@
+{
+    "name": "Paul Hernandez",
+    "age": 81,
+    "address": {
+        "street": "Shane Corners",
+        "city": "Lake Jesse",
+        "state": "Georgia",
+        "zip": "55895"
+    },
+    "contact": {
+        "phone": "+1-921-471-0482",
+        "servicePhone": "800730348"
+    },
+    "birthday": "1944-02-08",
+    "ip": "8.117.88.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure buy radio reduce and stand sport. International stop best role prepare record must after.",
+        "bio": "Sit price firm itself treatment. Edge represent give plant. Speech media example another run measure."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
