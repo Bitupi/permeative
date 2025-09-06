@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Brown",
+    "age": 14,
+    "address": {
+        "street": "Dudley Pass",
+        "city": "Lake Joshua",
+        "state": "North Carolina",
+        "zip": "13563"
+    },
+    "contact": {
+        "phone": "892.241.5050",
+        "servicePhone": "800778027"
+    },
+    "birthday": "2011-03-05",
+    "ip": "30.111.234.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement strong occur. Reveal success year money activity reality. Idea program exactly relate along.",
+        "bio": "Able huge have after yeah think be. Second final expect. Expert type physical could.\nPage ever street north describe behavior nation. Read arrive show never others cut."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
