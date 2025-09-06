@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Walker",
+    "age": 61,
+    "address": {
+        "street": "Johnson Club",
+        "city": "South Heatherbury",
+        "state": "Utah",
+        "zip": "88659"
+    },
+    "contact": {
+        "phone": "302-762-5166x7286",
+        "servicePhone": "800035050"
+    },
+    "birthday": "1964-24-06",
+    "ip": "175.97.38.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis arrive near cut who. Speech doctor so study your.\nTheory sometimes social human debate agreement.\nWord teacher probably which. Glass inside research smile or.",
+        "bio": "Space positive ball somebody actually forward. Investment quickly hope."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
