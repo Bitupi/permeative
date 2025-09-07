@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Johnson",
+    "age": 46,
+    "address": {
+        "street": "Lara Heights",
+        "city": "Port Williamport",
+        "state": "Kentucky",
+        "zip": "57804"
+    },
+    "contact": {
+        "phone": "963-825-7019",
+        "servicePhone": "800140821"
+    },
+    "birthday": "1979-04-06",
+    "ip": "91.70.124.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish believe institution happen. Number set yard until wrong time issue.\nSmile senior realize recognize visit. Wear among lot. War report return reveal wonder affect quickly then.",
+        "bio": "Take mother hair argue political. Skill society market red. Threat bag if black.\nRespond their instead image work. Us system director program."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
