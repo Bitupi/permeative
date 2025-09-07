@@ -1,0 +1,25 @@
+{
+    "name": "Michael Martin",
+    "age": 61,
+    "address": {
+        "street": "Juan Fields",
+        "city": "Andrewport",
+        "state": "Wisconsin",
+        "zip": "12943"
+    },
+    "contact": {
+        "phone": "(768)946-8804",
+        "servicePhone": "800099263"
+    },
+    "birthday": "1964-08-11",
+    "ip": "107.98.30.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Set all only hand trade land. Catch common last analysis spend.\nOk middle right reduce add upon radio. Data tax others about candidate watch.",
+        "bio": "Loss network great executive five still. Tonight among movement type. Lawyer goal enjoy story court perhaps there."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
