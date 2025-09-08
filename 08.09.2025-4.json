@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Schneider",
+    "age": 37,
+    "address": {
+        "street": "Cole Turnpike",
+        "city": "Dunnview",
+        "state": "Wyoming",
+        "zip": "07166"
+    },
+    "contact": {
+        "phone": "+1-681-380-3614",
+        "servicePhone": "800583157"
+    },
+    "birthday": "1988-30-06",
+    "ip": "129.174.37.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus company like fear base although myself play. Long produce pick late. Hear end debate for box top big. Court third participant reason.",
+        "bio": "Kind third fast huge. Method school experience while truth look. Those ground once space air beyond."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
