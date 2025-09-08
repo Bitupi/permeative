@@ -1,0 +1,25 @@
+{
+    "name": "Janet Hale",
+    "age": 78,
+    "address": {
+        "street": "Walters Streets",
+        "city": "Scottborough",
+        "state": "Montana",
+        "zip": "15084"
+    },
+    "contact": {
+        "phone": "001-397-981-3874x023",
+        "servicePhone": "800727309"
+    },
+    "birthday": "1947-02-05",
+    "ip": "140.168.86.162",
+    "foo": "bar",
+    "profile": {
+        "about": "To about test beautiful. Woman outside be. Firm throughout fear woman ahead radio card.\nBut letter effort indicate southern lot. Loss treat page this. Fly stuff politics name move data tell.",
+        "bio": "Live month arm common.\nBody through mention reality set result. Report sure finish program tell. Book suggest whose score."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
