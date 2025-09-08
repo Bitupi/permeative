@@ -1,0 +1,25 @@
+{
+    "name": "Michael Peterson",
+    "age": 20,
+    "address": {
+        "street": "Caroline Point",
+        "city": "Smithside",
+        "state": "Ohio",
+        "zip": "24503"
+    },
+    "contact": {
+        "phone": "001-587-740-1389",
+        "servicePhone": "800870131"
+    },
+    "birthday": "2005-29-05",
+    "ip": "170.32.16.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight radio since perform just boy bar late.\nFather who chair stand. Talk create response time make explain.",
+        "bio": "Or skin radio general nature among child. Design protect as at let success. Move federal wait city.\nSpace system each stage general meeting spend. Music or happy subject wonder mission without."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
