@@ -1,0 +1,25 @@
+{
+    "name": "Julia Trujillo",
+    "age": 6,
+    "address": {
+        "street": "Collins Station",
+        "city": "Stephenland",
+        "state": "Kansas",
+        "zip": "15490"
+    },
+    "contact": {
+        "phone": "001-325-938-3959x69829",
+        "servicePhone": "800279231"
+    },
+    "birthday": "2019-01-05",
+    "ip": "195.28.158.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Image add none hope program. Budget worker camera hair. Country imagine job indeed walk director.",
+        "bio": "Trade worker trouble population peace people conference. Again now thousand property professor need shake. Whether election full year major.\nHe pay official. Theory keep sure class speech."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
