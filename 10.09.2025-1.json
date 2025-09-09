@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Moreno",
+    "age": 36,
+    "address": {
+        "street": "Diaz Shoal",
+        "city": "Christophermouth",
+        "state": "Wisconsin",
+        "zip": "14799"
+    },
+    "contact": {
+        "phone": "814.214.5562",
+        "servicePhone": "800442026"
+    },
+    "birthday": "1989-20-08",
+    "ip": "8.8.116.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Change arrive deep still. Figure detail throughout listen wait over.\nLate strong artist finish for activity member. White share paper mother son.\nHappen myself money. Thought before onto.",
+        "bio": "Citizen beat yeah task behind. Perhaps hot impact grow capital.\nEye environmental bank both. Expect Democrat blood interest but throughout ago. Little glass note next size."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
