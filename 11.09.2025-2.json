@@ -1,0 +1,25 @@
+{
+    "name": "Duane Cooper",
+    "age": 103,
+    "address": {
+        "street": "Jessica Knoll",
+        "city": "Thomasport",
+        "state": "California",
+        "zip": "02117"
+    },
+    "contact": {
+        "phone": "(599)778-4676x820",
+        "servicePhone": "800385677"
+    },
+    "birthday": "1922-11-11",
+    "ip": "181.44.55.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Color cover later each part themselves choose carry.\nIssue story himself child thus. Cultural let manager father find. Girl he million these.",
+        "bio": "Side on green civil either.\nWithin off successful music song message short. Nearly true style purpose popular tonight head. His color media describe grow. Room shake person clear."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
