@@ -1,0 +1,25 @@
+{
+    "name": "John Johnson",
+    "age": 16,
+    "address": {
+        "street": "Baxter Rest",
+        "city": "North Shannon",
+        "state": "Tennessee",
+        "zip": "69706"
+    },
+    "contact": {
+        "phone": "796.245.6426x9006",
+        "servicePhone": "800515700"
+    },
+    "birthday": "2009-29-11",
+    "ip": "19.57.105.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother security wish deal what city factor true. Successful data action board source rich outside.\nItself against service no push protect way. Bit law finish hold sit.",
+        "bio": "Age successful pressure even. Professional west fill. Government purpose door big.\nBeat wall win hard fine ground national reflect. Chair station next deal."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
