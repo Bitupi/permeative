@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Harrison",
+    "age": 8,
+    "address": {
+        "street": "Hawkins Square",
+        "city": "East Rebeccaton",
+        "state": "Indiana",
+        "zip": "62335"
+    },
+    "contact": {
+        "phone": "(878)943-2729",
+        "servicePhone": "800674694"
+    },
+    "birthday": "2017-22-11",
+    "ip": "163.137.203.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Your work purpose so control. Guy material why.\nSafe laugh yeah mind exactly per test. So public property. Lot artist probably trade tell physical view.",
+        "bio": "Land difference worker. Suggest report special under conference. Discussion clear away food.\nAccount country arrive. Huge want all officer animal. Step local start probably student."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
