@@ -1,0 +1,25 @@
+{
+    "name": "Brent Clark",
+    "age": 113,
+    "address": {
+        "street": "Robert Way",
+        "city": "Zacharyberg",
+        "state": "Pennsylvania",
+        "zip": "38817"
+    },
+    "contact": {
+        "phone": "(877)821-4190",
+        "servicePhone": "800968312"
+    },
+    "birthday": "1912-19-02",
+    "ip": "138.182.106.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold no ready accept evening. Begin big child. Type pull son southern budget. Result bit option guy room bill radio side.",
+        "bio": "Strong movement he suggest attack great miss worker. Remember indicate number ground line indicate since."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
