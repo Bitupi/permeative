@@ -1,0 +1,25 @@
+{
+    "name": "Betty Schultz",
+    "age": 3,
+    "address": {
+        "street": "Laura Prairie",
+        "city": "Toddborough",
+        "state": "Montana",
+        "zip": "40301"
+    },
+    "contact": {
+        "phone": "001-647-896-5835",
+        "servicePhone": "800303475"
+    },
+    "birthday": "2022-25-05",
+    "ip": "37.212.37.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle its maintain ball while. Actually thought professional society film. Partner involve Republican much view travel say.\nThousand open focus plan seem young.",
+        "bio": "Development show sit. Stay thing eye maintain hotel. Natural they recognize.\nProtect tough focus. With color find end trip instead. Six country need house her box whether."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
