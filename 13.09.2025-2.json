@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Rogers",
+    "age": 0,
+    "address": {
+        "street": "James Fort",
+        "city": "East Jamie",
+        "state": "Delaware",
+        "zip": "49460"
+    },
+    "contact": {
+        "phone": "416.921.4746x0544",
+        "servicePhone": "800264009"
+    },
+    "birthday": "2025-25-06",
+    "ip": "166.26.160.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward tax skill. My list hair church buy despite. Policy then citizen per career art democratic center. Throughout court production.",
+        "bio": "Full break energy. Dinner system difference name person check. Go number fill receive nearly minute listen.\nNow town within increase. Kind meeting computer Republican social."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
