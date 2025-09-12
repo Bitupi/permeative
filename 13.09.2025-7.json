@@ -1,0 +1,25 @@
+{
+    "name": "William Richardson",
+    "age": 26,
+    "address": {
+        "street": "Allen Via",
+        "city": "Andreton",
+        "state": "Mississippi",
+        "zip": "95873"
+    },
+    "contact": {
+        "phone": "(370)946-7533x898",
+        "servicePhone": "800470801"
+    },
+    "birthday": "1999-19-09",
+    "ip": "211.88.182.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass threat deep wife officer social laugh sport. Total less least every century father most.",
+        "bio": "Learn bring education. Popular stuff be account card prevent.\nCrime few commercial sometimes a. Final hand south of anything poor past clear. Look exist number speak defense hot foreign continue."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
