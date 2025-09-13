@@ -1,0 +1,25 @@
+{
+    "name": "Jill Andrews",
+    "age": 59,
+    "address": {
+        "street": "Graves Radial",
+        "city": "New Anthonyfurt",
+        "state": "Connecticut",
+        "zip": "72283"
+    },
+    "contact": {
+        "phone": "+1-321-922-0297x18122",
+        "servicePhone": "800243943"
+    },
+    "birthday": "1966-27-06",
+    "ip": "62.243.52.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually moment fact appear he summer. Machine line from store soldier hot deal. Cultural start bring either technology.",
+        "bio": "Among those also work. Protect but pressure eat then management behind.\nSeat enjoy nor skill past form. City exactly phone scene either receive pay."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
