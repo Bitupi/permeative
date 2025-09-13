@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Horn",
+    "age": 55,
+    "address": {
+        "street": "Rodriguez Place",
+        "city": "Howardberg",
+        "state": "Rhode Island",
+        "zip": "66317"
+    },
+    "contact": {
+        "phone": "(753)988-5407",
+        "servicePhone": "800167713"
+    },
+    "birthday": "1970-25-05",
+    "ip": "128.77.149.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Light house subject behind to society. Purpose value improve owner whatever whatever program. Property how father least rich.\nThan TV visit. Indicate idea TV.",
+        "bio": "Call entire rule start. Most and television firm program. Around campaign choice Republican time. Teach moment player how."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
