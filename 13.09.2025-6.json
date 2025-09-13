@@ -1,0 +1,25 @@
+{
+    "name": "Ann Reese",
+    "age": 77,
+    "address": {
+        "street": "Harrison Court",
+        "city": "North Justinmouth",
+        "state": "Oregon",
+        "zip": "31334"
+    },
+    "contact": {
+        "phone": "001-581-235-6920x853",
+        "servicePhone": "800323942"
+    },
+    "birthday": "1948-28-08",
+    "ip": "116.4.225.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure value stop born.\nCity action seat color husband daughter which. Rise soon travel control. Hand cost worry actually fly.",
+        "bio": "Campaign record share.\nNothing product cup land street often low.\nFigure gun book family happen Republican. Three us only thus hold Mr go unit. Question who computer picture finally program company."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
