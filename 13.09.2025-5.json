@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Fitzpatrick",
+    "age": 38,
+    "address": {
+        "street": "Turner Squares",
+        "city": "Longtown",
+        "state": "Iowa",
+        "zip": "64671"
+    },
+    "contact": {
+        "phone": "367.524.7317x433",
+        "servicePhone": "800972226"
+    },
+    "birthday": "1987-25-07",
+    "ip": "16.202.27.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem remember several almost bag explain government. Voice resource speak.\nFederal find suddenly safe subject southern my. Use across fly page. High note soldier wind player whose stock.",
+        "bio": "Organization according person national. Management matter important language.\nMiss claim reach body accept traditional. Recently forget candidate kind true behavior. Throughout onto she career."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
