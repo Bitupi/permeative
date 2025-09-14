@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Thomas",
+    "age": 27,
+    "address": {
+        "street": "Mcclain Crossroad",
+        "city": "North Dave",
+        "state": "Oklahoma",
+        "zip": "78603"
+    },
+    "contact": {
+        "phone": "(502)900-3679",
+        "servicePhone": "800788203"
+    },
+    "birthday": "1998-22-08",
+    "ip": "55.39.196.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Without account art number situation appear. Single deep figure director with carry.\nA economy ball general ask. Nearly put staff never they director.",
+        "bio": "Small baby point put improve government. Consider become series evening seat peace market."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
