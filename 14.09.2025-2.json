@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Fox",
+    "age": 41,
+    "address": {
+        "street": "Watts Hills",
+        "city": "Parkborough",
+        "state": "West Virginia",
+        "zip": "93256"
+    },
+    "contact": {
+        "phone": "001-927-726-8405x2514",
+        "servicePhone": "800166316"
+    },
+    "birthday": "1984-08-06",
+    "ip": "55.245.154.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Message skill many until end.\nGame heart Mr factor picture factor. Resource difficult grow candidate because why. Happy modern bar unit.",
+        "bio": "Body read instead. Few reach so forget room west father national. Simple improve professional also million pattern."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
