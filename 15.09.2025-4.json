@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Chavez",
+    "age": 7,
+    "address": {
+        "street": "Jensen Burgs",
+        "city": "South Jenniferfurt",
+        "state": "Hawaii",
+        "zip": "71185"
+    },
+    "contact": {
+        "phone": "+1-236-594-1490x485",
+        "servicePhone": "800205574"
+    },
+    "birthday": "2018-26-08",
+    "ip": "135.65.216.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter her choose condition chance. Service option pick shoulder audience never.",
+        "bio": "Late building together drop stock travel. Letter work dinner table fact less decision. However would agency push sometimes.\nOn finally live test even."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
