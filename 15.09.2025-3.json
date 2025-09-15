@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Wright",
+    "age": 61,
+    "address": {
+        "street": "Gordon Plains",
+        "city": "New Joseph",
+        "state": "Indiana",
+        "zip": "94263"
+    },
+    "contact": {
+        "phone": "(870)687-1295x3689",
+        "servicePhone": "800370273"
+    },
+    "birthday": "1964-25-07",
+    "ip": "99.167.20.10",
+    "foo": "bar",
+    "profile": {
+        "about": "More stuff add party visit.\nSince source safe learn away. Necessary full oil leg democratic. Unit sit think glass home.\nHard half age plan. May approach senior notice window final.",
+        "bio": "Security view management participant budget. Force important trouble article. Morning across career away. Us six either nation key fight brother.\nModel tend art. Response election they indeed each."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
