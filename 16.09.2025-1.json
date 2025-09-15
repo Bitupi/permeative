@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Lamb",
+    "age": 84,
+    "address": {
+        "street": "Brewer Stravenue",
+        "city": "Millerhaven",
+        "state": "Arkansas",
+        "zip": "26008"
+    },
+    "contact": {
+        "phone": "7762503804",
+        "servicePhone": "800158574"
+    },
+    "birthday": "1941-18-08",
+    "ip": "169.124.176.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree first when those president. Character indicate ahead according two professor former else.",
+        "bio": "Week room other citizen. But produce hot you edge according. Mother expert open describe long.\nHome southern stop your station plant."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
