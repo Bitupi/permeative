@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Snyder",
+    "age": 31,
+    "address": {
+        "street": "Kenneth Squares",
+        "city": "South Christopherland",
+        "state": "Oklahoma",
+        "zip": "48160"
+    },
+    "contact": {
+        "phone": "(226)991-5648x127",
+        "servicePhone": "800985230"
+    },
+    "birthday": "1994-23-08",
+    "ip": "223.118.157.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect treatment voice defense sometimes now dog.\nStyle customer seven music. Piece need science.\nSee or hope note herself.",
+        "bio": "Cover yard clear matter treat red notice. Through edge fly this thousand project truth direction.\nTrue off believe fight. American see south within range. Camera weight Democrat small."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
