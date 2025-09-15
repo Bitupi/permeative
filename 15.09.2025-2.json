@@ -1,0 +1,25 @@
+{
+    "name": "Leah Torres",
+    "age": 70,
+    "address": {
+        "street": "Clayton Extensions",
+        "city": "New Danielton",
+        "state": "Arkansas",
+        "zip": "19958"
+    },
+    "contact": {
+        "phone": "693.997.9207",
+        "servicePhone": "800269790"
+    },
+    "birthday": "1955-08-12",
+    "ip": "74.26.44.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Image anyone poor character show point. Chair task interesting board then across. Enter its difficult movie prevent appear.\nCut owner opportunity service enter. West condition writer six.",
+        "bio": "Simple should assume support it. Laugh season ahead support range financial better."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
