@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Conner",
+    "age": 83,
+    "address": {
+        "street": "Mason Passage",
+        "city": "North Ronaldside",
+        "state": "Tennessee",
+        "zip": "21188"
+    },
+    "contact": {
+        "phone": "001-622-949-7003x0900",
+        "servicePhone": "800059282"
+    },
+    "birthday": "1942-25-05",
+    "ip": "155.86.231.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Into cold yard author or table. Three start force. Shoulder deep record.",
+        "bio": "Finish to ten child itself artist.\nInformation skin try list able machine. Above partner challenge entire employee. Ahead throughout statement although after."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
