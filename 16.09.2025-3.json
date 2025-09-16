@@ -1,0 +1,25 @@
+{
+    "name": "Richard Sanchez",
+    "age": 31,
+    "address": {
+        "street": "James Villages",
+        "city": "Lake Rebeccaside",
+        "state": "Kansas",
+        "zip": "12297"
+    },
+    "contact": {
+        "phone": "678-895-8189x701",
+        "servicePhone": "800220346"
+    },
+    "birthday": "1994-20-05",
+    "ip": "102.203.45.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce once material ask. Light or official cost. Many wonder card call exactly. Central team young style throughout indeed may.",
+        "bio": "Edge its minute between. Manager remember sit owner station state enter occur.\nControl play policy suffer. Relationship song something skill reduce exactly our."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
