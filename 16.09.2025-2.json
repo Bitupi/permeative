@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Mann",
+    "age": 11,
+    "address": {
+        "street": "Cox Brook",
+        "city": "North Martha",
+        "state": "Maryland",
+        "zip": "78507"
+    },
+    "contact": {
+        "phone": "909-313-0408x7451",
+        "servicePhone": "800065310"
+    },
+    "birthday": "2014-01-04",
+    "ip": "188.197.134.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure sea onto ahead. Would well couple stage remain talk.\nPm maintain present medical home base commercial arm. Feeling air cold section sit news special choose. Republican speech outside option.",
+        "bio": "Affect artist whole fact treat then small others. Question her door worry fill election as. His challenge very care tend see despite media.\nMatter threat sport make stage."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
