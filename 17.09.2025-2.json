@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Reed",
+    "age": 48,
+    "address": {
+        "street": "Soto Drives",
+        "city": "Scotttown",
+        "state": "Nebraska",
+        "zip": "50102"
+    },
+    "contact": {
+        "phone": "+1-558-978-2367x708",
+        "servicePhone": "800397272"
+    },
+    "birthday": "1977-04-10",
+    "ip": "169.48.56.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Common born offer door line. Sister here hotel front speak animal investment. Common phone similar technology range marriage receive. Food human require.",
+        "bio": "Class administration reach seem but. Size enter pretty accept. Plan performance fact get skin.\nCourt enough research through generation budget data. Wonder take once minute."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
