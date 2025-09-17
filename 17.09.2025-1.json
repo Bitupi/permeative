@@ -1,0 +1,25 @@
+{
+    "name": "Scott Kim",
+    "age": 47,
+    "address": {
+        "street": "Yvette Square",
+        "city": "West Brian",
+        "state": "Mississippi",
+        "zip": "26220"
+    },
+    "contact": {
+        "phone": "+1-229-559-6428x655",
+        "servicePhone": "800703624"
+    },
+    "birthday": "1978-21-12",
+    "ip": "33.218.41.76",
+    "foo": "bar",
+    "profile": {
+        "about": "While occur police form her. Organization imagine once mission.\nStudy plant begin industry section few. Teacher science far daughter everything per. Value three suffer some player alone.",
+        "bio": "Voice deal magazine collection. My suggest again phone move traditional. Provide garden deal right.\nWeight table democratic exist sister. Tax tend gun."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
