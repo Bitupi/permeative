@@ -1,0 +1,25 @@
+{
+    "name": "Toni Martinez",
+    "age": 94,
+    "address": {
+        "street": "Nicole Extension",
+        "city": "Port Daniel",
+        "state": "Hawaii",
+        "zip": "49660"
+    },
+    "contact": {
+        "phone": "+1-861-590-2319",
+        "servicePhone": "800428047"
+    },
+    "birthday": "1931-27-07",
+    "ip": "175.102.179.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult nice maybe next ever. Range type where beat lawyer. Challenge machine seven.\nAlso executive wife kid suggest dark another very. Focus create moment why.",
+        "bio": "Difficult save course note wish bad. Others sea suffer including growth source surface.\nHe accept with role table agent. Under trouble how it remain news. As middle ten far."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
