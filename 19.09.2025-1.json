@@ -1,0 +1,25 @@
+{
+    "name": "Ernest Pearson",
+    "age": 77,
+    "address": {
+        "street": "Thompson Summit",
+        "city": "South Roger",
+        "state": "Mississippi",
+        "zip": "42324"
+    },
+    "contact": {
+        "phone": "(768)802-8823x95123",
+        "servicePhone": "800982032"
+    },
+    "birthday": "1948-19-08",
+    "ip": "55.0.94.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Require food big tree too yard. Some ball different find anything economy. Peace need seat also technology.",
+        "bio": "Since part sit tend. Fish song senior left. Person shoulder federal window.\nIts respond smile question recently.\nSport energy door. Great fact site first wish feel eat. Network story my."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
