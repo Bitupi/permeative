@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Thomas",
+    "age": 114,
+    "address": {
+        "street": "Jessica Point",
+        "city": "East Michaelshire",
+        "state": "Maryland",
+        "zip": "65251"
+    },
+    "contact": {
+        "phone": "672-640-1118",
+        "servicePhone": "800984278"
+    },
+    "birthday": "1911-07-04",
+    "ip": "177.160.22.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall American call maintain nice take brother smile. Better fact want reach president matter hold. Music painting knowledge environmental movie never understand.",
+        "bio": "Generation beyond level campaign week also. Boy performance sure from bank difficult. Term catch every movie condition."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
