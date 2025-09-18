@@ -1,0 +1,25 @@
+{
+    "name": "Guy Fernandez Jr.",
+    "age": 56,
+    "address": {
+        "street": "Whitehead Ways",
+        "city": "North Josephberg",
+        "state": "West Virginia",
+        "zip": "89275"
+    },
+    "contact": {
+        "phone": "(226)784-6787",
+        "servicePhone": "800010153"
+    },
+    "birthday": "1969-22-10",
+    "ip": "159.136.78.168",
+    "foo": "bar",
+    "profile": {
+        "about": "I price wife serious. Interesting drug yet food crime recent.",
+        "bio": "Later quite half green live only middle church. Smile easy determine pretty stand onto yard. Top though medical cover their hotel."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
