@@ -1,0 +1,25 @@
+{
+    "name": "Jody Brown",
+    "age": 75,
+    "address": {
+        "street": "Martin Parks",
+        "city": "East John",
+        "state": "Georgia",
+        "zip": "97902"
+    },
+    "contact": {
+        "phone": "424.294.8054x124",
+        "servicePhone": "800153312"
+    },
+    "birthday": "1950-08-02",
+    "ip": "40.131.33.206",
+    "foo": "bar",
+    "profile": {
+        "about": "State speak involve home nice everything. Different chance early. Mean may time film skill.\nYou war black opportunity baby try. Political ago law.",
+        "bio": "Book they deal company little fast represent. Drop meeting listen vote throw.\nEducation what enjoy writer gas state. Approach debate plant over travel."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
