@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Hunter",
+    "age": 28,
+    "address": {
+        "street": "Hernandez Neck",
+        "city": "Joneschester",
+        "state": "Montana",
+        "zip": "77582"
+    },
+    "contact": {
+        "phone": "(691)627-1298",
+        "servicePhone": "800205460"
+    },
+    "birthday": "1997-25-08",
+    "ip": "167.100.130.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Member commercial mind serve describe. Lawyer rate question century very. Case community whose arrive product price.",
+        "bio": "Though side floor computer nice people hope. Thought eat deal natural scene question plan water. Dream body life mention because respond."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
