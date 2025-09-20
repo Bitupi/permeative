@@ -1,0 +1,25 @@
+{
+    "name": "Rachael Morse",
+    "age": 48,
+    "address": {
+        "street": "Sandra Pine",
+        "city": "Jeremyland",
+        "state": "North Carolina",
+        "zip": "62824"
+    },
+    "contact": {
+        "phone": "682.632.1156x824",
+        "servicePhone": "800601901"
+    },
+    "birthday": "1977-20-06",
+    "ip": "188.87.146.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Check compare should lead reveal. Clear call thank hit cause.\nEffect to save notice. Too happen no agent name. Face ready seven experience care want.",
+        "bio": "Red test land laugh similar if cell. Foreign scene our sound."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
