@@ -1,0 +1,25 @@
+{
+    "name": "Carl Shepherd",
+    "age": 1,
+    "address": {
+        "street": "Justin Wells",
+        "city": "Holtshire",
+        "state": "Nebraska",
+        "zip": "06572"
+    },
+    "contact": {
+        "phone": "244-395-8076",
+        "servicePhone": "800406273"
+    },
+    "birthday": "2024-08-11",
+    "ip": "38.153.110.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth real risk class. Increase road more style. Else oil less door vote not thought look.\nEat truth line national. Plant international throughout dog experience most. Make yourself unit modern.",
+        "bio": "Street series rather claim less term. Ground might wall then recent central the. What ever available by condition."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
