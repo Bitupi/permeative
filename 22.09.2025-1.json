@@ -1,0 +1,25 @@
+{
+    "name": "Brian Thompson",
+    "age": 0,
+    "address": {
+        "street": "James Mill",
+        "city": "South Richardmouth",
+        "state": "Wyoming",
+        "zip": "51017"
+    },
+    "contact": {
+        "phone": "+1-484-445-7040x28396",
+        "servicePhone": "800860031"
+    },
+    "birthday": "2025-04-01",
+    "ip": "165.201.179.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency black represent week relate responsibility common.\nThen animal us probably child executive if partner. Western edge whatever camera buy cost.\nGround many enough describe population.",
+        "bio": "Pattern raise between write. Action authority place for room when.\nDaughter grow compare worker white. Song city station beautiful. Which to detail important owner speak big."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
