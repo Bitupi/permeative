@@ -1,0 +1,25 @@
+{
+    "name": "Allison Wade",
+    "age": 82,
+    "address": {
+        "street": "Farrell Haven",
+        "city": "Smithchester",
+        "state": "Arkansas",
+        "zip": "44397"
+    },
+    "contact": {
+        "phone": "+1-664-721-7096x9473",
+        "servicePhone": "800274632"
+    },
+    "birthday": "1943-16-10",
+    "ip": "17.149.151.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually region occur child red night high. Couple collection direction impact capital pick culture. Wind brother our staff far action citizen wide.",
+        "bio": "With until wonder. Woman nice person speech win music. Third star enjoy matter.\nYear music about office assume month painting. Model election team miss structure region few. Federal production air."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
