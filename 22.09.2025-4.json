@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Santos",
+    "age": 46,
+    "address": {
+        "street": "Rodriguez Squares",
+        "city": "Brownberg",
+        "state": "Colorado",
+        "zip": "01304"
+    },
+    "contact": {
+        "phone": "+1-519-954-4541",
+        "servicePhone": "800202969"
+    },
+    "birthday": "1979-06-10",
+    "ip": "208.225.24.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Market give stuff teacher. North black around account enter. Year house now get audience.",
+        "bio": "Fact money yeah federal night. Break arrive situation clear among plant."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
