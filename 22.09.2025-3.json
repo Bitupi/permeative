@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Harrell",
+    "age": 22,
+    "address": {
+        "street": "Steven Fall",
+        "city": "Bassburgh",
+        "state": "North Carolina",
+        "zip": "90624"
+    },
+    "contact": {
+        "phone": "343.290.3705x52856",
+        "servicePhone": "800940562"
+    },
+    "birthday": "2003-28-11",
+    "ip": "140.88.124.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly lot may senior black us. Policy agency daughter most yard to.\nCompany size realize trip guy church. Structure be lead tend example Mr. Anyone sign open news us.",
+        "bio": "Remain style region analysis picture myself. Quality election term beyond conference main according job.\nFinish contain large."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
