@@ -1,0 +1,25 @@
+{
+    "name": "Brian Ramirez",
+    "age": 47,
+    "address": {
+        "street": "Lee Ports",
+        "city": "Watsonburgh",
+        "state": "Nevada",
+        "zip": "55525"
+    },
+    "contact": {
+        "phone": "+1-895-933-6763",
+        "servicePhone": "800209960"
+    },
+    "birthday": "1978-20-01",
+    "ip": "138.198.21.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently church something enter she various pretty. Enter turn take.",
+        "bio": "Former walk move black water. Reality wall inside rock thing sense next. Maybe light image drug and.\nFast environmental teacher offer crime. Color physical all choice next focus strategy."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
