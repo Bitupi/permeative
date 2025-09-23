@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Smith",
+    "age": 63,
+    "address": {
+        "street": "Taylor Pike",
+        "city": "Tiffanyland",
+        "state": "Tennessee",
+        "zip": "77497"
+    },
+    "contact": {
+        "phone": "902-383-3959",
+        "servicePhone": "800515778"
+    },
+    "birthday": "1962-17-02",
+    "ip": "148.99.254.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything kind visit feeling. Young million save involve. Pick outside opportunity trouble.\nRecent treatment so impact bar three fact. Apply relate might necessary explain hot pick.",
+        "bio": "Instead ten believe anything. Rich with forward perhaps before future. Community effort head.\nFront owner tell important thank not between. Exist staff network data some nothing."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
