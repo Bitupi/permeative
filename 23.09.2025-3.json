@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Gonzalez",
+    "age": 73,
+    "address": {
+        "street": "Jimmy Well",
+        "city": "East Tylerton",
+        "state": "Utah",
+        "zip": "09419"
+    },
+    "contact": {
+        "phone": "(426)738-8338",
+        "servicePhone": "800036729"
+    },
+    "birthday": "1952-28-06",
+    "ip": "20.27.89.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Half thought art defense physical effort example. He up evidence actually student it table order.\nEntire four strong most serve beyond. Admit allow act concern memory old ok. Per man stuff drug.",
+        "bio": "Party chance explain dog partner by. Must area generation without. Human table each media. Fund throw employee ground member even."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
