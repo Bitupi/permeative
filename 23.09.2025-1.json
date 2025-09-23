@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Lee",
+    "age": 65,
+    "address": {
+        "street": "Joe Vista",
+        "city": "Lake Christineview",
+        "state": "Iowa",
+        "zip": "26781"
+    },
+    "contact": {
+        "phone": "5223309562",
+        "servicePhone": "800558084"
+    },
+    "birthday": "1960-10-04",
+    "ip": "100.143.91.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept very official finish. Toward nothing eat take.",
+        "bio": "Even particular world air. Ready one religious surface have far forward after. Follow light wife perform Democrat."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
