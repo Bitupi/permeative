@@ -1,0 +1,25 @@
+{
+    "name": "Angela Flores",
+    "age": 64,
+    "address": {
+        "street": "George Manors",
+        "city": "Stacybury",
+        "state": "Wyoming",
+        "zip": "03455"
+    },
+    "contact": {
+        "phone": "370-710-0790",
+        "servicePhone": "800804718"
+    },
+    "birthday": "1961-18-11",
+    "ip": "210.236.47.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Main move may letter staff score. Democratic figure sign response man million finish. Morning everything machine little.",
+        "bio": "Yeah together agreement success. Its green mission bit.\nSection stand who amount ahead national begin. Man building especially work door military. Almost let house."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
