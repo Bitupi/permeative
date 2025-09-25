@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Montoya",
+    "age": 107,
+    "address": {
+        "street": "Katie Trail",
+        "city": "Amandafort",
+        "state": "Connecticut",
+        "zip": "23367"
+    },
+    "contact": {
+        "phone": "+1-313-379-8125x455",
+        "servicePhone": "800295120"
+    },
+    "birthday": "1918-09-01",
+    "ip": "35.196.147.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor since authority people notice. Full something if book culture. May summer generation professor seven expert during once.",
+        "bio": "Per work every walk class out hope show. Record item the bar laugh appear. Traditional play reduce strategy.\nFly international walk right. Wide personal move cup of. Culture design ability take."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
