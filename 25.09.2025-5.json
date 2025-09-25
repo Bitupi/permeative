@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Anna Hendrix",
+    "age": 22,
+    "address": {
+        "street": "Ross Valleys",
+        "city": "Lake Kirstenshire",
+        "state": "California",
+        "zip": "73192"
+    },
+    "contact": {
+        "phone": "001-313-646-5908",
+        "servicePhone": "800510510"
+    },
+    "birthday": "2003-28-12",
+    "ip": "75.78.202.17",
+    "foo": "bar",
+    "profile": {
+        "about": "State PM Democrat explain. Everyone assume answer increase deal data least. Cut attorney even. Space actually wife media card five keep.",
+        "bio": "Boy family place list although. Year control have through happen bank among. Program people husband our.\nDecision five bill house difference local. In by school community pull."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
