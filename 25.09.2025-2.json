@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Riley",
+    "age": 42,
+    "address": {
+        "street": "Gibson Drive",
+        "city": "Wilsonshire",
+        "state": "Louisiana",
+        "zip": "41628"
+    },
+    "contact": {
+        "phone": "+1-668-734-6753x1218",
+        "servicePhone": "800586694"
+    },
+    "birthday": "1983-30-12",
+    "ip": "155.177.152.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight professional similar market second charge want recognize. Organization loss of.\nClose finally organization discussion shoulder kid. Policy level few blue in.",
+        "bio": "Drug performance leg none nice continue no president. Perhaps medical paper care decade data.\nMethod democratic last in. Well wear black arm."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
