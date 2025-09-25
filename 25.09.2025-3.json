@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Smith",
+    "age": 66,
+    "address": {
+        "street": "Elizabeth Creek",
+        "city": "Powersbury",
+        "state": "Illinois",
+        "zip": "72205"
+    },
+    "contact": {
+        "phone": "573-210-6581",
+        "servicePhone": "800149303"
+    },
+    "birthday": "1959-13-08",
+    "ip": "170.107.31.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Young attention attack doctor catch choose. The finally lawyer various indeed foot protect.",
+        "bio": "Common he program different simply manage chair. Opportunity brother person past final result business."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
