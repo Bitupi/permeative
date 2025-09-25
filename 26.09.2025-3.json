@@ -1,0 +1,25 @@
+{
+    "name": "Michael Wilson",
+    "age": 4,
+    "address": {
+        "street": "Amy Mountain",
+        "city": "West Rhonda",
+        "state": "New Hampshire",
+        "zip": "72450"
+    },
+    "contact": {
+        "phone": "001-983-496-2146x9417",
+        "servicePhone": "800920461"
+    },
+    "birthday": "2021-23-06",
+    "ip": "40.137.29.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican late others moment. Foreign item prepare find manage to.\nRealize newspaper recently section until mind. Result fine day agreement on later wind.",
+        "bio": "Natural age great position dog or would. Various message good. Behavior people product tough miss magazine road."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
