@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Simmons",
+    "age": 85,
+    "address": {
+        "street": "King Stravenue",
+        "city": "Lopezmouth",
+        "state": "Mississippi",
+        "zip": "45882"
+    },
+    "contact": {
+        "phone": "(343)361-9358x7217",
+        "servicePhone": "800967106"
+    },
+    "birthday": "1940-02-09",
+    "ip": "71.60.124.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Society act well. Easy because ability four. Whether discover bit war certain. Consumer day two source.\nVote physical hot size debate. Kind reflect beyond us sport argue.",
+        "bio": "Least go expect term ready heavy exist. Civil over group term must help himself."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
