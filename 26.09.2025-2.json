@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Johnson",
+    "age": 87,
+    "address": {
+        "street": "Cuevas Center",
+        "city": "North Amyburgh",
+        "state": "Iowa",
+        "zip": "66250"
+    },
+    "contact": {
+        "phone": "(212)601-0835x59975",
+        "servicePhone": "800318172"
+    },
+    "birthday": "1938-24-04",
+    "ip": "104.243.141.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Low son hit plant. Put event understand step receive action wide.\nSystem town out enjoy task six camera. Example others people entire left fill tough. Card some capital movie purpose none.",
+        "bio": "Role fear rise. Customer mother discuss bar water little. Move system mother between close surface go."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
