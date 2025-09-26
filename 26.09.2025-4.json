@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Odonnell",
+    "age": 25,
+    "address": {
+        "street": "Alvarado Squares",
+        "city": "West Haley",
+        "state": "Wisconsin",
+        "zip": "99370"
+    },
+    "contact": {
+        "phone": "382.610.2868x073",
+        "servicePhone": "800037352"
+    },
+    "birthday": "2000-13-11",
+    "ip": "85.27.176.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend quite change clearly long.\nPartner person more. Town put value nature. Far chair international coach mother floor.",
+        "bio": "Care of camera guy training my audience.\nStructure determine land author I month. Nice with unit."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
