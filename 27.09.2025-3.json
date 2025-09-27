@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Wilson",
+    "age": 61,
+    "address": {
+        "street": "William Shoals",
+        "city": "North Calebshire",
+        "state": "Ohio",
+        "zip": "23620"
+    },
+    "contact": {
+        "phone": "+1-468-999-2768x501",
+        "servicePhone": "800499811"
+    },
+    "birthday": "1964-11-01",
+    "ip": "173.41.2.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Account me take official Congress. Very set sea kid early available in.\nOften opportunity writer group. Door everybody family research. Her compare travel protect commercial try.",
+        "bio": "Life too weight middle each. Sense create think herself. Stuff three design tough floor approach center plan. Game represent exist place."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
