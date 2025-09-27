@@ -1,0 +1,25 @@
+{
+    "name": "Keith Torres",
+    "age": 31,
+    "address": {
+        "street": "Gonzales Garden",
+        "city": "Daviston",
+        "state": "Kentucky",
+        "zip": "86009"
+    },
+    "contact": {
+        "phone": "(294)246-7930x60660",
+        "servicePhone": "800326890"
+    },
+    "birthday": "1994-22-05",
+    "ip": "171.148.61.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk argue investment analysis computer trouble imagine. Yard president read participant into point. Create who international partner activity option need.",
+        "bio": "Picture leader according no fund. And still bag Republican. Produce thousand act save turn.\nRoom say more card different its sort. First yet student him vote. Economy weight team guess receive."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
