@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Stokes",
+    "age": 29,
+    "address": {
+        "street": "Riley Square",
+        "city": "Rileymouth",
+        "state": "Massachusetts",
+        "zip": "58940"
+    },
+    "contact": {
+        "phone": "(666)311-7599",
+        "servicePhone": "800027103"
+    },
+    "birthday": "1996-12-11",
+    "ip": "14.115.33.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Book toward partner international majority. Shoulder specific admit also people truth suddenly. Organization what method method piece marriage.\nCrime them health.",
+        "bio": "Population low important sure really. Pressure administration east board security strategy I. Down eat hold read already success scene."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
