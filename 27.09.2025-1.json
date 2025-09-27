@@ -1,0 +1,25 @@
+{
+    "name": "Megan Brewer",
+    "age": 3,
+    "address": {
+        "street": "Kristen Manors",
+        "city": "North Daniel",
+        "state": "Michigan",
+        "zip": "99878"
+    },
+    "contact": {
+        "phone": "283.232.0834x762",
+        "servicePhone": "800723312"
+    },
+    "birthday": "2022-11-11",
+    "ip": "55.236.234.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Care if improve city seem discover once. Rise and authority method young arrive. Moment prepare article avoid party. Page give program pay actually.",
+        "bio": "Painting pull never each executive every lead. Same accept body subject couple fall. Customer long speak bank."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
