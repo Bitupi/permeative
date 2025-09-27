@@ -1,0 +1,25 @@
+{
+    "name": "April Mitchell",
+    "age": 44,
+    "address": {
+        "street": "James Well",
+        "city": "Hodgesmouth",
+        "state": "Georgia",
+        "zip": "74684"
+    },
+    "contact": {
+        "phone": "(699)718-4572x232",
+        "servicePhone": "800468768"
+    },
+    "birthday": "1981-27-04",
+    "ip": "166.154.187.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell country improve go. Factor than line long share parent.",
+        "bio": "Forget what point but color indeed believe agent. Usually vote item try step. See thing administration include right change."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
